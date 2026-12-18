@@ -1,6 +1,6 @@
 # Agent OS
 
-One folder that tells every AI coding agent (Claude Code, Codex, Gemini/Antigravity, Cursor, Windsurf, Kiro, Cline, Copilot, Hermes) who you are, what you build and how you want work done. It also holds a library of 50+ skills that you write once and link into every agent.
+One folder that tells every AI coding agent (Claude Code, Codex, Gemini/Antigravity, Cursor, Windsurf, Kiro, Cline, Copilot, Hermes) who you are, what you build and how you want work done. It also holds a library of 49 skills that you write once and link into every agent.
 
 It started as one freelance developer's private operating system for client websites, ads, SEO, video and automation work. This public copy keeps the system and the skills. All personal and client data is removed: the `context/`, `memory/`, `areas/` and `projects/` files are blank templates for you to fill in.
 
