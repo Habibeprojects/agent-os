@@ -1,0 +1,14 @@
+[
+  {
+    "id": "p1_hook",
+    "voice": "en-us-kira",
+    "style": "warm, confident, conversational",
+    "text": "Most goals die... in a notes app. Hermes Agent fixes that. You tell it your goal in ONE message, and it builds you a team of five helpers. A planner. A researcher. A scheduler. A memory... and a skill builder."
+  },
+  {
+    "id": "p2_body",
+    "voice": "en-us-kira",
+    "style": "warm, confident, conversational",
+    "text": "Then every morning, it checks in. On Telegram. It remembers what you decided, and what worked. And every good routine becomes a skill it can reuse. Your goals... on autopilot."
+  }
+]

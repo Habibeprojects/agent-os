@@ -1,0 +1,50 @@
+course-script-builder — installation
+
+Install location: ~/.claude/skills/course-script-builder/
+Keep the single top-level folder intact. Restart Claude Code after installing.
+
+Invoke with: /course-script-builder
+(Successor to /course-video-transcript-analysis. Transcription is Phase 1 of this
+workflow; the skill now covers source analysis, positioning, curriculum, scripts,
+assets, lead magnets, offer ladder, and case-study documentation, with clinical,
+IP, privacy and marketing quality gates.)
+
+Contents
+  SKILL.md                              modes, workflow, rules, script index
+  agents/openai.yaml                    agent manifest
+  references/workflow.md                end-to-end sequence, project package, style guide
+  references/intake.md                  staged intake questions
+  references/source-analysis.md         inventory, extraction, ledgers, multi-source synthesis
+  references/originality-and-ip.md      originality workflow and check
+  references/course-architecture.md     positioning and curriculum design
+  references/recording-scripts.md       script types, 23-part structure, voice, lint
+  references/clinical-quality-and-safety.md
+  references/ai-privacy-and-ethics.md
+  references/offer-ladder.md
+  references/case-study-system.md
+  references/lead-magnet-and-design.md  style catalogue and build_doc usage
+  references/output-templates.md        every asset and project document
+  references/qa-checklists.md           seven gates and the QA report
+  references/post-production.md         after recording; repurposing plan
+  references/style-examples.md          input/output pairs for voice, evidence marking, claims
+  evals/evals.md                        three test prompts and what a good result looks like
+  templates/                            script-lesson, lead-magnet, curriculum-blueprint,
+                                        case-study-tracker, project-style-guide
+  scripts/                              see SKILL.md "Scripts" table
+  assets/themes/*.css                   gumroad (default), clinical, consulting, academic,
+                                        editorial, wellness, luxury-medical, notion, dark-pro,
+                                        minimal, brand-bold, teleprompter
+
+Requirements
+  Scripts: Python 3.10+, standard library only.
+  Transcription (Phase 1 only): ffmpeg on PATH + faster-whisper installed:
+    pip install faster-whisper
+  PDF export: Microsoft Edge or Google Chrome (auto-detected). Override with
+  --browser <path> or the COURSE_PDF_BROWSER environment variable.
+
+value_library.py defaults to a local Obsidian vault path; elsewhere pass --library <folder>.
+
+Quick check after install:
+  python scripts/build_doc.py --list-themes
+  python scripts/claim_check.py --help
+  python scripts/qa_report.py --help

@@ -1,0 +1,112 @@
+/* gumroad — the default. Cream page, black hairline borders, hard offset
+   shadows, chunky pink accent. Reads as a product, not a report. */
+
+:root {
+  --bg: #f4f4f0;
+  --fg: #000000;
+  --muted: #4b4b46;
+  --rule: #000000;
+  --accent: #ff90e8;
+  --accent-soft: #ffe9fa;
+  --accent-contrast: #000000;
+  --code-bg: #ffffff;
+  --code-fg: #000000;
+  --font-body: "Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif;
+  --font-head: "Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif;
+  --radius: 0px;
+  --fs: 16.5px;
+  --lh: 1.6;
+}
+
+body { background: var(--bg); }
+
+.doc { padding-top: 44px; }
+
+/* cover: the product card look */
+.cover {
+  background: #ffffff;
+  border: 1px solid #000;
+  box-shadow: 6px 6px 0 #000;
+  padding: 40px 36px 34px;
+  margin-bottom: 52px;
+}
+.cover-eyebrow {
+  display: inline-block;
+  background: var(--accent);
+  color: #000;
+  border: 1px solid #000;
+  padding: 4px 10px;
+  letter-spacing: .1em;
+  font-size: 11px;
+  margin-bottom: 20px;
+}
+.cover-title { font-size: 50px; font-weight: 800; letter-spacing: -0.03em; }
+.cover-subtitle { color: #000; font-weight: 400; }
+.cover-meta {
+  border-top: 1px solid #000;
+  padding-top: 14px;
+  margin-top: 26px;
+  font-weight: 700;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-size: 12px;
+}
+
+h1, h2, h3 { font-weight: 800; }
+h2 {
+  border-bottom: 1px solid #000;
+  padding-bottom: 8px;
+  margin-top: 2.1em;
+}
+h3 { margin-top: 1.7em; }
+h5, h6 { color: #000; }
+
+a { color: #000; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--accent); }
+
+mark { background: var(--accent); }
+
+.toc {
+  background: #fff;
+  border: 1px solid #000;
+  box-shadow: 4px 4px 0 #000;
+  padding: 22px 24px;
+}
+.toc h2 { border: 0; padding: 0; color: #000; }
+.toc li { border-bottom: 1px dashed #b9b9b2; }
+
+blockquote {
+  border-left: 4px solid var(--accent);
+  background: #fff;
+  border-top: 1px solid #000;
+  border-right: 1px solid #000;
+  border-bottom: 1px solid #000;
+  padding: 14px 18px;
+  color: #000;
+  font-weight: 500;
+}
+
+.callout {
+  background: #ffffff;
+  border: 1px solid #000;
+  box-shadow: 4px 4px 0 #000;
+}
+.callout-label { color: #000; }
+.callout-tip, .callout-action { background: var(--accent-soft); }
+.callout-warning { background: #fff3bf; }
+.callout-warning .callout-label { color: #000; }
+
+pre { border: 1px solid #000; box-shadow: 3px 3px 0 #000; background: #fff; }
+code { border: 1px solid #dcdcd6; background: #fff; }
+
+table { background: #fff; border: 1px solid #000; }
+th { background: var(--accent); color: #000; border-bottom: 1px solid #000; }
+td { border-bottom: 1px solid #d8d8d2; }
+
+img { border: 1px solid #000; box-shadow: 4px 4px 0 #000; }
+
+.doc-footer { border-top: 1px solid #000; font-weight: 600; color: #000; }
+
+@media print {
+  body { background: var(--bg); }
+}

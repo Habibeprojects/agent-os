@@ -1,0 +1,5 @@
+{"voyage organisé maroc": {"hosts": ["competitor-a.ma", "competitor-h.ma", "competitor-d.ma", "www.facebook.com", "competitor-c.ma"], "volume": 1900, "ai": true},
+ "omra prix maroc": {"hosts": ["competitor-f.com", "competitor-g.ma", "competitor-e.ma", "competitor-b.ma"], "volume": 480, "ai": true},
+ "voyage organisé depuis agadir": ["example-agency.ma", "tourradar.fr", "instagram.com", "competitor-a.ma", "competitor-d.ma"],
+ "voyage organisé turquie": ["competitor-d.ma", "competitor-a.ma", "competitor-c.ma", "competitor-b.ma"],
+ "agence de voyage agadir": {"hosts": ["mtaess.gov.ma", "competitor-i.com", "https://www.instagram.com/x"], "map": true}}

@@ -1,0 +1,59 @@
+/* consulting — premium consulting. Charcoal and gold, wide margins, numbered
+   sections, restrained. For positioning documents, advisory proposals and
+   high-ticket offer material. */
+
+:root {
+  --bg: #fcfcfb;
+  --fg: #1e2024;
+  --muted: #6b6f78;
+  --rule: #d9d6cf;
+  --accent: #9a7b2f;
+  --accent-soft: #f6f1e4;
+  --accent-contrast: #ffffff;
+  --code-bg: #f3f2ee;
+  --code-fg: #1e2024;
+  --font-body: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-head: Georgia, "Times New Roman", serif;
+  --radius: 2px;
+  --fs: 16.5px;
+  --lh: 1.68;
+  --page-width: 700px;
+}
+
+.cover {
+  background: #1e2024;
+  color: #ffffff;
+  padding: 56px 44px 44px;
+  margin-bottom: 56px;
+}
+.cover-eyebrow { color: var(--accent); letter-spacing: .22em; }
+.cover-title { font-size: 44px; font-weight: 400; color: #fff; letter-spacing: -0.01em; }
+.cover-subtitle { color: #d8d5cc; font-size: 19px; }
+.cover-meta { color: var(--accent); border-top: 1px solid #3a3d44; padding-top: 16px; margin-top: 24px; letter-spacing: .1em; text-transform: uppercase; font-size: 12px; }
+
+h1, h2, h3 { font-weight: 400; }
+h2 { font-size: 28px; margin-top: 2.3em; }
+h2::before { content: ""; display: block; width: 40px; height: 2px; background: var(--accent); margin-bottom: 14px; }
+h3 { font-size: 20px; font-style: italic; }
+h5, h6 { letter-spacing: .18em; }
+
+a { color: var(--fg); text-decoration-color: var(--accent); }
+mark { background: var(--accent-soft); }
+
+blockquote { border-left: 2px solid var(--accent); font-family: var(--font-head); font-size: 1.08em; color: var(--fg); }
+
+.callout { background: var(--accent-soft); border: 0; border-top: 2px solid var(--accent); border-radius: 0; }
+.callout-label { color: var(--accent); letter-spacing: .16em; }
+.callout-warning { background: #f7ecec; border-top-color: #8c2f2f; }
+.callout-warning .callout-label { color: #8c2f2f; }
+
+table { border-top: 2px solid var(--fg); border-bottom: 2px solid var(--fg); }
+th { border-bottom: 1px solid var(--fg); font-family: var(--font-body); letter-spacing: .06em; text-transform: uppercase; font-size: .82em; }
+td { border-bottom: 1px solid var(--rule); }
+
+pre { border: 1px solid var(--rule); }
+.toc { border-top: 2px solid var(--fg); border-bottom: 1px solid var(--rule); padding: 18px 0; }
+.toc h2 { border: 0; }
+.toc h2::before { display: none; }
+.toc li { border-bottom: 1px dotted var(--rule); }
+.doc-footer { border-top: 2px solid var(--fg); }

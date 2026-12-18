@@ -1,0 +1,17 @@
+{
+  "name": "motion-film",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "@fontsource/inter": "^5.2.8",
+    "@fontsource/plus-jakarta-sans": "^5.2.8"
+  },
+  "devDependencies": {
+    "vite": "^7.2.0",
+    "playwright": "1.58.2"
+  }
+}

@@ -1,0 +1,13 @@
+/* Stacking for pages with Flow clips (import after the page's own CSS):
+   the clip canvas sits above the scene; numbers, titles, quotes, captions and the pill sit above the clip.
+   Give those layers the class "on-top" (or add their selectors here). */
+.flow-layer { z-index: 5; }
+.on-top { z-index: 6; }
+
+/* 9:16 (verticalStage + ?vertical): soft top/bottom edges so the clip melts into the tall background.
+   Position the page's own bands under .vert (title/numbers ~140-150 px from the top, captions ~1440 px, pill ~1590 px;
+   keep the bottom ~300 px free for platform buttons). */
+.vert .flow-layer {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 110px, #000 970px, transparent 1080px);
+          mask-image: linear-gradient(to bottom, transparent 0, #000 110px, #000 970px, transparent 1080px);
+}

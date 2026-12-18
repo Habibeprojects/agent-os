@@ -1,0 +1,27 @@
+{
+  "_note": "Commercial moments for Morocco. 'approx' dates follow the lunar calendar and moon sighting: confirm the exact date by web search every run. 'effect' lines are working assumptions, not measurements; the ledger overrides them.",
+  "_valid_until": "2027-11-26",
+  "_when_out_of_date": "After _valid_until this file says nothing about the weeks ahead: say so in the research file, take the moments from a web search, and tell the owner the file needs the next year's dates. evals/test_skill.py fails from that day.",
+  "moments": [
+    {"name": "Black Friday", "date": "2026-11-27", "kind": "fixed", "lead_time_days": 14, "effect": "Discount expectation; auction costs rise in the week before and after"},
+    {"name": "Cyber Monday", "date": "2026-11-30", "kind": "fixed", "lead_time_days": 14, "effect": "Tail of Black Friday offers"},
+    {"name": "Year end and New Year", "date": "2026-12-20/2027-01-02", "kind": "fixed", "lead_time_days": 21, "effect": "Gifts, travel, restaurants, events"},
+    {"name": "Yennayer (Amazigh New Year)", "date": "2027-01-14", "kind": "fixed", "lead_time_days": 10, "effect": "Public holiday; cultural tie-ins only where natural"},
+    {"name": "Valentine's Day", "date": "2027-02-14", "kind": "fixed", "lead_time_days": 14, "effect": "Gifts, restaurants, beauty"},
+    {"name": "Ramadan", "date": "2027-02-08/2027-03-09", "kind": "approx", "lead_time_days": 21, "effect": "Evening and late-night usage; food, home, clothing ahead of Aid; daytime attention lower"},
+    {"name": "International Women's Day", "date": "2027-03-08", "kind": "fixed", "lead_time_days": 10, "effect": "Gifts, beauty, offers"},
+    {"name": "Aid al-Fitr", "date": "2027-03-10", "kind": "approx", "lead_time_days": 21, "effect": "Clothing (especially children's), gifts, sweets; delivery slows around the holiday"},
+    {"name": "Aid al-Adha", "date": "2027-05-17", "kind": "approx", "lead_time_days": 21, "effect": "Household spending shifts before it; carriers and call centres pause for several days"},
+    {"name": "Achoura", "date": "2027-06-15", "kind": "approx", "lead_time_days": 14, "effect": "Children's toys and gifts by tradition"},
+    {"name": "Summer and return of Moroccans living abroad", "date": "2027-07-01/2027-08-31", "kind": "fixed", "lead_time_days": 21, "effect": "Weddings, travel, rentals, events; a separate audience with different budgets"},
+    {"name": "Throne Day", "date": "2027-07-30", "kind": "fixed", "lead_time_days": 7, "effect": "Public holiday; delivery pause"},
+    {"name": "Mawlid", "date": "2027-08-15", "kind": "approx", "lead_time_days": 10, "effect": "Public holiday; delivery pause"},
+    {"name": "Back to school", "date": "2027-09-01/2027-09-15", "kind": "fixed", "lead_time_days": 21, "effect": "School supplies, clothing, electronics, training offers; household budgets tighten for other things"},
+    {"name": "11.11", "date": "2027-11-11", "kind": "fixed", "lead_time_days": 10, "effect": "Discount day adopted by some marketplaces"},
+    {"name": "Black Friday", "date": "2027-11-26", "kind": "fixed", "lead_time_days": 14, "effect": "As above"}
+  ],
+  "recurring": [
+    {"name": "Month-end salaries", "when": "roughly the last days of each month and the first days of the next", "effect": "Non-essential purchases convert better (assumption: verify with the day breakdown)"},
+    {"name": "Public holidays", "when": "see official calendar", "effect": "Carriers and confirmation teams stop: leads bought on those days are called late"}
+  ]
+}

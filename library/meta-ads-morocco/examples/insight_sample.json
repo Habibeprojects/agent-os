@@ -1,0 +1,750 @@
+{
+ "_note": "Invented quad-ride operator, for the self-test and as a worked example. Not client facts, not reusable ideas.",
+ "brief": {
+  "proof_list": [
+   {
+    "id": "proof-1",
+    "content": "price list"
+   },
+   {
+    "id": "proof-2",
+    "content": "real photos of the guide and track"
+   }
+  ]
+ },
+ "customer": {
+  "status": "evidenced",
+  "sources_read": [
+   {
+    "source": "invented reviews",
+    "read": 15,
+    "note": null
+   }
+  ],
+  "sources_empty": [],
+  "quotes": [
+   {
+    "id": "q1",
+    "text": "I only came to watch, he wanted to drive",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "buyer",
+    "shows": [
+     "want"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q2",
+    "text": "I was scared I would fall, the guide stayed next to me",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "buyer",
+    "shows": [
+     "fear"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q3",
+    "text": "We nearly took the camels because I can't drive",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "buyer",
+    "shows": [
+     "alternative"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q4",
+    "text": "Saw a friend's photo in the hotel and we asked at reception",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "buyer",
+    "shows": [
+     "trigger"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q5",
+    "text": "The guide waited for the slowest one every time",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "buyer",
+    "shows": [
+     "praise"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q6",
+    "text": "Dust everywhere, I have never laughed so much",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "buyer",
+    "shows": [
+     "praise"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q7",
+    "text": "Can I come if I have never driven?",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "not yet a buyer",
+    "shows": [
+     "question"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q8",
+    "text": "My wife said no and then she did not want to stop",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "buyer",
+    "shows": [
+     "want"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q9",
+    "text": "Nobody told us the scarf was for the dust haha",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "buyer",
+    "shows": [
+     "praise"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q10",
+    "text": "Is it dangerous for beginners?",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "not yet a buyer",
+    "shows": [
+     "fear"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q11",
+    "text": "The other company drove off without us",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "rival's buyer",
+    "shows": [
+     "fear"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q12",
+    "text": "He took our photos with my phone, twenty of them",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "buyer",
+    "shows": [
+     "praise"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q13",
+    "text": "We decided the same morning",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "buyer",
+    "shows": [
+     "trigger"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q14",
+    "text": "I told my mum only afterwards",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "buyer",
+    "shows": [
+     "praise"
+    ],
+    "permission": "public"
+   },
+   {
+    "id": "q15",
+    "text": "Can two people share one quad?",
+    "language": "english",
+    "source": "invented",
+    "month": "2026-10",
+    "from": "not yet a buyer",
+    "shows": [
+     "question"
+    ],
+    "permission": "public"
+   }
+  ],
+  "counts": [],
+  "buyers_praise_ads_never_say": [
+   "the guide waits for the slowest rider"
+  ],
+  "ads_say_buyers_never_mention": [
+   "authentic desert"
+  ],
+  "category_cliches": [
+   "Live the desert adventure",
+   "sunset landscape with a title on it"
+  ],
+  "customers": [
+   {
+    "id": "C1",
+    "label": "The one of the two who is scared of driving",
+    "moment": {
+     "text": "A friend's photo, seen at the hotel that morning",
+     "grade": "said",
+     "quote_refs": [
+      "q4",
+      "q13"
+     ]
+    },
+    "want": {
+     "text": "Share the wild moment",
+     "feel": "brave",
+     "seen_as": "not the one who stayed behind",
+     "grade": "said",
+     "quote_refs": [
+      "q1",
+      "q8"
+     ]
+    },
+    "fear": {
+     "text": "Falling, or being left behind",
+     "grade": "said",
+     "quote_refs": [
+      "q2",
+      "q11"
+     ]
+    },
+    "instead": {
+     "text": "The camel ride",
+     "grade": "said",
+     "quote_refs": [
+      "q3"
+     ]
+    },
+    "decides": {
+     "text": "The couple; the hesitant one can say no",
+     "grade": "said",
+     "quote_refs": [
+      "q8"
+     ]
+    },
+    "belief": {
+     "from": "It is for people who can drive",
+     "to": "Beginners are waited for"
+    },
+    "awareness": "solution",
+    "not_for": "Riders who want speed",
+    "scores": {
+     "strength": 5,
+     "evidence": 4,
+     "value": 3,
+     "reachable": 4,
+     "proof_fit": 4
+    }
+   },
+   {
+    "id": "C2",
+    "label": "The friends who want the photo",
+    "moment": {
+     "text": "Last free afternoon",
+     "grade": "guess",
+     "quote_refs": []
+    },
+    "want": {
+     "text": "The group photo",
+     "feel": "free",
+     "seen_as": "fun",
+     "grade": "said",
+     "quote_refs": [
+      "q12"
+     ]
+    },
+    "fear": {
+     "text": "A tame tourist loop",
+     "grade": "guess",
+     "quote_refs": []
+    },
+    "instead": {
+     "text": "The pool",
+     "grade": "guess",
+     "quote_refs": []
+    },
+    "decides": {
+     "text": "The loudest one",
+     "grade": "guess",
+     "quote_refs": []
+    },
+    "belief": {
+     "from": "Same ride everywhere",
+     "to": "This one gives the photos"
+    },
+    "awareness": "product",
+    "not_for": "Families with small children",
+    "scores": {
+     "strength": 3,
+     "evidence": 2,
+     "value": 4,
+     "reachable": 4,
+     "proof_fit": 3
+    }
+   }
+  ],
+  "primary": "C1",
+  "insight": {
+   "sentence": "They want the wild photo, but one of the two is scared of driving, so they take the camel.",
+   "refs": [
+    "q1",
+    "q2",
+    "q3"
+   ]
+  },
+  "to_ask": [],
+  "doors": [
+   {
+    "id": "D1",
+    "label": "The morning one of them says: you go, I will watch",
+    "who_speaks": "the hesitant one",
+    "what_stops_them": "She thinks it is only for people who can drive",
+    "what_unlocks_it": "Seeing a beginner being waited for",
+    "grade": "said",
+    "quote_refs": [
+     "q1",
+     "q3"
+    ]
+   },
+   {
+    "id": "D2",
+    "label": "The question at reception: is it dangerous?",
+    "who_speaks": "a first-timer",
+    "what_stops_them": "Falling, or being left behind",
+    "what_unlocks_it": "The guide, seen riding last",
+    "grade": "said",
+    "quote_refs": [
+     "q2",
+     "q10",
+     "q11"
+    ]
+   },
+   {
+    "id": "D3",
+    "label": "The message home that has to be sent, or not",
+    "who_speaks": "a daughter",
+    "what_stops_them": "What her mother will say",
+    "what_unlocks_it": "A joke both will enjoy afterwards",
+    "grade": "said",
+    "quote_refs": [
+     "q14"
+    ]
+   }
+  ]
+ },
+ "ideas": {
+  "customer": "C1",
+  "insight": "They want the wild photo, but one of the two is scared of driving, so they take the camel.",
+  "longlist": [
+   {
+    "id": "L1",
+    "move": "person",
+    "line": "The guide who always rides last",
+    "killed_by": null,
+    "door": "D2"
+   },
+   {
+    "id": "L2",
+    "move": "person",
+    "line": "He counts helmets, not people",
+    "killed_by": "breath",
+    "door": "D2"
+   },
+   {
+    "id": "L3",
+    "move": "object",
+    "line": "The scarf, white at noon and orange by evening",
+    "killed_by": null,
+    "door": "D1"
+   },
+   {
+    "id": "L4",
+    "move": "object",
+    "line": "Twenty photos on one borrowed phone",
+    "killed_by": null,
+    "door": "D3"
+   },
+   {
+    "id": "L5",
+    "move": "overheard",
+    "line": "Voice note to mum: I am at the museum",
+    "killed_by": null,
+    "door": "D3"
+   },
+   {
+    "id": "L6",
+    "move": "overheard",
+    "line": "Reception desk gossip about the dusty couple",
+    "killed_by": "offer",
+    "door": "D3"
+   },
+   {
+    "id": "L7",
+    "move": "flip",
+    "line": "Seven in the morning and no sunset anywhere",
+    "killed_by": "insight",
+    "door": "D1"
+   },
+   {
+    "id": "L8",
+    "move": "flip",
+    "line": "Desert advert with the landscape cropped out",
+    "killed_by": "glance",
+    "door": "D1"
+   },
+   {
+    "id": "L9",
+    "move": "honest",
+    "line": "You will not look elegant today",
+    "killed_by": null,
+    "door": "D1"
+   },
+   {
+    "id": "L10",
+    "move": "honest",
+    "line": "Yes, you may scream a little",
+    "killed_by": "taste",
+    "door": "D2"
+   },
+   {
+    "id": "L11",
+    "move": "answer",
+    "line": "Never driven? She gets on while asking",
+    "killed_by": null,
+    "door": "D1"
+   },
+   {
+    "id": "L12",
+    "move": "answer",
+    "line": "Two on one quad, shown not told",
+    "killed_by": "insight",
+    "door": "D2"
+   },
+   {
+    "id": "L13",
+    "move": "extreme",
+    "line": "She practised all week on a supermarket trolley",
+    "killed_by": null,
+    "door": "D1"
+   },
+   {
+    "id": "L14",
+    "move": "extreme",
+    "line": "Helmet worn at breakfast, just in case",
+    "killed_by": null,
+    "door": "D1"
+   },
+   {
+    "id": "L15",
+    "move": "consequence",
+    "line": "Sand in the hotel sink and nobody sorry",
+    "killed_by": null,
+    "door": "D1"
+   },
+   {
+    "id": "L16",
+    "move": "consequence",
+    "line": "The camel waits, stood up by a couple",
+    "killed_by": null,
+    "door": "D1"
+   },
+   {
+    "id": "L17",
+    "move": "analogy",
+    "line": "First kick of grandfather's old moped",
+    "killed_by": "insight",
+    "door": "D2"
+   },
+   {
+    "id": "L18",
+    "move": "analogy",
+    "line": "Learning to swim, holding the edge",
+    "killed_by": null,
+    "door": "D1"
+   },
+   {
+    "id": "L19",
+    "move": "contest",
+    "line": "Quad against the breakfast buffet",
+    "killed_by": "insight",
+    "door": "D2"
+   },
+   {
+    "id": "L20",
+    "move": "contest",
+    "line": "Her fear versus his patience",
+    "killed_by": "breath",
+    "door": "D1"
+   },
+   {
+    "id": "L21",
+    "move": "experiment",
+    "line": "Tilt your phone: that is the slope",
+    "killed_by": "insight",
+    "door": "D1"
+   },
+   {
+    "id": "L22",
+    "move": "experiment",
+    "line": "Hold your breath until the first hill",
+    "killed_by": "true",
+    "door": "D1"
+   },
+   {
+    "id": "L23",
+    "move": "time-shift",
+    "line": "Ten years on, the frame in the hallway",
+    "killed_by": null,
+    "door": "D3"
+   },
+   {
+    "id": "L24",
+    "move": "time-shift",
+    "line": "One hour earlier she said never",
+    "killed_by": null,
+    "door": "D1"
+   },
+   {
+    "id": "L25",
+    "move": "ritual",
+    "line": "Everybody takes this same picture",
+    "killed_by": "swap",
+    "door": "D1"
+   }
+  ],
+  "set": [
+   {
+    "id": "A1",
+    "from": null,
+    "name": "Plain offer",
+    "level": "control",
+    "move": null,
+    "moment": "Ready to book for today",
+    "emotion": "calm",
+    "idea": "What it is, the price, the pickup, how to book",
+    "quote_refs": [],
+    "proof_refs": [
+     "proof-1"
+    ],
+    "first_frame": "A rider on the real track with the price on it",
+    "first_line": "Quad ride, 350 MAD per person, hotel pickup included",
+    "beats": [],
+    "turn": null,
+    "offer_arrives": "first frame",
+    "format": "static 4:5",
+    "made_with": "client photo",
+    "look_sound_pace": "clean card",
+    "stretches": [],
+    "could_go_wrong": null,
+    "test_teaches": "what the plain offer earns",
+    "scores": {
+     "stop": 4,
+     "insight": 4,
+     "surprise": 4,
+     "clarity": 4,
+     "makeable": 4,
+     "stretch": 4
+    },
+    "quotes_shown": [],
+    "door": null
+   },
+   {
+    "id": "A2",
+    "from": "L24",
+    "name": "Only watching",
+    "level": "fresh",
+    "move": "time-shift",
+    "moment": "The hesitant one, that same morning",
+    "emotion": "nervous joy",
+    "idea": "The one who came to watch ends up in front",
+    "quote_refs": [
+     "q1",
+     "q8"
+    ],
+    "proof_refs": [
+     "proof-2"
+    ],
+    "first_frame": "Close on two hands tightening on the handlebars",
+    "first_line": "She said she would only watch.",
+    "beats": [
+     "hands",
+     "she shakes her head",
+     "she is leading",
+     "price and pickup"
+    ],
+    "turn": "She is the one in front",
+    "offer_arrives": "second beat, on screen",
+    "format": "phone video 9:16",
+    "made_with": "two friends of the team, played",
+    "look_sound_pace": "handheld, engine sound",
+    "stretches": [
+     "his side",
+     "her mother's reaction",
+     "the camel waiting"
+    ],
+    "could_go_wrong": "reads as a joke about women: cast a man as the hesitant one too",
+    "test_teaches": "whether fear is the real brake",
+    "scores": {
+     "stop": 4,
+     "insight": 4,
+     "surprise": 4,
+     "clarity": 4,
+     "makeable": 4,
+     "stretch": 4
+    },
+    "quotes_shown": [],
+    "door": "D1",
+    "stop_by": "tension",
+    "frames_tried": [
+     "Close on two hands tightening on the handlebars",
+     "A helmet passed across, pushed back, passed again",
+     "Her shoes beside the quad, pointing the other way"
+    ],
+    "frame_test": {
+     "judge": "fresh agent",
+     "stop": 4,
+     "misread": false,
+     "beat_rivals": true
+    }
+   },
+   {
+    "id": "A3",
+    "from": "L1",
+    "name": "Rides last",
+    "level": "fresh",
+    "move": "person",
+    "moment": "Afraid of being left behind",
+    "emotion": "trust",
+    "idea": "The guide whose place is always at the back",
+    "quote_refs": [
+     "q5",
+     "q11"
+    ],
+    "proof_refs": [
+     "proof-2"
+    ],
+    "first_frame": "One rider stopped, the others already small dots, and one quad turning back",
+    "first_line": "He has never seen the front of the group.",
+    "beats": [
+     "the back",
+     "someone stops",
+     "he stops",
+     "price and pickup"
+    ],
+    "turn": "He is last on purpose",
+    "offer_arrives": "end card and text",
+    "format": "stills video",
+    "made_with": "real photos of the guide, with his agreement",
+    "look_sound_pace": "slow, one voice",
+    "stretches": [
+     "his count",
+     "the slowest rider",
+     "what he carries"
+    ],
+    "could_go_wrong": "the first frame may look like an accident: the guide is in the picture from the start",
+    "test_teaches": "whether a person sells better than the ride",
+    "scores": {
+     "stop": 4,
+     "insight": 4,
+     "surprise": 4,
+     "clarity": 4,
+     "makeable": 4,
+     "stretch": 4
+    },
+    "quotes_shown": [],
+    "door": "D2",
+    "stop_by": "stake",
+    "frames_tried": [
+     "A guide alone at the back of the line, looking ahead",
+     "One rider stopped, the others already small dots",
+     "Two headlights waiting in the dust behind a beginner"
+    ],
+    "frame_test": {
+     "judge": "fresh agent",
+     "stop": 4,
+     "misread": false,
+     "beat_rivals": true
+    }
+   }
+  ]
+ },
+ "hooks": {
+  "concepts": [
+   {
+    "id": "A1",
+    "variants": [
+     {
+      "language": "english",
+      "hooks": [
+       "Quad ride, 350 MAD per person",
+       "Hotel pickup included, every day"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A2",
+    "variants": [
+     {
+      "language": "english",
+      "hooks": [
+       "She said she would only watch.",
+       "I told my mum afterwards.",
+       "Nobody explains the scarf until it is too late."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A3",
+    "variants": [
+     {
+      "language": "english",
+      "hooks": [
+       "He has never seen the front of the group.",
+       "The slowest rider sets the speed.",
+       "Who waits for you when you stop?"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

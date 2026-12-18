@@ -1,0 +1,24 @@
+# Runs the Agent OS checks on every push (stdlib Python only, ~20 seconds, well inside the free minutes).
+name: os-check
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Self-tests
+        run: python scripts/os.py test --quiet
+      - name: Skills pass the 13 skill rules
+        run: python scripts/os.py validate skills
+      - name: No secrets
+        run: python scripts/os.py secrets
+      - name: Memory index complete
+        run: python scripts/os.py index --check

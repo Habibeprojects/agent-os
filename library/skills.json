@@ -1,0 +1,125 @@
+{
+  "note": "Skills NOT kept in library/. They stay as installed copies and are reinstalled from their source (see THIRD_PARTY_SKILLS.md). Edit this list, then run: python3 scripts/skills_library.py import",
+  "excluded": {
+    "n8n-agents-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-binary-and-data-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-code-nodes-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-credentials-and-security-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-data-tables-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-debugging-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-error-handling-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-expressions-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-extending-mcp-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-loops-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-node-configuration-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-subworkflows-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "n8n-workflow-lifecycle-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "using-n8n-skills-official": {
+      "why": "third-party",
+      "source": "n8n official skills (github.com/n8n-io)"
+    },
+    "agent-reach": {
+      "why": "third-party",
+      "source": "github.com/Panniantong/Agent-Reach"
+    },
+    "graphify": {
+      "why": "third-party",
+      "source": "graphify package (pip); skill installed by its installer"
+    },
+    "gsap-plugins": {
+      "why": "third-party",
+      "source": "official GSAP skill (MIT)"
+    },
+    "impeccable": {
+      "why": "third-party",
+      "source": "github.com/pbakaus/impeccable (Apache 2.0)"
+    },
+    "taste-skill": {
+      "why": "third-party, 39 MB",
+      "source": "tasteskill 2.5.1 (source not recorded locally)"
+    },
+    "ui-ux-pro-max": {
+      "why": "third-party",
+      "source": "ui-ux-pro-max (source not recorded locally)"
+    },
+    "frontend-design": {
+      "why": "third-party",
+      "source": "Anthropic skill (LICENSE.txt)"
+    },
+    "brag-slim": {
+      "why": "third-party",
+      "source": "brag-slim (own LICENSE file)"
+    },
+    "be-ambitious": {
+      "why": "third-party",
+      "source": "github.com/robonuggets/be-ambitious (MIT)"
+    },
+    "destructive-command-guard": {
+      "why": "third-party",
+      "source": "github.com/Dicklesworthstone/destructive_command_guard"
+    },
+    "canvasui-visuals": {
+      "why": "third-party",
+      "source": "github.com/DavidHDev/canvas-ui"
+    },
+    "reverse-engineer-anything": {
+      "why": "third-party",
+      "source": "github.com/morluto/rea"
+    },
+    "seo-technical": {
+      "why": "third-party",
+      "source": "author AgriciDaniel (MIT)"
+    },
+    "ai-answer-audit": {
+      "why": "third-party",
+      "source": "author maxbuildog (MIT)"
+    },
+    "hormozi-business-brain": {
+      "why": "copied third-party content",
+      "source": "antonio-clicktoclose/hormozi-claude-code"
+    },
+    "buildwithclaude-catalog": {
+      "why": "third-party",
+      "source": "davepoon/buildwithclaude"
+    }
+  }
+}

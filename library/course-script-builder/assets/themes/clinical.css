@@ -1,0 +1,56 @@
+/* clinical — clinical minimal. White page, navy accent, thin rules, generous
+   whitespace, tabular. For reference guides, checklists and monitoring sheets
+   that a clinician will print and keep. */
+
+:root {
+  --bg: #ffffff;
+  --fg: #142033;
+  --muted: #5b6b80;
+  --rule: #cfd6e0;
+  --accent: #1f3a68;
+  --accent-soft: #eef2f8;
+  --accent-contrast: #ffffff;
+  --code-bg: #f4f6f9;
+  --code-fg: #142033;
+  --font-body: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-head: var(--font-body);
+  --radius: 3px;
+  --fs: 16px;
+  --lh: 1.6;
+  --page-width: 760px;
+}
+
+.cover { border-bottom: 2px solid var(--accent); padding-bottom: 26px; }
+.cover-eyebrow { color: var(--accent); }
+.cover-title { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; }
+.cover-subtitle { font-size: 18px; }
+.cover-meta { color: var(--muted); }
+
+h1, h2, h3 { font-weight: 700; color: var(--accent); }
+h2 { font-size: 23px; margin-top: 2.1em; border-bottom: 1px solid var(--rule); padding-bottom: 6px; }
+h3 { font-size: 18px; color: var(--fg); }
+h5, h6 { color: var(--accent); }
+
+a { color: var(--accent); }
+mark { background: #fff3c4; }
+
+blockquote { border-left: 3px solid var(--accent); color: var(--fg); background: var(--accent-soft); padding: 12px 16px; }
+
+.callout { background: #ffffff; border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: 3px; }
+.callout-label { color: var(--accent); }
+.callout-warning { border-left-color: #b42318; background: #fff8f6; }
+.callout-warning .callout-label { color: #b42318; }
+.callout-tip, .callout-action { background: var(--accent-soft); }
+
+table { border: 1px solid var(--rule); font-size: .93em; }
+th { background: var(--accent); color: #fff; border-bottom: 0; font-weight: 600; }
+td { border-bottom: 1px solid var(--rule); }
+td, th { border-right: 1px solid var(--rule); }
+td:last-child, th:last-child { border-right: 0; }
+tbody tr:nth-child(even) td { background: #f8fafc; }
+
+pre { border: 1px solid var(--rule); }
+li.task { margin: .5em 0 .5em -1.25em; }
+.toc { border: 1px solid var(--rule); padding: 18px 22px; }
+.toc h2 { border: 0; color: var(--accent); }
+.doc-footer { border-top: 1px solid var(--accent); }

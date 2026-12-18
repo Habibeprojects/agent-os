@@ -1,0 +1,56 @@
+{
+  "size": "4x5",
+  "pixels": [
+    1080,
+    1350
+  ],
+  "placement": "feed",
+  "safe_area": [
+    65,
+    81,
+    1015,
+    1269
+  ],
+  "engine": "reshaper",
+  "font_bold": "NotoSansArabic-Bold.ttf",
+  "font_regular": "NotoSansArabic-Regular.ttf",
+  "elements": [
+    {
+      "role": "headline",
+      "text": "الزبون كيختار الرحلة، والطلب كيوصلك فالواتساب",
+      "box": [
+        100,
+        107,
+        980,
+        294
+      ],
+      "inside_safe_area": true,
+      "contrast_ratio": 14.88
+    },
+    {
+      "role": "sub",
+      "text": "مواقع الحجز لوكالات الرحلات والنقل السياحي فمراكش",
+      "box": [
+        116,
+        338,
+        964,
+        384
+      ],
+      "inside_safe_area": true,
+      "contrast_ratio": 15.21
+    },
+    {
+      "role": "cta",
+      "text": "طلب مراجعة مجانية لموقعك",
+      "box": [
+        159,
+        1149,
+        921,
+        1263
+      ],
+      "inside_safe_area": true,
+      "contrast_ratio": 5.41
+    }
+  ],
+  "problems": []
+}

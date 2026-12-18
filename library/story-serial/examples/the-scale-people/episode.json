@@ -1,0 +1,488 @@
+{
+ "series": {
+  "title": "الميزان",
+  "title_en": "The Scale",
+  "episode": 1,
+  "shape": "injustice",
+  "language": "Moroccan Darija (Moroccan Arabic)",
+  "whisper_language": "ar",
+  "whisper_model": "kawtarBld/Morocco-Darija-STT-large-ct2",
+  "style": "realistic live-action documentary-style",
+  "cast_kind": "people",
+  "image_model": "Nano Banana 3",
+  "render": "Looks like an ordinary unedited photograph taken in passing: matte dry skin with uneven tone and small flaws, no shine on any face, natural muted colours, light grain, slightly soft focus.",
+  "aspect": "9:16",
+  "budget_credits": 480
+ },
+ "cast": {
+  "idir": {
+   "name": "Idir",
+   "role": "hero: the honest cousin who weighs the spices",
+   "look": "A 27-year-old Moroccan man: lean build, narrow long face, ears that stick out a little, light olive-tan skin with a few old acne scars on the cheeks, hazel-green eyes set slightly wide, thick straight eyebrows, a nose bent a little to the left from an old break, a short patchy beard that is thin on the cheeks, short curly dark-brown hair receding slightly at the temples. Wears a plain green djellaba with the hood down and a worn tan leather satchel across the chest.",
+   "short": "the lean 27-year-old Moroccan man with a narrow long face, ears that stick out a little, a short patchy beard and short curly dark hair, in a plain green djellaba with a tan leather satchel",
+   "video_short": "the lean young Moroccan spice seller with a short patchy beard, in a plain green djellaba",
+   "voice": "a young man of about 27, soft, sincere, medium pitch, hurt but steady",
+   "person": "man"
+  },
+  "qaddour": {
+   "name": "Qaddour",
+   "role": "villain: the cousin who rigs the scale",
+   "look": "A 46-year-old Moroccan man: stocky build, broad square face with heavy jowls, small deep-set dark eyes under heavy upper lids, thick bushy black eyebrows that almost meet with the left one sitting higher, a large fleshy nose, a salt-and-pepper goatee, dark tan weathered skin, uneven stubble on the cheeks, a mole beside the left nostril. Wears a burgundy djellaba with gold trim and a dark red tarbouch hat.",
+   "short": "the stocky 46-year-old Moroccan man with a broad square face, heavy jowls, thick black eyebrows and a salt-and-pepper goatee, in a burgundy djellaba with gold trim and a dark red tarbouch hat",
+   "video_short": "the stocky middle-aged Moroccan merchant with a grey goatee, in a burgundy djellaba and a dark red tarbouch hat",
+   "voice": "a man of about 46, low, smug and loud, a little nasal",
+   "person": "man"
+  },
+  "hajj": {
+   "name": "the Hajj",
+   "role": "authority: the old uncle who owns the stall",
+   "look": "A 74-year-old Moroccan man: thin build, long face with sunken cheeks and deep wrinkles, sun-weathered brown skin with age spots on the temples, pale brown eyes behind small round wire glasses, large ears, a neatly trimmed white beard, one lower tooth missing. Wears a white djellaba and a white knitted skullcap.",
+   "short": "the thin 74-year-old Moroccan man with a long wrinkled face, a trimmed white beard and small round wire glasses, in a white djellaba and a white knitted skullcap",
+   "voice": "an old grandfather's voice, male, slow, low and a little hoarse, calm but firm",
+   "video_short": "the thin old Moroccan man with a white beard and round glasses, in a white djellaba and a white skullcap",
+   "person": "man"
+  },
+  "itto": {
+   "name": "Itto",
+   "role": "ally: Idir's wife",
+   "look": "A 26-year-old Moroccan woman: oval face with a strong jaw, warm brown skin with freckles across the nose, dark-brown almond eyes with the left one slightly smaller, thick natural eyebrows with a small scar through the right one, a slightly crooked closed-mouth smile, no make-up. Wears a pale blue kaftan with silver embroidery and a white headscarf that shows a little dark hair at the forehead.",
+   "short": "the 26-year-old Moroccan woman with an oval face, a strong jaw and freckles, in a pale blue kaftan and a white headscarf",
+   "video_short": "the young Moroccan woman in a pale blue kaftan and a white headscarf",
+   "voice": "a young woman, warm, steady and reassuring, medium-high pitch",
+   "person": "woman"
+  },
+  "zhor": {
+   "name": "Zhor",
+   "role": "villain's partner: Qaddour's wife",
+   "look": "A 43-year-old Moroccan woman: round full face with a soft double chin, thin sharply arched eyebrows, narrow dark eyes lined with kohl, thin lips with dark plum lipstick, a beauty mark on the chin, fair olive skin with fine lines beside the mouth. Wears a deep purple kaftan with gold embroidery, a purple headscarf and several gold bracelets.",
+   "short": "the 43-year-old Moroccan woman with a round full face and thin arched eyebrows, in a deep purple kaftan with gold embroidery and a purple headscarf",
+   "voice": "a middle-aged woman, quick, sly and bright",
+   "video_short": "the round-faced Moroccan woman in a deep purple kaftan and a purple headscarf",
+   "person": "woman"
+  },
+  "narrator": {
+   "name": "Narrator",
+   "role": "storyteller, last clip only",
+   "on_screen": false,
+   "voice": "a calm man, a storyteller, slow and warm, low pitch"
+  }
+ },
+ "places": {
+  "stall": {
+   "look": "At a Moroccan souk spice stall in the soft open shade of a striped cloth awning on an overcast day: sacks and clay bowls of coloured ground spices (red paprika, yellow turmeric, brown cumin), a wooden counter with a large antique brass balance scale with two hanging pans, a quiet alley with an arched gate behind.",
+   "short": "A Moroccan souk spice stall in the soft open shade of a striped awning on an overcast day, a large brass balance scale on the wooden counter",
+   "ambience": "souk murmur far away"
+  },
+  "backroom": {
+   "look": "In the dim back room of a Moroccan spice shop at night: shelves of glass jars and spice sacks, one hanging brass lantern giving a soft dim warm light that falls evenly on the faces, deep shadows behind, a small dark wooden table with neat stacks of silver coins.",
+   "short": "The dim back room of a spice shop at night, lit by one brass lantern",
+   "ambience": "night room tone"
+  },
+  "home": {
+   "look": "Inside a small, humble Moroccan home in the early evening: blue-and-white zellige tiles on the lower wall, cream plaster above, a low round wooden table with a teapot, a low cushioned bench, a hanging brass lantern, a small arched window showing a violet evening sky; soft dim even light from the window and the lantern.",
+   "short": "A small humble Moroccan home in the early evening, soft dim light",
+   "ambience": "evening room tone"
+  },
+  "alley": {
+   "look": "On an overcast morning, in soft flat grey daylight, at the mouth of a narrow Moroccan souk alley with pink plaster walls: a tiny, wobbly folding wooden table that holds only three small clay bowls of coloured spices and two little glass jars; far behind across the alley, out of focus, a big spice stall with a striped awning.",
+   "short": "The mouth of a narrow souk alley on an overcast morning, a tiny wooden table with a few bowls of spices",
+   "ambience": "morning street sounds far away"
+  }
+ },
+ "clips": [
+  {
+   "n": 1,
+   "beat": "hook",
+   "place": "stall",
+   "mood": "tension",
+   "seconds": 8,
+   "on_screen": [
+    "qaddour",
+    "idir"
+   ],
+   "framing": "mid shot, both shown from the knees up",
+   "still": "On the right, Qaddour leans forward and points an accusing finger at Idir, brows angry. On the left, Idir steps back with wide shocked eyes and both hands raised. The brass scale stands on the counter between them.",
+   "timeline": [
+    {
+     "to": 7.2,
+     "who": "qaddour",
+     "action": "jabs his finger toward Idir, then taps the brass scale",
+     "line": "سمع آ إدير! الميزان ناقص، وانت اللي كتوزن. انت شفّار، كتسرق الناس فالميزان!"
+    },
+    {
+     "to": 8,
+     "action": "Qaddour holds the pointing pose, Idir shakes his head"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "beat": "victim",
+   "place": "stall",
+   "mood": "tension",
+   "seconds": 9,
+   "on_screen": [
+    "idir"
+   ],
+   "still": "Idir stands alone beside the brass scale, one hand on his chest, eyes hurt and sincere, looking toward the right edge of the frame.",
+   "timeline": [
+    {
+     "to": 8,
+     "who": "idir",
+     "action": "keeps one hand on his chest, then rests the other hand gently on the scale",
+     "line": "والله آ ولد عمّي، ما عمّرني نقّصت لشي واحد غرام. هاد الميزان ديال جدّنا، وأنا كنوزن بيه بالحق."
+    },
+    {
+     "to": 9,
+     "action": "He lowers his eyes"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "beat": "verdict",
+   "place": "stall",
+   "mood": "tension",
+   "seconds": 8,
+   "on_screen": [
+    "hajj"
+   ],
+   "still": "The Hajj looks stern and disappointed, leaning on his stick with one hand and holding his other hand out, palm open and empty, toward the left edge of the frame.",
+   "timeline": [
+    {
+     "to": 7.2,
+     "who": "hajj",
+     "action": "shakes his head slowly, then holds his open palm out",
+     "line": "الناس كيشكيو آ إدير. السمعة ديال الحانوت هي كلشي. حطّ السوارت، وخرج من حانوتي."
+    },
+    {
+     "to": 8,
+     "action": "He keeps his palm out, waiting"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "beat": "dignity",
+   "place": "stall",
+   "mood": "tension",
+   "seconds": 8,
+   "moral": true,
+   "on_screen": [
+    "idir"
+   ],
+   "still": "Idir, shoulders low, eyes sad but proud, is setting a big old iron ring holding three large iron keys down on the wooden counter in front of him; the keys are clearly visible.",
+   "timeline": [
+    {
+     "to": 7.3,
+     "who": "idir",
+     "action": "lets go of the keys, straightens up and raises one hand toward the sky",
+     "line": "ها السوارت آ عمّي. الله شاهد عليّا. الحق عمّرو ما كيموت، واخا يتعطّل."
+    },
+    {
+     "to": 8,
+     "action": "He turns to leave"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "beat": "secret",
+   "place": "stall",
+   "mood": "dark",
+   "seconds": 8,
+   "light": "now in the dim orange light of dusk with the lanterns glowing",
+   "on_screen": [
+    "qaddour"
+   ],
+   "still": "Qaddour stands alone behind the counter. With one hand he lifts one round brass pan of the big balance scale and tilts its underside toward the camera: a flat, dark, rusty piece of iron the size of a coin is clearly stuck to the bottom of the pan. He grins slyly, eyes narrowed, looking at the camera.",
+   "timeline": [
+    {
+     "to": 7.5,
+     "who": "qaddour",
+     "action": "taps the piece of iron under the pan with one fingertip, speaking low, almost a whisper",
+     "line": "ضحكت عليه. أنا اللي لصّقت هاد الحديدة تحت الميزان. ودابا الحانوت كلّو ديالي."
+    },
+    {
+     "to": 8,
+     "action": "He lets the pan swing back"
+    }
+   ],
+   "plan_b": "قدّور: «شوفو هاد الحديدة الصغيرة تحت الميزان. هي السرّ. ودابا الحانوت كلّو ديالي.»"
+  },
+  {
+   "n": 6,
+   "beat": "plot",
+   "place": "backroom",
+   "mood": "dark",
+   "seconds": 10,
+   "on_screen": [
+    "zhor",
+    "qaddour"
+   ],
+   "still": "The two stand close together, whispering. On the left, Zhor leans toward Qaddour with a worried, questioning face, one hand raised. On the right, Qaddour holds one finger up in front of his own lips in a hush gesture, eyes sly and narrowed, glancing sideways.",
+   "timeline": [
+    {
+     "to": 3,
+     "who": "zhor",
+     "action": "leans in and whispers, worried",
+     "line": "وإلى عاق بيك عمّك الحاج؟"
+    },
+    {
+     "to": 9.6,
+     "who": "qaddour",
+     "action": "waves one hand dismissively and answers in a low confident whisper",
+     "line": "سكتي! حتى واحد ما غادي يعيق. إدير نيّة، والحاج ما بقاش كيشوف مزيان."
+    },
+    {
+     "to": 10,
+     "action": "Both smile"
+    }
+   ],
+   "plan_b": "قدّور: «ما تخافيش. حتى واحد ما غادي يعيق. إدير نيّة، والحاج كيتيق فيا.» (سؤال زهور كيبقى كيف ما هو)"
+  },
+  {
+   "n": 7,
+   "beat": "gloat",
+   "place": "backroom",
+   "mood": "dark",
+   "seconds": 8,
+   "on_screen": [
+    "zhor"
+   ],
+   "still": "Zhor stands alone in the centre behind the small table covered with neat stacks of silver coins. She looks delighted and greedy, eyes shining, a wide sly smile, both hands hovering over the coins, looking toward the right edge of the frame.",
+   "timeline": [
+    {
+     "to": 7.5,
+     "who": "zhor",
+     "action": "",
+     "line": "والله حتى انت قافز آ راجلي! دابا إدير يبقى مسكين، وحنا نولّيو أغنى ناس فالسوق."
+    },
+    {
+     "to": 8,
+     "action": "She picks up one coin"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "beat": "hurt",
+   "place": "home",
+   "mood": "tender",
+   "seconds": 8,
+   "on_screen": [
+    "idir",
+    "itto"
+   ],
+   "framing": "mid shot",
+   "still": "Idir sits on the low cushioned bench on the left, shoulders dropped, head a little bowed, eyes wet and sad. Itto stands on the right, turned toward him with a worried, caring face, hands together.",
+   "timeline": [
+    {
+     "to": 7.4,
+     "who": "idir",
+     "action": "looks up at Itto, one hand on his chest",
+     "line": "آ إيطو، قلبي مجروح. قدّور قال عليّا شفّار قدّام الناس، والحاج جرّا عليّا من الحانوت."
+    },
+    {
+     "to": 8,
+     "action": "He lowers his head"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "beat": "comfort",
+   "place": "home",
+   "mood": "tender",
+   "seconds": 9,
+   "moral": true,
+   "on_screen": [
+    "itto",
+    "idir"
+   ],
+   "framing": "close mid shot from the chest up",
+   "still": "Itto is the main subject on the right, facing left: she rests one hand gently on Idir's shoulder and looks at him with warm, steady, comforting eyes. Idir sits lower on the left edge of the frame, seen in profile, head bowed, looking down.",
+   "timeline": [
+    {
+     "to": 8.1,
+     "who": "itto",
+     "action": "keeps her hand on his shoulder",
+     "line": "ما تقلقش آ راجلي. ربّي كبير، وما كيضيّعش تعب المظلوم. اللي يدّيه نقيّين عمّرو ما يخاف."
+    },
+    {
+     "to": 9,
+     "action": "Idir slowly lifts his head"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "beat": "decision",
+   "place": "home",
+   "mood": "tender",
+   "seconds": 10,
+   "on_screen": [
+    "itto",
+    "idir"
+   ],
+   "still": "On the right, Itto holds out with both hands an old, heavy brass mortar with its brass pestle standing inside it, offering it toward Idir with an encouraging smile. On the left, Idir, now standing, looks at the mortar with surprised, hopeful eyes, eyebrows raised. The brass mortar is in the centre of the frame between them.",
+   "setup": "There is only ONE brass mortar in the scene and it stays in Itto's hands for the whole shot.",
+   "timeline": [
+    {
+     "to": 7,
+     "who": "itto",
+     "action": "lifts the mortar a little toward him",
+     "line": "خود هاد المهراز ديال مّي. دُقّ العطرية بيدّيك، وبيع فراس الدرب. الناس كيعرفو ريحة الحلال."
+    },
+    {
+     "to": 9.8,
+     "who": "idir",
+     "action": "puts one hand on his chest and smiles for the first time",
+     "line": "كلامك ردّ ليّا الروح. غدّا نبدا."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "beat": "mockery",
+   "place": "alley",
+   "mood": "tension",
+   "seconds": 9,
+   "on_screen": [
+    "idir",
+    "qaddour"
+   ],
+   "framing": "mid shot, both shown from the knees up",
+   "still": "On the left, Idir stands behind the tiny table and looks up, calm and serious; both are adult men of about the same height, Idir lean and Qaddour stocky. On the right, Qaddour stands in front of the little table laughing at it, head tilted back, one hand on his round belly and the other pointing down at the table.",
+   "timeline": [
+    {
+     "to": 8.6,
+     "who": "qaddour",
+     "action": "points at the little table, laughing between the sentences",
+     "line": "شنو هادشي آ إدير؟ طبيلة وجوج قرعات؟ شكون غادي يشري من عند شفّار؟ آجي خدم عندي حمّال!"
+    },
+    {
+     "to": 9,
+     "action": "Qaddour keeps grinning"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "beat": "refusal",
+   "place": "alley",
+   "mood": "tension",
+   "seconds": 10,
+   "moral": true,
+   "on_screen": [
+    "idir"
+   ],
+   "still": "Idir stands alone behind his tiny table, very straight, chin up, shoulders back, one hand on his chest, eyes calm, brave and dignified, looking up toward the right edge of the frame.",
+   "timeline": [
+    {
+     "to": 9.4,
+     "who": "idir",
+     "action": "stands tall, then points one hand toward the big stall across the alley",
+     "line": "ما نخدمش عند اللي ظلمني. الرزق بيد الله، ماشي بيدّك آ قدّور. وغادي يجي نهار، السوق كلّو يعرف شكون الشفّار ديال بصّح."
+    },
+    {
+     "to": 10,
+     "action": "He lowers his hand, steady"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "beat": "hope",
+   "place": "alley",
+   "mood": "hope",
+   "seconds": 9,
+   "on_screen": [
+    "idir",
+    "itto"
+   ],
+   "still": "On the left, Idir stands behind his tiny table. On the right, Itto has just arrived and holds up in one raised hand a small, old, hand-held brass balance scale: a short brass beam hanging from a ring, with two small round brass pans on thin chains. She smiles warmly at him. Idir looks at the little scale, deeply touched, eyes shining, one hand reaching toward it. Both are adults of the same height. The small hand scale is in the centre of the frame between them.",
+   "timeline": [
+    {
+     "to": 5.9,
+     "who": "itto",
+     "action": "holds the little scale up between them",
+     "line": "جبت ليك الميزان الصغير ديال جدّك. بيه بدا، وبيه غادي تبدا."
+    },
+    {
+     "to": 8.3,
+     "who": "idir",
+     "action": "takes the little scale in both hands",
+     "line": "الله يرضي عليك آ إيطو."
+    },
+    {
+     "to": 9,
+     "action": "They smile at each other"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "beat": "cliffhanger",
+   "place": "alley",
+   "mood": "hope",
+   "seconds": 12,
+   "on_screen": [
+    "idir",
+    "itto"
+   ],
+   "framing": "mid shot",
+   "still": "Idir and Itto stand side by side behind the tiny table, both adults of the same height, seen from a three-quarter back angle, looking across the alley at the big spice stall with the striped awning. Idir holds the small brass hand scale; its two pans swing gently.",
+   "timeline": [
+    {
+     "to": 11.3,
+     "who": "narrator",
+     "action": "Idir hangs the little scale over his table and both keep looking at the big stall",
+     "line": "واش غادي يقدر إدير يرجّع سمعتو بميزان صغير؟ وواش غادي يعيق الحاج بالحديدة المخبّية؟ كتبو لينا فالتعليقات، وتبّعونا للحلقة الجاية."
+    },
+    {
+     "to": 12,
+     "action": "They stand still"
+    }
+   ]
+  }
+ ],
+ "card": {
+  "title": "الميزان",
+  "part": "الحلقة 1",
+  "cta": "تبّعونا باش توصلكم الحلقة 2",
+  "seconds": 2.4,
+  "background": "1c1014"
+ },
+ "music": {
+  "scale": "hijaz",
+  "bpm": 92,
+  "db": -13
+ },
+ "covers": {
+  "start": {
+   "place": "stall",
+   "on_screen": [
+    "idir",
+    "qaddour"
+   ],
+   "mood": "emotional",
+   "art": "In the foreground, centre-left, from the chest up: Idir looks straight at the viewer with red wet eyes and one tear on his cheek, brows raised, hurt and shocked, one hand on his chest. Large behind and above him on the right: Qaddour with a sly triumphant smirk and narrowed eyes, pointing an accusing finger down at Idir. Between them: the brass balance scale, clearly tilted, one pan much lower than the other.",
+   "light": "late afternoon under the awning: soft even light on both faces, the alley behind them darker and cooler so the two faces and the brass scale stand out",
+   "label": "الحلقة الأولى",
+   "layout": "split"
+  },
+  "end": {
+   "place": "stall",
+   "on_screen": [
+    "hajj",
+    "qaddour"
+   ],
+   "mood": "suspense",
+   "art": "In the foreground, right of centre, from the chest up: the Hajj bends close over the brass balance scale on the counter and lifts one of its brass pans with one hand, squinting suspiciously through his round glasses at the underside of the pan, where a small dark iron disc is stuck. Behind him on the left, half in shadow: Qaddour watches with wide frightened eyes, teeth clenched, both hands gripping his own djellaba.",
+   "light": "dusk under the awning: a hanging lantern gives a soft dim warm light on the Hajj's face and on the scale, the alley behind in deep blue shadow",
+   "label": "الحلقة الثانية قريباً"
+  },
+  "start_seconds": 0.3
+ }
+}

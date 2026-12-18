@@ -1,0 +1,83 @@
+{
+  "title": "The Receipt",
+  "language": "English",
+  "shape": "known_format",
+  "premise": "On her wedding night, a lemon bride finds the receipt: her mother-in-law paid for the whole wedding, and wants every coin back by Friday.",
+  "promise": "Will Lima clear the debt by Friday without losing her marriage?",
+  "payoff_words": ["stamped paid", "sells the ring", "her wedding ring"],
+  "known_situation": "Two families fighting over who pays for the wedding, in front of everyone, at the kitchen table.",
+  "contrast": "Four small glossy fruits in wedding clothes argue about a debt with the seriousness of a court.",
+  "viewer_job": "Vote after every episode: who should pay, the bride, the groom or the mother?",
+  "spine": {
+    "hero": "lima",
+    "want": "To tear up the receipt and owe this family nothing.",
+    "need": "To accept that the debt is real, pay it herself, and stop asking the table for permission.",
+    "opponent": "rosa",
+    "opponent_logic": "I sold my shop for this wedding. Somebody pays me back.",
+    "cost": "Her wedding ring: she sells it to close the debt."
+  },
+  "prop": {"name": "the receipt", "word": "receipt", "plant": 1, "flip": 4, "payoff": 5},
+  "threads": [
+    {"id": "who_signed", "opens": 1, "closes": 2},
+    {"id": "the_ring", "opens": 1, "closes": 5},
+    {"id": "who_is_really_owed", "opens": 2, "closes": 4},
+    {"id": "rosas_shop", "opens": 1, "closes": 5}
+  ],
+  "episodes": [
+    {
+      "n": 1,
+      "question": "Who really pays for this wedding?",
+      "knows": {"audience": "Tom's fingers are stained with ink: he may have signed the debt in Lima's name", "hero": "the debt is hers alone and someone signed it in her name", "opponent": "the debt is in the bride's name and falls due on Friday"},
+      "turn": "Lima thinks the family will pay together; the family council reads the paper: owed by the bride, alone.",
+      "cliffhanger": {
+        "kind": "revelation",
+        "moment": "Lima finds her own signature at the bottom of the receipt: \"But I never signed this.\" Behind her, Tom hides ink-stained fingers.",
+        "new_problem": "Someone signed the debt in her name, so she cannot simply refuse it."
+      }
+    },
+    {
+      "n": 2,
+      "opens_on": "Tom admits it: he signed for her, \"it was only paper\".",
+      "question": "Can the wedding gift envelopes clear the debt before Friday?",
+      "knows": {"audience": "the envelopes were Rosa's own money, and the caterer holds a second, longer receipt", "hero": "the envelopes were Rosa's own money", "opponent": "the guests only gave back what she handed them"},
+      "turn": "The envelopes add up to the exact total, then Rosa shows that every envelope was her own money, given to the guests to save face.",
+      "cliffhanger": {
+        "kind": "arrival",
+        "moment": "A knock. The caterer, a stern onion, stands in the doorway holding a second, longer receipt.",
+        "new_problem": "Rosa never paid the caterer: the family owes twice, and Rosa is a debtor too."
+      }
+    },
+    {
+      "n": 3,
+      "opens_on": "The caterer reads his total aloud and gives the family until sunrise on Friday.",
+      "question": "Who is the family's real enemy, Rosa or the debt?",
+      "knows": {"audience": "the shop money went somewhere else, and the caterer blames Rosa", "hero": "Rosa sold her shop for nothing", "opponent": "the caterer can prove she owes him too"},
+      "turn": "The council votes Lima out of the house; then Lima learns Rosa sold the shop for nothing, because the money went somewhere else.",
+      "cliffhanger": {
+        "kind": "reversal",
+        "moment": "The caterer points at Rosa, not Lima. The accuser sits in the accused's chair and Lima holds the paper that can sink her.",
+        "new_problem": "Lima now has power over Rosa, and one day to decide how to use it."
+      }
+    },
+    {
+      "n": 4,
+      "opens_on": "Lima does not use the paper against Rosa; she asks where the shop money went.",
+      "question": "What did forty thousand really buy?",
+      "knows": {"audience": "the ring on Lima's hand was bought by Tom with his mother's shop", "hero": "the ring on Lima's hand was bought by Tom with his mother's shop", "opponent": "where her shop money went"},
+      "turn": "One line on the receipt was never food or music: the ring on Lima's hand. Tom bought it with his mother's shop.",
+      "cliffhanger": {
+        "kind": "decision",
+        "moment": "Dawn light. The ring in one hand, the receipt in the other, the caterer's knock at the door. Cut before she chooses.",
+        "new_problem": "Keep the ring and let Rosa lose everything, or give up the one thing that was hers."
+      }
+    },
+    {
+      "n": 5,
+      "opens_on": "Lima opens the door and puts the ring in the caterer's hand.",
+      "question": "What is left of a marriage when the debt is paid?",
+      "knows": {"audience": "the debt is paid with the ring, and Lima keeps the receipt", "hero": "the debt is paid with the ring", "opponent": "the bride paid with her own ring"},
+      "turn": "The receipt comes back stamped paid; Lima does not tear it up, she hangs it where the wedding photo was.",
+      "ending": "Rosa lays one more plate at the head of the table. Lima sits there, bare hand on the stamped receipt, and Tom washes the dishes."
+    }
+  ]
+}

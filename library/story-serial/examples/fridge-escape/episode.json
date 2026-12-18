@@ -1,0 +1,159 @@
+{
+ "series": {
+  "title": "هروب الكوزينة",
+  "title_en": "Kitchen Escape",
+  "episode": 1,
+  "shape": "escape",
+  "cast_kind": "produce",
+  "voice_mode": "flow",
+  "language": "Moroccan Darija (Moroccan Arabic)",
+  "accent": "authentic everyday Moroccan Darija accent (Casablanca/Marrakech street cadence), natural colloquial Moroccan pronunciation — never Modern Standard Arabic, never Egyptian or Gulf Arabic",
+  "whisper_language": "ar",
+  "whisper_model": "kawtarBld/Morocco-Darija-STT-large-ct2",
+  "style": "3D animated family-film",
+  "render": "Soft stylised CGI, real organic vegetable skin textures, big glossy expressive eyes, warm kitchen lighting, shallow depth of field.",
+  "aspect": "9:16",
+  "budget_credits": 250
+ },
+ "cast": {
+  "batata": {
+   "name": "Batata",
+   "role": "hero: a panicked but clever little potato trying to escape the tagine",
+   "look": "a short plump living anthropomorphic potato standing upright on two tiny stubby brown legs, realistic dusty tan potato skin with tiny dimples, big round worried hazel eyes and a wide expressive mouth built cleanly into the potato body (no human nose), two tiny brown cartoon arms, wearing a tiny faded navy wool beanie tilted on top and a small white bandage strip on one cheek.",
+   "short": "the short plump living potato with a faded navy wool beanie and a small white cheek bandage",
+   "video_short": "the small worried living potato character in a navy wool beanie",
+   "voice": "a young Moroccan man, quick, nervous, medium-high pitch, energetic",
+   "pitch_band": "mid"
+  },
+  "felfel": {
+   "name": "Felfel",
+   "role": "hot-headed brave chili pepper who hatches wild escape plans",
+   "look": "a tall slender living anthropomorphic bright-red chili pepper standing upright on two thin green stem legs, glossy shiny red pepper skin, curled green stem on top like messy hair, fierce thick black eyebrows, sharp amber eyes and a confident crooked grin built cleanly into the pepper body (no human nose), two thin green arms, wearing a tiny black-and-white checkered kitchen scarf tied around his neck.",
+   "short": "the tall slender glossy red chili pepper with a green stem tuft and a tiny black-and-white checkered neck scarf",
+   "video_short": "the tall red chili pepper character in a tiny checkered neck scarf",
+   "voice": "a confident young Moroccan man, fast, bold, slightly raspy, medium-low pitch",
+   "pitch_band": "low"
+  },
+  "basla": {
+   "name": "Lalla Basla",
+   "role": "wise dramatic old red onion who knows every kitchen trap",
+   "look": "a round elderly living anthropomorphic red onion standing upright on two tiny purplish root legs, papery glossy deep-purple onion skin with natural vertical lines, dry curled golden sprouts on top like a bun, big tired expressive eyes behind tiny round wire glasses, a warm expressive mouth built cleanly into the onion body (no human nose), wearing a small cream knitted kitchen shawl over her shoulders.",
+   "short": "the round elderly purple red onion with tiny wire glasses and a small cream knitted shawl",
+   "video_short": "the elderly purple onion character with tiny glasses and a cream shawl",
+   "voice": "an elderly Moroccan grandmother, warm, dry, dramatic and sharp, medium-high pitch",
+   "pitch_band": "high"
+  },
+  "narrator": {
+   "name": "Narrator",
+   "role": "playful storyteller, last clip only",
+   "on_screen": false,
+   "voice": "a lively Moroccan storyteller, male, warm, suspenseful, low pitch",
+   "pitch_band": "low"
+  }
+ },
+ "places": {
+  "counter": {
+   "look": "On a towering tiled Moroccan kitchen counter beside a huge wooden cutting board: a giant gleaming stainless-steel kitchen knife lying flat behind, a bubbling clay tagine pot steaming in the blurred background, warm sunlit kitchen tiles, giant scale compared to tiny living vegetables.",
+   "short": "A giant Moroccan kitchen cutting board with a huge knife and a steaming tagine blurred behind",
+   "ambience": "soft kitchen bubbling pot far away"
+  },
+  "fridge": {
+   "look": "Inside a cold bright-white refrigerator vegetable drawer with frosted glass shelves towering above: misty chilled blue-white light, giant glass jars and milk bottles looming behind, cold condensation droplets on the plastic bin.",
+   "short": "Inside a cold brightly lit refrigerator vegetable drawer with giant glass jars behind",
+   "ambience": "soft fridge hum"
+  }
+ },
+ "clips": [
+  {
+   "n": 1, "beat": "hook", "place": "counter", "mood": "tension", "seconds": 8,
+   "on_screen": ["batata", "felfel"], "framing": "mid shot on the cutting board",
+   "still": "On the left, Batata stands trembling on the giant wooden cutting board, eyes huge and terrified, pointing back toward the steaming tagine. On the right, Felfel stands a head taller than Batata, leaning forward boldly with one thin green arm raised. The huge gleaming knife lies flat behind them.",
+   "timeline": [
+    {"to": 7.2, "who": "batata", "action": "points frantically toward the steaming tagine behind them", "line": "شوف آ فلفل! الكوكوط كتصفر والطاجين سخون، ومول الدار جاب الموس. والله حتى غادي نطيبو اليوم!"},
+    {"to": 8, "action": "Batata shivers while Felfel narrows his eyes bravely"}
+   ]
+  },
+  {
+   "n": 2, "beat": "plan", "place": "counter", "mood": "tension", "seconds": 8,
+   "on_screen": ["felfel", "batata"],
+   "still": "On the right, Felfel puffs out his glossy red chest, pointing a thin green finger up toward the edge of the counter, grinning boldly. On the left, Batata looks up at him wide-eyed and doubtful, paws clutching his navy beanie.",
+   "timeline": [
+    {"to": 7.3, "who": "felfel", "action": "points boldly toward the counter edge with a confident grin", "line": "اسكت آ الخواف! ما غادي نطيب ما والو. غادي نتدحرجو للثلاجة ونتخبّاو مورا الحليب قبل ما يرجع."},
+    {"to": 8, "action": "Batata blinks in disbelief"}
+   ]
+  },
+  {
+   "n": 3, "beat": "obstacle", "place": "fridge", "mood": "dark", "seconds": 9,
+   "on_screen": ["basla", "batata"],
+   "still": "Inside the misty blue fridge drawer. On the right, Lalla Basla sits calmly adjusting her tiny wire glasses and pointing up at the heavy frozen glass lid blocking the drawer. On the left, Batata stands panting at the same height as Lalla Basla, looking up in horror.",
+   "timeline": [
+    {"to": 8.2, "who": "basla", "action": "adjusts her tiny glasses and taps the heavy frosted glass wall", "line": "فين غادي آ ولدي؟ الثلاجة مسدودة من الفوق، واللي دخل هنا ما كيخرجش غير نيشان للطاجين."},
+    {"to": 9, "action": "Batata drops his shoulders in panic"}
+   ]
+  },
+  {
+   "n": 4, "beat": "near_miss", "place": "fridge", "mood": "tension", "seconds": 8, "moral": true,
+   "on_screen": ["felfel", "basla"],
+   "still": "On the left, Felfel leans near the frosted drawer edge holding a tiny wooden toothpick like a crowbar, squinting stubbornly. On the right, Lalla Basla shakes her head with one hand on her hip, eyes sharp behind her glasses.",
+   "timeline": [
+    {"to": 7.3, "who": "basla", "action": "shakes her head calmly while looking at Felfel's tiny toothpick", "line": "القوة بلا عقل غير صداع آ فلفل. اللي بغى يهرب، خصّو يخدم راسو ماشي غير يغوّت."},
+    {"to": 8, "action": "Felfel pauses, thinking"}
+   ]
+  },
+  {
+   "n": 5, "beat": "bold_move", "place": "counter", "mood": "hope", "seconds": 8,
+   "on_screen": ["batata"],
+   "still": "Back on the sunlit cutting board, Batata stands alone beside a small shiny silver teaspoon lying near the edge, his worried eyes suddenly lighting up with a bright clever smile, one tiny arm tapping the spoon.",
+   "timeline": [
+    {"to": 7.3, "who": "batata", "action": "taps the shiny silver teaspoon excitedly with a big grin", "line": "بلّاتي! عندي فكرة! إلا طحنا فوق هاد المعلقة، غادي ندوزو تحت الباب قبل ما يشوفنا حتى واحد!"},
+    {"to": 8, "action": "Batata nods proudly"}
+   ]
+  },
+  {
+   "n": 6, "beat": "twist", "place": "counter", "mood": "dark", "seconds": 8,
+   "on_screen": ["felfel", "batata"],
+   "still": "On the right, Felfel freezes with wide shocked eyes looking straight up at a huge dark shadow falling across the cutting board; on the left, Batata grabs his navy beanie in panic as the silver teaspoon shakes beside them.",
+   "timeline": [
+    {"to": 7.2, "who": "felfel", "action": "freezes and points straight up at the giant looming shadow", "line": "ويلي آ بطاطا! شكون جا؟ مول الدار رجع، وراها الكوكوط بدات تصفر بصح!"},
+    {"to": 8, "action": "Both freeze staring upward"}
+   ]
+  },
+  {
+   "n": 7, "beat": "cliffhanger", "place": "counter", "mood": "hope", "seconds": 10,
+   "on_screen": ["batata", "felfel"],
+   "still": "Batata on the left and Felfel on the right stand side by side perched at the tip of the shiny silver teaspoon on the edge of the cutting board, staring down into the sunlit kitchen below, mouths tightly closed, brave and nervous.",
+   "timeline": [
+    {"to": 9.3, "who": "narrator", "action": "Batata and Felfel hold hands tightly on the edge of the silver teaspoon as steam rises behind them", "line": "واش غادي يقدرو بطاطا وفلفل يهربو قبل ما يطيحو فالطاجين؟ كتبو لينا شكون غادي يسلك، وتبّعونا للحلقة الجاية."},
+    {"to": 10, "action": "Both hold their breath on the edge"}
+   ]
+  }
+ ],
+ "card": {
+  "title": "هروب الكوزينة",
+  "part": "الحلقة 1",
+  "cta": "تبّعونا باش توصلكم الحلقة 2",
+  "seconds": 2.4,
+  "background": "1a1410"
+ },
+ "covers": {
+  "start": {
+   "place": "counter", "on_screen": ["batata", "felfel"], "mood": "emotional",
+   "art": "Close-up from the middle up on the wooden cutting board: on the left, Batata in his navy beanie looks straight at the viewer with huge terrified glossy eyes and hands on his cheeks; on the right, Felfel leans in with fierce determined eyes pointing forward; right behind them in warm dramatic steam rises a giant gleaming kitchen knife and a steaming clay tagine.",
+   "light": "dramatic warm kitchen sunlight with golden rim light on the glossy red pepper and dusty potato, deep warm shadows behind",
+   "label": "الحلقة الأولى",
+   "layout": "split"
+  },
+  "end": {
+   "place": "counter", "on_screen": ["batata", "felfel"], "mood": "suspense",
+   "art": "Close-up of Batata and Felfel balancing nervously on the tip of a giant silver teaspoon over the edge of the kitchen counter while a dark looming shadow falls across the steaming clay tagine behind them.",
+   "light": "high-contrast warm kitchen spotlight cutting through cool indigo shadows, bright specular glint on the silver spoon",
+   "label": "الحلقة الثانية قريباً"
+  },
+  "start_seconds": 0.3
+ },
+ "music": {
+  "scale": "hijaz",
+  "bpm": 104,
+  "db": -13
+ }
+}

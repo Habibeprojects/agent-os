@@ -1,0 +1,58 @@
+{
+  "_help": "Default starting point: replace every value, use judgement for stages and themes. vault.root must be an absolute path with forward slashes ($HOME is not expanded). Fill in slug and title first (enough for Phases 1-2). Design stages and themes after you have seen the lesson titles, before Phase 4. Keys starting with _ are ignored. See references/06-config-schema.md.",
+  "slug": "my-course",
+  "title": "My Course",
+  "topic": "what the course teaches, in one phrase (goes into the analyst briefs)",
+  "source": {
+    "platform": "skool",
+    "community": "community-slug",
+    "label": "My Course (Skool) - Creator Name",
+    "description": "Source: the My Course classroom on Skool, signed-in scrape on YYYY-MM-DD."
+  },
+  "stages": {
+    "_help": "Topic tags analysts may assign to a lesson (slug: label). Design 12-25 tags for THIS course: every stage of the journey it teaches plus 'mindset' and 'other'. Tags drive filters in the HTML, topic nodes in the graph and the theme mapping below.",
+    "mindset": "Mindset",
+    "stage-one": "Stage one",
+    "stage-two": "Stage two",
+    "other": "Other"
+  },
+  "themes": [
+    {
+      "id": "T0",
+      "chapterName": "The Creator's System End to End",
+      "stages": [],
+      "lessons": [],
+      "scope": "Optional spine chapter: the lessons where the creator teaches their own sequence (list lesson numbers). Synthesis reads these notes directly."
+    },
+    {
+      "id": "T1",
+      "chapterName": "First Theme Title",
+      "stages": ["stage-one"],
+      "lessons": [],
+      "scope": "What this chapter covers, for the synthesis agent.",
+      "keywords": "grep keywords, comma separated"
+    }
+  ],
+  "guide": {
+    "output": "my-course-digest.html",
+    "generated": "YYYY-MM-DD",
+    "eyebrow": "My Course classroom · Creator · digest built YYYY-MM-DD",
+    "heading": "Everything My Course teaches, without watching N hours",
+    "caveat": "Who profits from this course and why its numbers are self-reported.",
+    "source": "Source: the My Course classroom on Skool, signed-in scrape on YYYY-MM-DD."
+  },
+  "vault": {
+    "root": "<absolute path of your vault>/Obsidian Vault",
+    "folder": "30 Resources/My Course",
+    "projects": "10 Projects",
+    "lessonPrefix": "MC",
+    "hubName": "My Course - Hub",
+    "watchName": "My Course - Watch List",
+    "chapterPrefix": "My Course - ",
+    "planNote": "My Course Personal Action Plan",
+    "tags": ["my-course", "course"],
+    "related": ["Existing Note Name One", "Existing Note Name Two"],
+    "backlinks": ["10 Projects/An Existing Project Note.md"],
+    "graphPrefix": "mc"
+  }
+}

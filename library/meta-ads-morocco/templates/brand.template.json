@@ -1,0 +1,53 @@
+{
+  "_how_to_use": "One file per client: brand.json in the client workspace (scripts/workspace.py init). Facts that outlive a single campaign. Update after every run.",
+  "brand": null,
+  "industry": null,
+  "voice": {
+    "tone": null,
+    "darija_spelling_choices": {},
+    "words_to_use": [],
+    "words_to_avoid": []
+  },
+  "proof_library": [],
+  "delivery": {
+    "carrier": null,
+    "zones_served_well": [],
+    "zones_to_exclude": [],
+    "delay_days": null,
+    "fee_mad": null,
+    "open_before_pay": false
+  },
+  "measured_rates": {
+    "confirm_rate": null,
+    "delivery_rate": null,
+    "chat_to_order_rate": null,
+    "as_of": null,
+    "sample_size": null
+  },
+  "account_benchmarks": {
+    "cpm_mad": null,
+    "link_ctr_pct": null,
+    "hook_rate_pct": null,
+    "hold_rate_pct": null,
+    "cost_per_result_mad": null,
+    "as_of": null
+  },
+  "account": {
+    "ad_account_name": null,
+    "ad_account_id": null,
+    "currency": null,
+    "time_zone": null,
+    "page": null,
+    "instagram": null,
+    "dataset": null
+  },
+  "result_definition": null,
+  "target_cost_per_result_mad": null,
+  "browser_stage": {
+    "stage": 0,
+    "date": null,
+    "note": "0 none, 1 read-only tour done, 2 supervised draft done, 3 real builds"
+  },
+  "banned_claims": [],
+  "notes": []
+}

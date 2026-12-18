@@ -1,0 +1,100 @@
+<!doctype html>
+<!-- X vs Y animated infographic. Default template: restyle freely, keep the contract:
+     window.__D (seconds), window.seek(t), render(t) is a pure function of t, "?render" disables auto-play.
+     Text is always drawn here (never inside generated art). Replace every [bracketed] text. -->
+<html><head><meta charset="utf-8"><title>[Title]</title>
+<style>
+:root{--bg:#EEE6DB;--ink:#1C1A17;--muted:#6B655C;--a:#1F9E8F;--aSoft:#DDF0EC;--b:#EE6A1F;--bSoft:#FCE6D8;--red:#D7362B;--card:#FFFDF9}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+.abs{position:absolute}
+#tag{left:0;right:0;top:40px;text-align:center}
+#tag span{display:inline-block;background:var(--ink);color:#fff;font-size:22px;font-weight:700;letter-spacing:.08em;padding:9px 18px;border-radius:999px}
+#title{left:0;right:0;top:92px;text-align:center;font-size:82px;font-weight:800;letter-spacing:-.02em;line-height:1}
+#title .a{color:var(--a)} #title .b{color:var(--b)} #title .vs{font-size:56px;margin:0 14px;font-weight:700}
+#sub{left:0;right:0;top:190px;text-align:center;font-size:36px;font-weight:600;color:var(--muted)}
+.panel{top:256px;width:490px;height:470px;border-radius:28px;border:4px solid;overflow:hidden}
+#pL{left:40px;border-color:var(--a)} #pR{left:550px;border-color:var(--b)}
+.ph{height:78px;display:flex;flex-direction:column;justify-content:center;padding:0 24px;color:#fff}
+#pL .ph{background:var(--a)} #pR .ph{background:var(--b)}
+.ph b{font-size:34px;font-weight:800} .ph i{font-style:normal;font-size:21px;font-weight:600;opacity:.92}
+.stage{position:absolute;left:0;right:0;top:78px;bottom:0}
+/* character poses: Flow art on the page colour; a soft round mask hides the square edge */
+.bot{position:absolute;width:322px;height:322px;left:-18px;bottom:-6px;object-fit:cover;
+ -webkit-mask-image:radial-gradient(closest-side,#000 78%,transparent 100%);mask-image:radial-gradient(closest-side,#000 78%,transparent 100%)}
+.bot.placeholder{background:rgba(0,0,0,.08);border-radius:50%}
+.ui{position:absolute;background:var(--card);border-radius:20px;box-shadow:0 10px 30px rgba(40,30,20,.16);padding:18px 20px;width:240px;right:18px}
+.ui .t{font-size:17px;color:var(--muted);font-weight:600} .ui .q{font-size:24px;font-weight:800;line-height:1.2}
+.row{position:absolute;left:40px;width:1000px;height:86px;display:grid;grid-template-columns:1fr 230px 1fr}
+.cell{display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;text-align:center;padding:0 12px}
+.cL{background:var(--aSoft);border-radius:20px 0 0 20px} .cR{background:var(--bSoft);border-radius:0 20px 20px 0}
+.lab{display:flex;align-items:center;justify-content:center;background:var(--ink);color:#fff;font-size:24px;font-weight:700;text-align:center;padding:0 12px}
+.stamp{display:inline-block;color:var(--red);border:5px solid var(--red);border-radius:14px;padding:2px 18px;font-size:40px;font-weight:900}
+#foot{left:40px;width:1000px;top:1166px;height:150px;background:var(--ink);color:#fff;border-radius:24px;padding:22px 28px}
+#foot .q{font-size:27px;font-weight:700;line-height:1.28} #foot .q em{font-style:normal;color:#FFB48A}
+#foot .s{font-size:16px;color:#BDB6AA;margin-top:10px}
+#brand{right:46px;top:1322px;font-size:15px;color:var(--muted);font-weight:700}
+</style></head>
+<body>
+<div id="tag" class="abs"><span>[CONTEXT · DATE]</span></div>
+<div id="title" class="abs"><span class="a">[X]</span><span class="vs">vs</span><span class="b">[Y]</span></div>
+<div id="sub" class="abs">[The question the viewer cares about?]</div>
+
+<div id="pL" class="panel abs"><div class="ph"><b>[X]</b><i>[X in four words]</i></div>
+  <div class="stage">
+    <div id="aStart" class="bot placeholder"></div><div id="aEnd" class="bot placeholder"></div>
+    <div id="aCard" class="ui" style="top:26px"><div class="t">[setup line]</div><div class="q">[what X does]</div></div>
+  </div></div>
+<div id="pR" class="panel abs"><div class="ph"><b>[Y]</b><i>[Y in four words]</i></div>
+  <div class="stage">
+    <div id="bStart" class="bot placeholder"></div><div id="bEnd" class="bot placeholder"></div>
+    <div id="bCard" class="ui" style="top:26px"><div class="t">[setup line]</div><div class="q">[what Y does]</div></div>
+  </div></div>
+
+<div id="r1" class="row" style="top:748px"><div class="cell cL">[X answer]</div><div class="lab">[Question 1]</div><div class="cell cR">[Y answer]</div></div>
+<div id="r2" class="row" style="top:848px"><div class="cell cL">[X answer]</div><div class="lab">[Question 2]</div><div class="cell cR">[Y answer]</div></div>
+<div id="r3" class="row" style="top:948px"><div class="cell cL">[X answer]</div><div class="lab">[Question 3]</div><div class="cell cR">[Y answer]</div></div>
+<div id="r4" class="row" style="top:1048px"><div class="cell cL"><span class="stamp" id="s1">[A]</span></div><div class="lab">[Payoff question]</div><div class="cell cR"><span class="stamp" id="s2">[B]</span></div></div>
+
+<div id="foot" class="abs"><div class="q">[Source name]: <em>"[exact quote from the source]"</em></div>
+  <div class="s">[Document, section, version/date]. [Which numbers are illustrations.]</div></div>
+<div id="brand" class="abs">[brand]</div>
+
+<script>
+const D = 13.0;                       // loop length in seconds
+const $ = (id) => document.getElementById(id);
+const cl = (x) => Math.max(0, Math.min(1, x));
+const pr = (t, a, d) => cl((t - a) / d);                 // 0..1 progress of a move starting at a, lasting d
+const eo = (x) => 1 - Math.pow(1 - x, 3);                 // ease out
+const back = (x) => { const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+function set(el, o, tr) { el.style.opacity = o; if (tr !== undefined) el.style.transform = tr; }
+function inUp(id, t, a, d = .45, dy = 30) { const p = eo(pr(t, a, d)); set($(id), p, `translateY(${(1 - p) * dy}px)`); }
+function pop(id, t, a, d = .4) { const p = pr(t, a, d); set($(id), cl(p * 2), `scale(${.6 + .4 * back(p)})`); }
+function swap(fromId, toId, t, a, d = .3) { const p = pr(t, a, d); set($(fromId), 1 - p); set($(toId), p); }
+
+function render(t) {
+  // frame 0 is the thumbnail and the loop restart: header, panels and first poses are on screen from t = 0
+  ['tag', 'title', 'sub', 'pL', 'pR'].forEach((id) => set($(id), 1, 'none'));
+  // beats (one meaning per move; see references/design.md)
+  pop('aCard', t, 1.1); swap('aStart', 'aEnd', t, 2.9);
+  pop('bCard', t, 3.2); swap('bStart', 'bEnd', t, 5.1);
+  [['r1', 6.0], ['r2', 6.8], ['r3', 7.6], ['r4', 8.5]].forEach(([id, a]) => inUp(id, t, a, .45, 26));
+  [['s1', 9.2], ['s2', 9.45]].forEach(([id, a]) => { const p = pr(t, a, .28); set($(id), p > 0 ? 1 : 0, `rotate(-7deg) scale(${2.2 - 1.2 * eo(p)})`); });
+  inUp('foot', t, 10.2, .5, 30); inUp('brand', t, 10.5, .4, 10);
+  // loop out: the last ~0.45 s fades the story and returns the poses to frame 0, so the loop has no jump
+  const f = pr(t, D - .55, .45);
+  if (f > 0) {
+    ['aCard', 'bCard', 'r1', 'r2', 'r3', 'r4', 'foot', 'brand'].forEach((id) => { $(id).style.opacity = (1 - f) * Number($(id).style.opacity); });
+    set($('aEnd'), 1 - f); set($('aStart'), f); set($('bEnd'), 1 - f); set($('bStart'), f);
+  }
+}
+window.__D = D; window.__W = 1080; window.__H = 1350;
+let paused = false;
+window.seek = (t) => { paused = true; render(t); };
+if (!new URLSearchParams(location.search).has('render')) {
+  const t0 = performance.now();
+  const loop = () => { if (paused) return; render(((performance.now() - t0) / 1000) % D); requestAnimationFrame(loop); };
+  loop();
+} else render(0);
+</script>
+</body></html>

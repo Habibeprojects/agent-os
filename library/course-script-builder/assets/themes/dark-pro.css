@@ -1,0 +1,61 @@
+/* dark-pro — dark UI look. Screen-first: great as an HTML deliverable or a
+   PDF that will be read on a laptop. Heavy on ink if actually printed. */
+
+:root {
+  --bg: #0f1115;
+  --fg: #e6e9ef;
+  --muted: #98a2b3;
+  --rule: #262b35;
+  --accent: #4ade80;
+  --accent-soft: #172019;
+  --code-bg: #161a21;
+  --code-fg: #e6e9ef;
+  --font-body: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: var(--font-body);
+  --radius: 10px;
+  --fs: 16px;
+}
+
+body { background: var(--bg); }
+
+.cover {
+  background: linear-gradient(160deg, #171b23 0%, #0f1115 70%);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  padding: 44px 38px;
+}
+.cover-eyebrow { color: var(--accent); }
+.cover-title { font-weight: 800; letter-spacing: -0.03em; }
+.cover-meta { color: var(--muted); }
+
+h1, h2, h3 { font-weight: 700; }
+h2 { border-bottom: 1px solid var(--rule); padding-bottom: 8px; }
+a { color: var(--accent); }
+mark { background: rgba(74, 222, 128, .22); color: var(--fg); }
+
+blockquote { border-left: 3px solid var(--accent); color: var(--muted); }
+
+.callout { background: #151922; border: 1px solid var(--rule); }
+.callout-label { color: var(--accent); }
+.callout-warning { background: #231617; }
+.callout-warning .callout-label { color: #f87171; }
+
+code { background: #1b2029; color: #a5f3cf; border: 1px solid var(--rule); }
+pre { background: var(--code-bg); border: 1px solid var(--rule); }
+pre code { color: var(--fg); border: 0; }
+
+table { background: #12161d; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
+th { background: #171c25; border-bottom: 1px solid var(--rule); }
+td { border-bottom: 1px solid var(--rule); }
+
+.toc { background: #12161d; border: 1px solid var(--rule); border-radius: 10px; padding: 20px 22px; }
+.toc a { color: var(--fg); }
+.toc li { border-bottom: 1px solid var(--rule); }
+
+img { border: 1px solid var(--rule); }
+.doc-footer { border-top: 1px solid var(--rule); }
+
+@media print {
+  body { background: var(--bg); }
+  a { color: var(--accent); }
+}

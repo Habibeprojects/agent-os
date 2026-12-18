@@ -1,0 +1,30 @@
+interface:
+  display_name: "Course Script Builder"
+  short_description: "Analyze source courses, design an original curriculum, write recording-ready scripts, build lead magnets and document a measured case study."
+  default_prompt: "Use $course-script-builder to analyze the supplied course material, help me define what I want to teach, design an original curriculum, write recording-ready scripts in my voice, and produce the supporting assets, lead magnet, offer ladder and case-study tracker. Inspect the files before asking questions, never invent evidence or results, keep clinician-facing and patient-facing content separate, and run the quality gates before calling anything done."
+  icon_small: ""
+  icon_large: ""
+  brand_color: "#ff90e8"
+
+policy:
+  allow_implicit_invocation: true
+
+capabilities:
+  modes:
+    - source-course-analysis
+    - course-strategy-and-positioning
+    - original-curriculum-builder
+    - recording-ready-script-writer
+    - course-asset-generator
+    - lead-magnet-and-educational-guide-generator
+    - case-study-and-proof-documentation
+    - offer-ladder
+  safeguards:
+    - no-fabricated-evidence-results-testimonials-or-citations
+    - clinician-education-not-patient-advice
+    - human-clinician-review-before-publication
+    - originality-and-ip-check-before-delivery
+    - patient-privacy-and-ai-oversight
+    - ethical-marketing-no-guarantees
+  scripts:
+    runtime: "python3.10+ standard library; transcription needs ffmpeg and faster-whisper; PDF needs Edge or Chrome"

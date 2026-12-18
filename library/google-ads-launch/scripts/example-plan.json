@@ -1,0 +1,27 @@
+{
+  "campaigns": {
+    "Omra - Search - Maroc": {"suffix": "utm_source=google&utm_medium=cpc&utm_campaign=omra"}
+  },
+  "ad_groups": [
+    {
+      "campaign": "Omra - Search - Maroc",
+      "name": "Prix Omra FR",
+      "url": "https://example.com/fr/umrah",
+      "path": ["omra", "prix"],
+      "keywords": [
+        {"kw": "prix omra maroc", "match": "exact+phrase"},
+        {"kw": "agence omra", "match": "exact"}
+      ],
+      "headlines": ["Prix Omra Maroc", "Omra 15 jours dès 15 000 DH", "Omra avec Saudia", "Vol, hôtel, visa et transport", "Réservez sur WhatsApp"],
+      "descriptions": ["Omra 15–16 jours avec Saudia depuis Casablanca : vol, visa, hôtel, transport, visites.", "Agence de voyage à Agadir. Demandez les places disponibles sur WhatsApp."]
+    }
+  ],
+  "campaign_sitelinks": [
+    {"campaign": "Omra - Search - Maroc", "text": "Prix et dates Omra", "url": "https://example.com/fr/umrah", "d1": "Omra Saudia 15 à 16 jours", "d2": "Dès 15 000 DH, chambre à 5"}
+  ],
+  "negatives": [
+    {"campaign": "*", "keyword": "billet", "match": "phrase"},
+    {"campaign": "*", "keyword": "pdf", "match": "phrase"}
+  ],
+  "banned": ["places limitées", "garanti", "meilleur prix"]
+}

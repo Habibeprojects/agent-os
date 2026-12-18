@@ -1,0 +1,113 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Illustrated true story</title>
+<!-- Template: illustrated-true-story (format page: references/formats/illustrated-true-story.md).
+     Everything specific to one film lives in beats.js (FILM + BEATS). Seek contract for render.mjs:
+     window.seek(t) draws the frame at t seconds (async, waits for clip frames); window.__D = duration. -->
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #efe6d2; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #efe6d2; }
+  .beat { position: absolute; inset: 0; opacity: 0; }
+  .media { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; transform-origin: 50% 60%; }
+  .txt { position: absolute; left: 90px; right: 90px; top: 210px; color: #3a2a1b;
+         font-family: Baskerville, "Big Caslon", Georgia, serif; font-size: 74px; line-height: 1.12; letter-spacing: -0.005em; }
+  .txt .l { display: block; opacity: 0; }
+  .txt .sub { font-style: italic; font-size: 58px; color: #6a4a2c; margin-top: 18px; }
+  .big { font-size: 190px; line-height: 1; letter-spacing: -0.02em; }
+  #head { position: absolute; z-index: 50; left: 90px; right: 90px; top: 110px; display: flex; justify-content: space-between;
+          font-family: Baskerville, Georgia, serif; font-size: 26px; letter-spacing: .22em; text-transform: uppercase; color: #8a6c4c; }
+  #rule { position: absolute; z-index: 50; left: 90px; right: 90px; top: 154px; height: 1px; background: #b79d7c; transform-origin: left; }
+  svg.ann { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: visible; }
+  svg.ann text { font-family: Baskerville, Georgia, serif; font-style: italic; font-size: 40px; fill: #5a3e24; }
+  svg.ann .ink { stroke: #5a3e24; stroke-width: 2.5; fill: none; }
+  svg.ann .dot { stroke: #9a3b22; stroke-width: 5; fill: none; stroke-dasharray: 2 16; stroke-linecap: round; }
+  .band { position: absolute; left: 0; right: 0; top: 0; height: 760px; pointer-events: none;
+          background: linear-gradient(#f0e7d4 0, rgba(240,231,212,.92) 48%, rgba(240,231,212,0) 100%); }
+  #paper { position: absolute; z-index: 40; inset: 0; pointer-events: none; mix-blend-mode: multiply; opacity: .35;
+           background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(110,80,40,.35) 100%); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="beats"></div>
+  <div id="paper"></div>
+  <div id="head"><span id="headl">Field notes</span><span id="pageno">No. 01</span></div>
+  <div id="rule"></div>
+</div>
+<script src="beats.js"></script>
+<script>
+const ease = (x) => x < 0 ? 0 : x > 1 ? 1 : 1 - Math.pow(1 - x, 3);
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const FADE = 0.6;
+if (window.FILM) { document.title = FILM.title || document.title; document.getElementById('headl').textContent = FILM.header || 'Field notes'; }
+const root = document.getElementById('beats');
+let D = 0;
+BEATS.forEach((b, i) => {
+  b.start = D; D += b.dur;
+  const el = document.createElement('div'); el.className = 'beat'; el.id = 'b' + i;
+  const media = b.video
+    ? `<video class="media" src="${b.video}" muted playsinline preload="auto"></video>`
+    : `<img class="media" src="${b.img}">`;
+  const lines = b.lines.map((l) => `<span class="l ${l.cls || ''}">${l.t}</span>`).join('');
+  el.innerHTML = media + (b.svg ? `<svg class="ann" viewBox="0 0 1080 1920">${b.svg}</svg>` : '') + (b.band ? '<div class="band"></div>' : '') + `<div class="txt" style="${b.txtStyle || ''}">${lines}</div>`;
+  root.appendChild(el);
+  b.el = el; b.m = el.querySelector('.media'); b.svgEl = el.querySelector('svg.ann'); if (b.svgEl) b.svgEl.style.transformOrigin = '50% 60%';
+  b.ls = [...el.querySelectorAll('.txt .l')];
+  b.paths = [...el.querySelectorAll('svg [data-draw]')];
+  b.paths.forEach(p => { p.dataset.len = p.getTotalLength ? p.getTotalLength() : 0; });
+  b.fades = [...el.querySelectorAll('svg [data-at]')];
+});
+window.__D = D;
+
+window.seek = async (t) => {
+  const waits = [];
+  document.getElementById('rule').style.transform = `scaleX(${ease(t / 1.2)})`;
+  BEATS.forEach((b, i) => {
+    const lt = t - b.start;
+    const inA = i === 0 ? 1 : ease(lt / FADE);
+    const outA = i === BEATS.length - 1 ? 1 : 1 - ease((lt - b.dur) / FADE);
+    const a = lt < -0.01 || lt > b.dur + FADE ? 0 : Math.min(inA, outA);
+    b.el.style.opacity = a; b.el.style.zIndex = i;
+    if (a <= 0) return;
+    if (i === 0 || (lt >= 0 && lt <= b.dur)) document.getElementById('pageno').textContent = 'No. ' + String(i + 1).padStart(2, '0');
+    // camera: slow push on stills only; clips carry their own motion
+    const p = clamp(lt / (b.dur + FADE));
+    const z = b.video ? 1 : 1 + (b.zoom ?? 0.06) * p;
+    const dy = b.video ? 0 : (b.pan ?? 0) * p;
+    b.m.style.transform = `translateY(${dy}px) scale(${z})`;
+    if (b.svgEl) b.svgEl.style.transform = b.m.style.transform;
+    b.ls.forEach((s, k) => {
+      const x = ease((lt - (b.lines[k].at ?? (0.35 + k * 1.1))) / 0.7);
+      s.style.opacity = x; s.style.transform = `translateY(${(1 - x) * 18}px)`;
+    });
+    // ink lines and mask paths draw in (a dotted line is revealed by a solid mask path drawn the same way)
+    b.paths.forEach(pth => {
+      const x = ease((lt - +pth.dataset.draw) / +(pth.dataset.dur || 1.2)), L = +pth.dataset.len;
+      pth.style.strokeDasharray = `${L} ${L}`; pth.style.strokeDashoffset = L * (1 - x);
+    });
+    b.fades.forEach(f => { f.style.opacity = ease((lt - +f.dataset.at) / 0.6); });
+    if (b.counter) {
+      const c = document.getElementById(b.counter.id); const x = ease((lt - b.counter.at) / b.counter.dur);
+      c.textContent = Math.round(b.counter.to * x) + (b.counter.suffix ?? '%');
+    }
+    if (b.video) {
+      // a clip shorter than its beat plays slower to fill it instead of freezing on its last frame
+      const v = b.m; const vd = v.duration || b.dur; const span = b.dur + (i === BEATS.length - 1 ? 0 : FADE);
+      const want = clamp(lt * (vd < span ? vd / span : 1), 0, vd - 0.04);
+      if (Math.abs(v.currentTime - want) > 0.001) waits.push(new Promise(r => { v.addEventListener('seeked', r, { once: true }); v.currentTime = want; }));
+    }
+  });
+  await Promise.all(waits);
+};
+seek(0);
+if (!location.search.includes('render')) {
+  const t0 = performance.now();
+  const tick = async (now) => { await seek(((now - t0) / 1000) % D); requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

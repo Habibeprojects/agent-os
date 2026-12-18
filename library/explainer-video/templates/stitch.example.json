@@ -1,0 +1,24 @@
+{
+  "size": [1920, 1080],
+  "fps": 30,
+  "outDir": "out/stitch",
+  "output": "out/lesson-01.mp4",
+  "captions": "soft",
+  "lufs": -16,
+  "theme": {
+    "bg": "#0B0A08", "ink": "#F6F0E4", "accent": "#D9BD7E", "muted": "#B7AC97", "line": "#3A3529",
+    "displayFont": "\"Cormorant Garamond\", Georgia, serif",
+    "bodyFont": "\"DM Sans\", system-ui, sans-serif",
+    "fontsCss": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@500;600;700&display=swap"
+  },
+  "music": null,
+  "segments": [
+    { "id": "hook", "video": "segments/hook - voiced.mp4", "srt": "segments/hook/voiceover/captions.srt", "chapter": "Why this matters" },
+    { "id": "map", "card": { "kind": "slate", "eyebrow": "In this lesson", "title": "Setup · Workflow · *Pitfalls*" }, "ms": 3000 },
+    { "id": "ch1", "card": { "kind": "chapter", "n": "01", "title": "Set it up", "sub": "Ten minutes, once" }, "ms": 2500, "chapter": "Set it up" },
+    { "id": "setup", "video": "app-demo/out/setup.mp4", "srt": "app-demo/out/setup.srt" },
+    { "id": "ch2", "card": { "kind": "chapter", "n": "02", "title": "The daily *workflow*" }, "ms": 2500, "chapter": "The daily workflow" },
+    { "id": "workflow", "video": "segments/workflow - voiced.mp4", "srt": "segments/workflow/voiceover/captions.srt" },
+    { "id": "recap", "card": { "kind": "slate", "eyebrow": "Recap", "title": "Draft with bots. *Approve as a human.* Schedule once." }, "ms": 4000, "chapter": "Recap" }
+  ]
+}

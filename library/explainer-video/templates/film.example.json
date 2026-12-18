@@ -1,0 +1,22 @@
+{
+  "url": "http://127.0.0.1:5173",
+  "size": [1080, 1080],
+  "fps": 30,
+  "outDir": "out/film",
+  "output": "out/film.mp4",
+  "timing": "voiceover/timing.json",
+  "theme": {
+    "bg": "#0B0A08", "ink": "#F6F0E4", "accent": "#D9BD7E", "muted": "#B7AC97", "line": "#3A3529",
+    "displayFont": "\"Cormorant Garamond\", Georgia, serif",
+    "bodyFont": "\"DM Sans\", system-ui, sans-serif",
+    "fontsCss": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@500;600;700&display=swap"
+  },
+  "cta": { "text": "Comment \"STUDIO\" to get the setup guide", "skipCards": false },
+  "sequence": [
+    { "id": "intro", "card": { "kind": "slate", "eyebrow": "Brand · Content studio", "title": "How a luxury hotel runs content in *2026*", "tags": ["Hermes Agent", "Telegram", "Postiz"] }, "ms": 2200 },
+    { "id": "s1-open", "scene": "s1-open", "caption": { "eyebrow": "01 · The studio", "title": "One studio. Six steps." } },
+    { "id": "s2-approve", "scene": "s2-approve", "caption": { "eyebrow": "02 · Telegram", "title": "A human approves every piece." } },
+    { "id": "demo", "clip": "recordings/approve-flow.mp4" },
+    { "id": "outro", "card": { "kind": "endcard", "eyebrow": "Concept demo", "title": "Content on schedule. *A human in the loop.*", "offer": "Get the setup guide", "fine": "Hotel and figures are illustrative." }, "ms": 2600 }
+  ]
+}

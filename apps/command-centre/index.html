@@ -1,0 +1,1827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Command Centre v2 — Agent OS</title>
+<link rel="stylesheet" href="/ui-kit.css">
+</head>
+<body>
+<div class="app-shell">
+  <!-- Adaptive Navigation (Left Rail on Desktop, Sticky Compact Bar in Split-Pane) -->
+  <aside class="sidebar">
+    <div class="brand-box">
+      <div class="brand-mark">H<i></i></div>
+      <div>
+        <strong>Agent OS</strong>
+        <small>Command Centre</small>
+      </div>
+    </div>
+
+    <div class="nav-scroll">
+      <div class="nav-group">
+        <div class="nav-heading">EXECUTE</div>
+        <button class="nav-btn active" data-view="overview" type="button">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            <span>Mission Control</span>
+          </span>
+          <span class="nav-count" id="navLoopsH">–</span>
+        </button>
+        <button class="nav-btn" data-view="projects" type="button">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>
+            <span>Projects</span>
+          </span>
+          <span class="nav-count" id="navProjCount">–</span>
+        </button>
+        <button class="nav-btn" data-view="kanban" type="button">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="11" rx="1"/><rect x="17" y="4" width="4" height="14" rx="1"/></svg>
+            <span>Features</span>
+          </span>
+          <span class="nav-count" id="navFeatCount">–</span>
+        </button>
+        <button class="nav-btn" data-view="loops" type="button">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            <span>Open Loops</span>
+          </span>
+          <span class="nav-count" id="navLoopsAll">–</span>
+        </button>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-heading">AGENTS &amp; ANALYTICS</div>
+        <button class="nav-btn" data-view="agents" type="button">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            <span>Agents &amp; Runs</span>
+          </span>
+          <span class="nav-count" id="navRunsCount">–</span>
+        </button>
+        <button class="nav-btn" data-view="tokens" type="button">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            <span>Tokens &amp; Habits</span>
+          </span>
+        </button>
+        <button class="nav-btn" data-view="skills" type="button">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><line x1="10.5" y1="7.5" x2="6.5" y2="16.5"/><line x1="13.5" y1="7.5" x2="17.5" y2="16.5"/></svg>
+            <span>Skills &amp; Graph</span>
+          </span>
+          <span class="nav-count" id="navSkillsCount">–</span>
+        </button>
+        <button class="nav-btn" data-view="crons" type="button">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+            <span>Crons &amp; Scout</span>
+          </span>
+          <span class="nav-count" id="navCronsCount">–</span>
+        </button>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-heading">KNOWLEDGE &amp; ASSETS</div>
+        <button class="nav-btn" data-view="docs" type="button">
+          <span class="nav-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <span>Docs &amp; Bank</span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <div class="sidebar-foot">
+      <div class="dot-line"><span class="dot" id="footHermesDot"></span><span id="footHermesTxt">Checking Hermes…</span></div>
+      <div class="dot-line"><span class="dot" id="footClaudeDot"></span><span id="footClaudeTxt">Checking CLIs…</span></div>
+      <div class="small" id="footRoot" style="word-break:break-all;opacity:.75"></div>
+    </div>
+  </aside>
+
+  <!-- Main Workspace -->
+  <div class="workspace-col">
+    <!-- Single-Line Telemetry Ribbon -->
+    <div class="ribbon">
+      <div class="ribbon-telemetry">
+        <button class="tel-item" id="ribCache" type="button" onclick="switchView('tokens')">Cache: …</button>
+        <button class="tel-item" id="ribGoalBtn" type="button" onclick="switchView('tokens')" title="7-day split: Clients/Sales (teal) · Product/Content/Career (slate) · OS/Ops (blue)">
+          <span>7d Split</span>
+          <span class="goal-track">
+            <span class="goal-fill-money" id="goalMoneyBar" style="width:40%"></span>
+            <span class="goal-fill-build" id="goalBuildBar" style="width:20%"></span>
+            <span class="goal-fill-ops" id="goalOpsBar" style="width:40%"></span>
+          </span>
+          <b id="goalTxt">–</b>
+        </button>
+        <button class="tel-item" id="ribHermes" type="button" onclick="switchView('crons')">Hermes: –</button>
+        <button class="tel-item" id="ribNotes" type="button" onclick="switchView('skills')" hidden>Notes: 0</button>
+      </div>
+      <div class="ribbon-actions">
+        <button class="cmdk-btn" id="openCmdk" type="button">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span>Search or jump</span>
+          <span class="kbd">⌘K</span>
+        </button>
+        <button class="icon-btn" id="btnRefresh" type="button" title="Refresh state">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- ================= 1. MISSION CONTROL ================= -->
+    <section class="view" id="view-overview">
+      <div class="page-head">
+        <div>
+          <h1>Mission Control</h1>
+          <p id="overviewSub">Revenue first: close one recurring client. Outreach before new systems.</p>
+        </div>
+        <div class="page-actions">
+          <button class="primary" type="button" onclick="openFeatureModal()">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <span>New Feature</span>
+          </button>
+          <button class="subtle" type="button" onclick="quickRun('brief')">Today's Brief</button>
+          <button class="subtle" type="button" onclick="quickRun('doctor')">Setup Doctor</button>
+        </div>
+      </div>
+
+      <div class="grid12">
+        <!-- Compact 4-up Interactive KPI Strip (2x2 in narrow split-screen, never 4 giant stacked banners!) -->
+        <div class="kpi-strip">
+          <!-- Max 1 Orange highlight (.hl) on this view -->
+          <div class="kpi-tile hl" onclick="LOOP_FILTER='H';switchView('loops');renderLoops()">
+            <div class="kpi-top">
+              <span class="kpi-label">WAITING ON the owner</span>
+              <span class="badge warn">Unblock</span>
+            </div>
+            <div class="kpi-num" id="kH">–</div>
+            <div class="kpi-sub">open loops owned by H</div>
+            <div class="kpi-foot"><span id="kHFoot">Open queue</span><span>→</span></div>
+          </div>
+
+          <div class="kpi-tile blue-top" onclick="switchView('kanban')">
+            <div class="kpi-top">
+              <span class="kpi-label">FEATURES IN FLIGHT</span>
+              <span class="badge blue" id="kReviewPill">0 review</span>
+            </div>
+            <div class="kpi-num" id="kFlight">–</div>
+            <div class="kpi-sub" id="kFlightSub">active build &amp; review cards</div>
+            <div class="kpi-foot"><span id="kFlightFoot">Open Kanban</span><span>→</span></div>
+          </div>
+
+          <div class="kpi-tile teal-top" onclick="document.querySelector('#scoreGrid input')?.focus()">
+            <div class="kpi-top">
+              <span class="kpi-label">WEEKLY OUTREACH</span>
+              <button class="teal sm" type="button" onclick="event.stopPropagation();bumpScore('Outreach sent', 1)" title="Log +1 outreach sent">+1 Sent</button>
+            </div>
+            <div class="kpi-num" id="kOut">0</div>
+            <div class="kpi-sub">target: 1 recurring client</div>
+            <div class="kpi-foot"><span id="kOutFoot">Calls: 0 · Paid: 0</span><span>Edit ↓</span></div>
+          </div>
+
+          <div class="kpi-tile ink-top" onclick="switchView('crons')">
+            <div class="kpi-top">
+              <span class="kpi-label">PASSIVE ROUTINES</span>
+              <span class="badge ok" id="kHermesBadge">alive</span>
+            </div>
+            <div class="kpi-num" id="kPassive">–</div>
+            <div class="kpi-sub">silent unless change ($4/wk cap)</div>
+            <div class="kpi-foot"><span>Inspect Crons</span><span>→</span></div>
+          </div>
+        </div>
+
+        <!-- Compact 6-Up Scoreboard with +/- Steppers & Auto-Save -->
+        <div class="card w12">
+          <h2>
+            <span>Weekly Revenue &amp; Delivery Scoreboard <span class="muted small" id="scoreWeekLbl"></span></span>
+            <span class="small muted" id="scoreSaveState">Auto-saves to <code>context/priorities.md</code></span>
+          </h2>
+          <div class="score-grid" id="scoreGrid"></div>
+          <p class="muted small" style="margin-top:7px" id="driftNotice"></p>
+        </div>
+
+        <!-- Left: Top Open Loops Waiting on the owner -->
+        <div class="card w7">
+          <h2>
+            <span>Unblock Queue (Top Open Loops on You)</span>
+            <button class="subtle sm" type="button" onclick="switchView('loops')">All 21 loops →</button>
+          </h2>
+          <div class="table-wrap"><table id="overviewLoops"></table></div>
+        </div>
+
+        <!-- Right: Active Sprint Focus + Monthly Priorities -->
+        <div class="card w5">
+          <h2>
+            <span>In-Flight Features &amp; Review Gate</span>
+            <button class="subtle sm" type="button" onclick="switchView('kanban')">Board →</button>
+          </h2>
+          <div id="overviewFeatures"></div>
+
+          <h2 style="margin-top:14px;padding-top:10px;border-top:1px solid var(--line)">
+            <span>This Month's 5 Priorities</span>
+            <button class="subtle sm" type="button" onclick="openDoc('context/priorities.md')">Edit doc</button>
+          </h2>
+          <ol id="prio" class="small" style="color:var(--ink-2)"></ol>
+        </div>
+
+        <!-- Daily Proof Log Composer & Structured Feed -->
+        <div class="card w12">
+          <h2><span>Daily Proof Log (BUILT · LEARNED · NEXT)</span></h2>
+          <div class="toolbar">
+            <input type="text" id="pfProj" placeholder="project (e.g. client-a)" style="width:145px">
+            <input type="text" id="pfBuilt" placeholder="BUILT — what shipped & verified" style="flex:1.3;min-width:180px">
+            <input type="text" id="pfLearned" placeholder="LEARNED — 1 lesson" style="flex:1;min-width:150px">
+            <input type="text" id="pfNext" placeholder="NEXT — next step" style="flex:1;min-width:150px">
+            <button class="primary" type="button" id="btnAddProof">Log Proof</button>
+          </div>
+          <ul id="proof" class="proof-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. PROJECTS & WORKTREES ================= -->
+    <section class="view" id="view-projects" hidden>
+      <div class="page-head">
+        <div>
+          <h1>Projects &amp; Worktrees</h1>
+          <p>All 63 mapped workspaces from <code>projects/PROJECTS.md</code> with Collision Guard dirty checks and 1-click worktrees.</p>
+        </div>
+        <div class="page-actions">
+          <button class="primary" type="button" id="btnScanGit">Rescan Git &amp; Dirty Files</button>
+          <button class="subtle" type="button" onclick="openDoc('projects/PROJECTS.md')">PROJECTS.md</button>
+        </div>
+      </div>
+      <div class="grid12">
+        <div class="kpi-strip" id="projSummaryStrip"></div>
+        <div class="card w12">
+          <div class="toolbar">
+            <input type="search" id="projSearch" placeholder="Search 63 projects by name, folder, client, repo or live URL…" style="min-width:240px;flex:1">
+            <select id="projGroupFilter"><option value="">All groups</option></select>
+            <div class="seg" id="projStatusSeg">
+              <button type="button" class="on" data-st="all">All</button>
+              <button type="button" data-st="active">Active</button>
+              <button type="button" data-st="local">On this Mac</button>
+              <button type="button" data-st="dirty">Dirty Git</button>
+            </div>
+          </div>
+          <div class="table-wrap"><table id="projTable"></table></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. FEATURES & SPRINTS KANBAN ================= -->
+    <section class="view" id="view-kanban" hidden>
+      <div class="page-head">
+        <div>
+          <h1>Features &amp; Sprints</h1>
+          <p>Agent runs move cards to <b>Review</b> — nothing reaches <b>Done</b> without your human verification.</p>
+        </div>
+        <div class="page-actions">
+          <select id="kanAreaFilter">
+            <option value="">All areas</option>
+            <option value="clients">clients</option>
+            <option value="sales">sales</option>
+            <option value="product">product</option>
+            <option value="content">content</option>
+            <option value="career">career</option>
+            <option value="ops">ops</option>
+          </select>
+          <input type="search" id="kanSearch" placeholder="Filter cards…" style="width:180px">
+          <button class="primary" type="button" onclick="openFeatureModal()">+ New Feature</button>
+        </div>
+      </div>
+      <div class="kanban" id="kanbanBoard"></div>
+    </section>
+
+    <!-- ================= 4. OPEN LOOPS ================= -->
+    <section class="view" id="view-loops" hidden>
+      <div class="page-head">
+        <div>
+          <h1>Open Loops</h1>
+          <p id="loopsProgressTxt">Two-way sync with <code>memory/open-loops.md</code>. Close old loops before starting new audits.</p>
+        </div>
+      </div>
+      <div class="grid12">
+        <div class="card w12">
+          <div class="toolbar">
+            <input type="text" id="loopNewItem" placeholder="Add a new open loop (what needs closing + clear Done check)…" style="flex:1;min-width:240px">
+            <select id="loopNewOwner">
+              <option value="H">Owner: you (H = human)</option>
+              <option value="A">Owner: Agent (A)</option>
+              <option value="H→A">Owner: H→A</option>
+            </select>
+            <input type="text" id="loopNewFrom" placeholder="Source (e.g. Client A)" style="width:140px">
+            <button class="primary" type="button" id="btnAddLoop">+ Add Loop</button>
+          </div>
+          <div class="toolbar">
+            <div class="seg" id="loopFilterSeg">
+              <button type="button" class="on" data-lf="open">Open &amp; Partly</button>
+              <button type="button" data-lf="H">Waiting on you (H = human)</button>
+              <button type="button" data-lf="A">Agent (A)</button>
+              <button type="button" data-lf="all">All (incl. Done)</button>
+            </div>
+            <input type="search" id="loopSearch" placeholder="Filter OL-ID or text…" style="width:210px">
+          </div>
+          <div class="table-wrap"><table id="loopsTable"></table></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. AGENTS & RUNS ================= -->
+    <section class="view" id="view-agents" hidden>
+      <div class="page-head">
+        <div>
+          <h1>Agents, Self-Triggered Skills &amp; Run Logs</h1>
+          <p>Free deterministic Python checks on top; headless <code>claude -p</code> skills below with explicit model &amp; effort caps.</p>
+        </div>
+      </div>
+      <div class="grid12">
+        <div class="card w12" style="padding:11px 16px">
+          <div class="toolbar" style="margin:0;justify-content:space-between">
+            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+              <b class="small">Agent Fleet:</b>
+              <div id="fleetBadges" style="display:flex;gap:5px;flex-wrap:wrap"></div>
+            </div>
+            <span class="small muted">Logs saved in <code>apps/command-centre/runs/</code></span>
+          </div>
+        </div>
+
+        <div class="card w7">
+          <h2><span>1. Instant Local Checks (Free · 0 Tokens)</span></h2>
+          <div class="action-grid" id="localActions"></div>
+
+          <h2 style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)">
+            <span>2. Headless Claude Skills (<code>claude -p</code>)</span>
+          </h2>
+          <div class="toolbar">
+            <label class="muted small">Model:
+              <select id="selModel"><option value="default">default</option><option value="haiku">haiku</option><option value="sonnet">sonnet</option><option value="opus">opus</option></select>
+            </label>
+            <label class="muted small">Effort:
+              <select id="selEffort"><option value="low">low</option><option value="medium" selected>medium</option><option value="high">high</option></select>
+            </label>
+          </div>
+          <div class="action-grid" id="claudeActions"></div>
+          <p class="muted small" id="cl" style="margin-bottom:8px"></p>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+            <span class="small muted" id="logTitle">Terminal Output</span>
+            <button class="subtle sm" type="button" onclick="navigator.clipboard.writeText(document.getElementById('log').textContent);toast('Copied output')">Copy Log</button>
+          </div>
+          <pre id="log">Click any check or skill above, or select a saved run on the right.</pre>
+        </div>
+
+        <div class="card w5">
+          <h2><span>Saved Run History</span></h2>
+          <div class="table-wrap"><table id="runsHistory"></table></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. TOKENS, TIME & HABITS ================= -->
+    <section class="view" id="view-tokens" hidden>
+      <div class="page-head">
+        <div>
+          <h1>Tokens, Time &amp; Usage Habits</h1>
+          <p>Read from <code>ledger/ledger.db</code> (<code>nateherkai/token-dashboard</code> remix). Prompt text is never stored.</p>
+        </div>
+        <div class="page-actions">
+          <button class="primary" type="button" onclick="quickRun('track')">Collect Latest Logs</button>
+          <button class="subtle" type="button" onclick="quickRun('track-week')">Save Weekly Report</button>
+        </div>
+      </div>
+      <div class="grid12">
+        <div class="kpi-strip">
+          <div class="kpi-tile hl">
+            <div class="kpi-top"><span class="kpi-label">CACHE HIT SHARE</span><span class="badge ok">Target &gt;90%</span></div>
+            <div class="kpi-num" id="tCacheHit">–</div>
+            <div class="kpi-sub" id="tCacheSub">cheap cached input reads</div>
+          </div>
+          <div class="kpi-tile blue-top">
+            <div class="kpi-top"><span class="kpi-label">7D AGENT ACTIVE</span></div>
+            <div class="kpi-num" id="tWeekMin">–</div>
+            <div class="kpi-sub" id="tWeekSub">coding sessions &amp; commits</div>
+          </div>
+          <div class="kpi-tile teal-top">
+            <div class="kpi-top"><span class="kpi-label">COLD RESUMES (&gt;60M)</span></div>
+            <div class="kpi-num" id="tColdTurns">–</div>
+            <div class="kpi-sub" id="tColdSub">re-read tokens after break</div>
+          </div>
+          <div class="kpi-tile ink-top">
+            <div class="kpi-top"><span class="kpi-label">7D MAC SCREEN</span></div>
+            <div class="kpi-num" id="tMacMin">–</div>
+            <div class="kpi-sub" id="tMacSub">front-app time (idle excluded)</div>
+          </div>
+        </div>
+
+        <div class="card w6">
+          <h2><span>Rule-Based Habit Coaching (Last 14 Days)</span></h2>
+          <ul id="habitList" class="small" style="display:grid;gap:6px"></ul>
+        </div>
+        <div class="card w6">
+          <h2><span>7-Day Area Split &amp; Model Output Mix</span></h2>
+          <div id="areaAndModelBars"></div>
+        </div>
+
+        <div class="card w6">
+          <h2><span>Top Projects by Token Output &amp; Hours</span></h2>
+          <div class="table-wrap"><table id="topProjTokens"></table></div>
+        </div>
+        <div class="card w6">
+          <h2><span>Top Agent Tools &amp; Mac Front Apps</span></h2>
+          <div id="toolsAndAppsBars"></div>
+        </div>
+
+        <div class="card w12">
+          <h2><span>Recent Coding Agent Sessions</span></h2>
+          <div class="table-wrap"><table id="recentSessionsTbl"></table></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. SKILLS & BRAIN CONSTELLATION ================= -->
+    <section class="view" id="view-skills" hidden>
+      <div class="page-head">
+        <div>
+          <h1>Skills &amp; Brain Constellation</h1>
+          <p>Retina force-directed map of Areas, Active Projects, 20 OS Skills &amp; Open Loops, plus <code>calibrate</code> note parking.</p>
+        </div>
+        <div class="page-actions">
+          <button class="subtle" type="button" onclick="quickRun('validate')">Lint OS Skills</button>
+          <button class="subtle" type="button" onclick="quickRun('apply-notes')">Prepare Notes Diffs</button>
+        </div>
+      </div>
+      <div class="grid12">
+        <div class="card w12">
+          <div class="toolbar" style="justify-content:space-between">
+            <div class="seg" id="graphFilterSeg">
+              <button type="button" class="on" data-gf="all">All Nodes</button>
+              <button type="button" data-gf="skill">OS Skills</button>
+              <button type="button" data-gf="project">Active Projects</button>
+              <button type="button" data-gf="loop">Open Loops</button>
+            </div>
+            <button class="subtle sm" type="button" onclick="initGraphData();drawGraph()">Re-layout Graph</button>
+          </div>
+          <div class="graph-layout">
+            <div class="canvas-box" id="canvasBox">
+              <canvas id="brainCanvas"></canvas>
+              <div class="canvas-legend">
+                <span><b style="color:#F97316">■</b> Core Hub</span>
+                <span><b style="color:#FFFFFF">■</b> Area Router</span>
+                <span><b style="color:#3B82F6">■</b> OS Skill</span>
+                <span><b style="color:#14B8A6">■</b> Active Project</span>
+                <span><b style="color:#94A3B8">■</b> Open Loop</span>
+              </div>
+            </div>
+            <div class="card" id="nodeInspector" style="background:var(--paper)">
+              <h3>Inspect Node</h3>
+              <p class="muted small">Click or drag any node in the constellation to inspect its role, open its router file, or park feedback.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card w5">
+          <h2><span>Park Skill Feedback (<code>calibrate note</code>)</span></h2>
+          <p class="muted small" style="margin-bottom:8px">Never correct an agent twice: park quick feedback now, fold the principle in on Friday.</p>
+          <div class="field" style="margin-bottom:8px">
+            <label>OS Skill</label>
+            <select id="noteSkillSel"></select>
+          </div>
+          <div class="field" style="margin-bottom:8px">
+            <label>Feedback note</label>
+            <textarea id="noteSkillTxt" placeholder="e.g. Always check RTL button spacing on Arabic pages before export."></textarea>
+          </div>
+          <button class="primary" type="button" id="btnParkNote">Park Note in NOTES.md</button>
+        </div>
+
+        <div class="card w7">
+          <h2><span>Canonical OS Skills (20) &amp; Shared Library (<span id="libCountLbl">0</span>)</span></h2>
+          <input type="search" id="skillSearch" placeholder="Search OS &amp; library skills…" style="width:100%;margin-bottom:8px">
+          <div class="table-wrap" style="max-height:300px;overflow-y:auto"><table id="skillsTbl"></table></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. CRONS & ROUTINE SCOUT ================= -->
+    <section class="view" id="view-crons" hidden>
+      <div class="page-head">
+        <div>
+          <h1>Crons, Caps &amp; Routine Scout</h1>
+          <p>ARMS R1–R3: Passive <code>[SILENT]</code> watches by default, <code>$4/week</code> shared pool cap, and Friday Scout cards.</p>
+        </div>
+        <div class="page-actions">
+          <button class="primary" type="button" onclick="quickRun('routine-scout')">Run Routine Scout</button>
+          <button class="subtle" type="button" onclick="openDoc('registry/routines.md')">routines.md</button>
+        </div>
+      </div>
+      <div class="grid12">
+        <div class="card w12" id="hermesBanner"></div>
+
+        <div class="card w7">
+          <h2><span>24h Schedule (evening window highlighted)</span></h2>
+          <div class="cron-strip" id="cronStrip"></div>
+          <div class="table-wrap"><table id="routines"></table></div>
+        </div>
+
+        <div class="card w5">
+          <h2><span>Friday Routine Scout Cart (<code>routines/recos.json</code>)</span></h2>
+          <div id="recos" class="muted small"></div>
+          <button id="buildRecos" class="primary" style="margin-top:10px" type="button" disabled>Build Picked Routines (Draft Only)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 9. DOCS, RECALL & BANK ================= -->
+    <section class="view" id="view-docs" hidden>
+      <div class="page-head">
+        <div>
+          <h1>Docs, Deterministic Recall &amp; Bank</h1>
+          <p>Zero-cost search across Agent OS + your notes vault, formatted Markdown reader, and confirmed offers &amp; links.</p>
+        </div>
+        <div class="page-actions">
+          <a class="btn subtle" href="/files/brand/own/brand-book.html" target="_blank">Brand Book ↗</a>
+        </div>
+      </div>
+      <div class="grid12">
+        <div class="card w5">
+          <h2><span>Recall Search (OS + Obsidian Vault)</span></h2>
+          <div class="toolbar">
+            <input type="search" id="recallInput" placeholder="Search decisions, clients, playbooks…" style="flex:1">
+            <button class="primary" type="button" id="btnRecall">Search</button>
+          </div>
+          <div id="recallResults" class="small" style="max-height:240px;overflow-y:auto"></div>
+
+          <h2 style="margin-top:16px;padding-top:12px;border-top:1px solid var(--line)"><span>Save Memory (<code>os.py store</code>)</span></h2>
+          <div class="field" style="margin-bottom:6px">
+            <select id="storeFileSel">
+              <option value="memory/lessons.md">memory/lessons.md (reusable lesson)</option>
+              <option value="memory/decisions.md">memory/decisions.md (dated decision)</option>
+            </select>
+          </div>
+          <div class="toolbar">
+            <input type="text" id="storeTxt" placeholder="One clear fact (auto-indexed in INDEX.md)…" style="flex:1">
+            <button class="subtle" type="button" id="btnStoreMem">Store</button>
+          </div>
+        </div>
+
+        <div class="card w7">
+          <h2>
+            <span>OS Document Reader</span>
+            <div style="display:flex;gap:6px;align-items:center">
+              <select id="docPicker" style="max-width:240px"></select>
+              <button class="subtle sm" type="button" id="btnToggleRaw">Raw</button>
+            </div>
+          </h2>
+          <div class="doc-view" id="docContent">Pick an OS document above or click any Recall hit on the left.</div>
+        </div>
+
+        <div class="card w6">
+          <h2><span>Confirmed Offers Bank</span></h2>
+          <div class="table-wrap"><table id="bankOffersTbl"></table></div>
+        </div>
+
+        <div class="card w6">
+          <h2><span>Links Bank &amp; Artifacts Inbox</span></h2>
+          <div class="toolbar">
+            <input type="text" id="bankLinkWhat" placeholder="Label (e.g. Booking)" style="width:140px">
+            <input type="text" id="bankLinkUrl" placeholder="https://…" style="flex:1">
+            <button class="subtle sm" type="button" id="btnAddLink">+ Save</button>
+          </div>
+          <div class="table-wrap" style="max-height:190px;overflow-y:auto"><table id="bankLinksTbl"></table></div>
+          <h3 style="margin-top:12px">Artifacts Inbox</h3>
+          <div class="table-wrap"><table id="arts"></table></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- Slide-Over Drawer -->
+<div class="backdrop" id="drawerBackdrop" hidden>
+  <div class="drawer" id="drawerBody"></div>
+</div>
+
+<!-- Cmd+K Omni-Search Modal -->
+<div class="modal-wrap" id="cmdkWrap" hidden>
+  <div class="modal">
+    <input type="search" class="modal-search" id="cmdkInput" placeholder="Jump to tab, inspect any of 63 projects, or press Enter to Recall…">
+    <div class="modal-list" id="cmdkList"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const TOKEN = "__TOKEN__";
+let S = null;
+let GIT_MAP = {};
+let GIT_SCANNED = false;
+let ACTIVE_VIEW = "overview";
+let PROJ_ST_FILTER = "all";
+let LOOP_FILTER = "open";
+let GRAPH_FILTER = "all";
+let DOC_RAW = false;
+let LAST_DOC = null;
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const strip = s => esc(String(s ?? "").replace(/\*\*/g, "").replace(/`/g, ""));
+const hm = m => { m = Math.round(m || 0); return m >= 60 ? `${Math.floor(m/60)}h ${String(m%60).padStart(2,"0")}m` : `${m}m`; };
+const fmtAge = m => {
+  if (m === null || m === undefined) return "–";
+  m = Math.round(m);
+  if (m < 60) return `${m}m`;
+  if (m < 1440) return `${Math.floor(m/60)}h ${m%60}m`;
+  return `${Math.floor(m/1440)}d ${Math.floor((m%1440)/60)}h`;
+};
+const ftok = n => { n = Number(n || 0); return n >= 1e6 ? (n/1e6).toFixed(1)+"M" : n >= 1e3 ? Math.round(n/1e3)+"k" : String(n); };
+
+function renderMd(raw) {
+  const lines = String(raw ?? "").split("\n");
+  let html = "", inList = false, inTable = false;
+  const inline = s => esc(s)
+    .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank">$1 ↗</a>');
+  for (const ln of lines) {
+    const t = ln.trim();
+    if (t.startsWith("|") && t.endsWith("|")) {
+      if (inList) { html += "</ul>"; inList = false; }
+      const cells = t.slice(1, -1).split("|").map(c => c.trim());
+      if (cells.every(c => /^:?-+:?$/.test(c))) continue;
+      if (!inTable) {
+        inTable = true;
+        html += "<table><tr>" + cells.map(c => `<th>${inline(c)}</th>`).join("") + "</tr>";
+      } else {
+        html += "<tr>" + cells.map(c => `<td>${inline(c)}</td>`).join("") + "</tr>";
+      }
+      continue;
+    }
+    if (inTable) { html += "</table>"; inTable = false; }
+    if (/^[-*]\s+/.test(t)) {
+      if (!inList) { html += "<ul>"; inList = true; }
+      html += `<li>${inline(t.replace(/^[-*]\s+/, ""))}</li>`;
+      continue;
+    }
+    if (inList) { html += "</ul>"; inList = false; }
+    if (t.startsWith("### ")) html += `<h3>${inline(t.slice(4))}</h3>`;
+    else if (t.startsWith("## ")) html += `<h2>${inline(t.slice(3))}</h2>`;
+    else if (t.startsWith("# ")) html += `<h1>${inline(t.slice(2))}</h1>`;
+    else if (t) html += `<p>${inline(t)}</p>`;
+  }
+  if (inList) html += "</ul>";
+  if (inTable) html += "</table>";
+  return html;
+}
+
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.hidden = false;
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => { el.hidden = true; }, 2800);
+}
+
+async function apiPost(url, body) {
+  const r = await fetch(url, {
+    method: "POST",
+    headers: {"Content-Type": "application/json", "X-Token": TOKEN},
+    body: JSON.stringify(body || {})
+  });
+  const data = await r.json();
+  if (!r.ok || data.error) throw new Error(data.error || `HTTP ${r.status}`);
+  return data;
+}
+
+function switchView(name) {
+  ACTIVE_VIEW = name;
+  document.querySelectorAll(".view").forEach(v => { v.hidden = (v.id !== "view-" + name); });
+  document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === name));
+  if (name === "projects" && !GIT_SCANNED) {
+    GIT_SCANNED = true;
+    fetch("/api/projects/git").then(r => r.json()).then(d => { GIT_MAP = d; renderProjects(); }).catch(() => {});
+  }
+  if (name === "skills") requestAnimationFrame(() => { resizeCanvas(); drawGraph(); });
+}
+
+document.querySelectorAll(".nav-btn").forEach(b => {
+  b.onclick = () => switchView(b.dataset.view);
+});
+
+/* ===== Load & Render Full State ===== */
+async function load() {
+  S = await (await fetch("/api/state")).json();
+  renderRibbon();
+  renderOverview();
+  renderProjects();
+  renderKanban();
+  renderLoops();
+  renderAgents();
+  renderTokens();
+  renderSkills();
+  renderCrons();
+  renderDocsAndBank();
+}
+
+function renderRibbon() {
+  const R = S.ribbon || {};
+  const C = R.cache || {};
+  const G = R.goal || {};
+  const H = R.hermes || {};
+
+  document.getElementById("navLoopsH").textContent = S.loops_h;
+  document.getElementById("navProjCount").textContent = S.all_projects.length;
+  document.getElementById("navFeatCount").textContent = S.features.filter(f => f.stage !== "done").length;
+  document.getElementById("navLoopsAll").textContent = S.loops.length;
+  document.getElementById("navRunsCount").textContent = (S.runs_recent || []).length;
+  document.getElementById("navSkillsCount").textContent = (S.skills_catalog?.os_skills || []).length;
+  document.getElementById("navCronsCount").textContent = (S.routines || []).length;
+
+  const rc = document.getElementById("ribCache");
+  if (C.age_min === null || C.age_min === undefined) {
+    rc.className = "tel-item";
+    rc.innerHTML = `<span class="dot off"></span><span>Cache: <b>none</b></span>`;
+  } else if (C.warm) {
+    rc.className = "tel-item ok";
+    rc.innerHTML = `<span class="dot"></span><span>Cache <b>WARM</b> (${C.mins_left}m left · ${esc(C.last_project)})</span>`;
+  } else {
+    rc.className = "tel-item";
+    rc.innerHTML = `<span class="dot off"></span><span>Cache cold · <b>${fmtAge(C.age_min)}</b> idle</span>`;
+  }
+
+  const mPct = G.total_min ? G.money_pct : 45;
+  const oPct = G.total_min ? G.ops_pct : 35;
+  const bPct = G.total_min ? Math.max(0, 100 - mPct - oPct) : 20;
+  document.getElementById("goalMoneyBar").style.width = mPct + "%";
+  document.getElementById("goalBuildBar").style.width = bPct + "%";
+  document.getElementById("goalOpsBar").style.width = oPct + "%";
+  document.getElementById("goalTxt").textContent = G.total_min ? `${mPct}% Revenue · ${oPct}% Ops` : "no log";
+
+  const rh = document.getElementById("ribHermes");
+  const hAlive = H.level === "PASS";
+  rh.className = "tel-item " + (hAlive ? "ok" : H.level === "WARN" ? "warn" : "");
+  rh.innerHTML = `<span class="dot ${hAlive ? "" : "warn"}"></span><span>Hermes <b>${hAlive ? "alive" : esc(H.level)}</b></span>`;
+  rh.title = H.msg || "";
+
+  const rn = document.getElementById("ribNotes");
+  rn.hidden = !S.notes_open;
+  rn.innerHTML = `Notes: <b>${S.notes_open}</b>`;
+
+  document.getElementById("footHermesDot").className = "dot " + (hAlive ? "" : "warn");
+  document.getElementById("footHermesTxt").textContent = (H.msg || "Hermes").slice(0, 38);
+  const clis = Object.entries(S.fleet || {}).filter(([, ok]) => ok).map(([k]) => k).join(", ");
+  document.getElementById("footClaudeDot").className = "dot " + (S.claude ? "" : "off");
+  document.getElementById("footClaudeTxt").textContent = "CLIs: " + (clis || "none");
+  document.getElementById("footRoot").textContent = S.root;
+}
+
+/* ===== 1. Overview ===== */
+function renderOverview() {
+  const focusLine = S.priorities[0] ? S.priorities[0].replace(/\*\*/g, "") : "Revenue first: close 1 recurring client.";
+  document.getElementById("overviewSub").textContent = focusLine;
+
+  document.getElementById("kH").textContent = S.loops_h;
+  const topIds = S.loops.filter(r => (r.Owner || "").startsWith("H")).slice(0, 3).map(r => r.ID).join(" · ");
+  document.getElementById("kHFoot").textContent = topIds || "All clear";
+
+  const inFlight = S.features.filter(f => f.stage === "in_progress" || f.stage === "review");
+  const inRev = S.features.filter(f => f.stage === "review").length;
+  const inScoped = S.features.filter(f => f.stage === "scoped").length;
+  document.getElementById("kFlight").textContent = inFlight.length;
+  document.getElementById("kReviewPill").textContent = `${inRev} review`;
+  document.getElementById("kFlightSub").textContent = `${inFlight.length} active · ${inScoped} scoped ready`;
+  document.getElementById("kFlightFoot").textContent = `${S.features.length} cards on board`;
+
+  const outVal = S.scoreboard["Outreach sent"] || "0";
+  document.getElementById("kOut").textContent = outVal;
+  document.getElementById("kOutFoot").textContent = `Calls: ${S.scoreboard["Calls"] || 0} · Paid: ${S.scoreboard["Paid"] || 0}`;
+
+  document.getElementById("kPassive").textContent = S.routines.length ? `${S.routines_passive}/${S.routines.length}` : "–";
+  const hAlive = S.ribbon?.hermes?.level === "PASS";
+  const hb = document.getElementById("kHermesBadge");
+  hb.className = "badge " + (hAlive ? "ok" : "warn");
+  hb.textContent = hAlive ? "alive" : "check";
+
+  const cols = [
+    ["Outreach sent", "Outreach"],
+    ["Calls", "Calls"],
+    ["Proposals", "Proposals"],
+    ["Paid", "Paid"],
+    ["Shipped for clients", "Clients Shipped"],
+    ["Study hours", "Study Hrs"]
+  ];
+  document.getElementById("scoreWeekLbl").textContent = S.scoreboard.Week ? `· Week of ${S.scoreboard.Week}` : "";
+  document.getElementById("scoreGrid").innerHTML = cols.map(([key, shortLbl]) => `
+    <div class="score-cell">
+      <label title="${esc(key)}">${esc(shortLbl)}</label>
+      <div class="score-ctrl">
+        <button class="step-btn" type="button" onclick="bumpScore('${esc(key)}', -1)">−</button>
+        <input type="text" data-sc="${esc(key)}" value="${esc(S.scoreboard[key] || "0")}" onchange="saveScoreboard()">
+        <button class="step-btn" type="button" onclick="bumpScore('${esc(key)}', 1)">+</button>
+      </div>
+    </div>`).join("");
+
+  const G = S.ribbon?.goal || {};
+  document.getElementById("driftNotice").textContent = (G.total_min && G.ops_pct >= G.money_pct)
+    ? `Scope reminder: ${G.ops_pct}% of 7d agent time went to OS/Ops vs ${G.money_pct}% on Clients/Sales — send outreach before building new tools.`
+    : `7d agent balance: ${G.money_pct || 0}% on Clients & Sales (${hm(G.money_min || 0)}). Keep pushing outreach first.`;
+
+  const topH = S.loops.filter(r => (r.Owner || "").startsWith("H")).slice(0, 6);
+  document.getElementById("overviewLoops").innerHTML = "<tr><th>ID</th><th>Unblock Item</th><th>Action</th></tr>" + topH.map(r => `
+    <tr>
+      <td><span class="badge neutral">${esc(r.ID)}</span></td>
+      <td>${strip(r.Item).slice(0, 125)}</td>
+      <td style="text-align:right"><button class="subtle sm" type="button" onclick="toggleLoop('${esc(r.ID)}')">✓ Done</button></td>
+    </tr>`).join("");
+
+  document.getElementById("overviewFeatures").innerHTML = S.features.filter(f => f.stage !== "done").slice(0, 4).map(f => {
+    const idArg = esc(JSON.stringify(f.id));
+    return `<div style="padding:7px 0;border-top:1px solid var(--subtle);display:flex;justify-content:space-between;gap:8px;align-items:center">
+      <div style="min-width:0">
+        <div style="display:flex;align-items:center;gap:5px">
+          <span class="badge ${f.stage === 'review' ? 'warn' : f.stage === 'in_progress' ? 'blue' : 'neutral'}">${esc(f.stage.replace('_',' '))}</span>
+          <b style="font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(f.title)}</b>
+        </div>
+        <div class="muted small" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(f.project)}</div>
+      </div>
+      <div style="display:flex;gap:4px;flex-shrink:0">
+        <button class="subtle sm" type="button" onclick='copyCardPrompt(${idArg})'>Prompt</button>
+        ${f.stage === "review" ? `<button class="teal sm" type="button" onclick='moveCard(${idArg},"done")'>Approve ✓</button>` : ""}
+      </div>
+    </div>`;
+  }).join("") || "<p class='muted small'>No active feature cards.</p>";
+
+  document.getElementById("prio").innerHTML = S.priorities.map(p => `<li>${strip(p)}</li>`).join("") || "<li>Edit context/priorities.md</li>";
+
+  document.getElementById("proof").innerHTML = S.proof.slice(0, 5).map(p => {
+    const parts = String(p).split(" · ");
+    const date = parts[0] || "";
+    const proj = parts[1] || "";
+    const rest = parts.slice(2).join(" · ");
+    return `<li class="proof-row"><span class="badge neutral">${esc(date)}</span><b>${esc(proj)}</b><span class="muted">${strip(rest)}</span></li>`;
+  }).join("") || "<li class='muted small'>No proof-log entries yet.</li>";
+}
+
+async function bumpScore(col, delta) {
+  const inp = [...document.querySelectorAll("#scoreGrid input")].find(i => i.dataset.sc === col);
+  if (!inp) return;
+  const cur = parseFloat(inp.value) || 0;
+  inp.value = String(Math.max(0, cur + delta));
+  await saveScoreboard();
+}
+
+async function saveScoreboard() {
+  const payload = {};
+  if (S.scoreboard?.Week) payload.Week = S.scoreboard.Week;
+  document.querySelectorAll("#scoreGrid input").forEach(inp => { payload[inp.dataset.sc] = inp.value; });
+  document.getElementById("scoreSaveState").textContent = "Saving…";
+  await apiPost("/api/scoreboard", payload);
+  document.getElementById("scoreSaveState").textContent = "Saved ✓";
+  load();
+}
+
+document.getElementById("btnAddProof").onclick = async () => {
+  const built = document.getElementById("pfBuilt").value.trim();
+  if (!built) return toast("Enter what you BUILT first.");
+  await apiPost("/api/proof", {
+    project: document.getElementById("pfProj").value.trim() || "agent-os",
+    built,
+    learned: document.getElementById("pfLearned").value.trim() || "—",
+    next: document.getElementById("pfNext").value.trim() || "—"
+  });
+  document.getElementById("pfBuilt").value = "";
+  document.getElementById("pfLearned").value = "";
+  document.getElementById("pfNext").value = "";
+  toast("Logged to memory/proof-log.md");
+  load();
+};
+
+/* ===== 2. Projects & Worktrees ===== */
+function renderProjects() {
+  const all = S.all_projects || [];
+  const activeCnt = all.filter(p => p.status.toLowerCase().startsWith("active")).length;
+  const localCnt = all.filter(p => p.exists).length;
+  const dirtyCnt = Object.values(GIT_MAP).filter(g => g && g.dirty > 0).length;
+
+  document.getElementById("projSummaryStrip").innerHTML = `
+    <div class="kpi-tile hl" onclick="PROJ_ST_FILTER='all';renderProjects()"><div class="kpi-label">MAPPED PROJECTS</div><div class="kpi-num">${all.length}</div><div class="kpi-sub">across 6 groups</div></div>
+    <div class="kpi-tile blue-top" onclick="PROJ_ST_FILTER='active';renderProjects()"><div class="kpi-label">ACTIVE (14D)</div><div class="kpi-num">${activeCnt}</div><div class="kpi-sub">touched recently</div></div>
+    <div class="kpi-tile teal-top" onclick="PROJ_ST_FILTER='local';renderProjects()"><div class="kpi-label">ON THIS MAC</div><div class="kpi-num">${localCnt}</div><div class="kpi-sub">local folder ready</div></div>
+    <div class="kpi-tile ink-top" onclick="PROJ_ST_FILTER='dirty';renderProjects()"><div class="kpi-label">COLLISION GUARD</div><div class="kpi-num">${GIT_SCANNED ? dirtyCnt : "…"}</div><div class="kpi-sub">repos with uncommitted edits</div></div>
+  `;
+
+  const groups = [...new Set(all.map(p => p.group))];
+  const sel = document.getElementById("projGroupFilter");
+  const curVal = sel.value;
+  sel.innerHTML = `<option value="">All groups (${all.length})</option>` + groups.map(g => `<option value="${esc(g)}">${esc(g)}</option>`).join("");
+  sel.value = curVal;
+
+  const q = (document.getElementById("projSearch").value || "").toLowerCase();
+  const gf = sel.value;
+  const rows = all.filter(p => {
+    if (gf && p.group !== gf) return false;
+    if (PROJ_ST_FILTER === "active" && !p.status.toLowerCase().startsWith("active")) return false;
+    if (PROJ_ST_FILTER === "local" && !p.exists) return false;
+    if (PROJ_ST_FILTER === "dirty" && !(GIT_MAP[p.folder]?.dirty > 0)) return false;
+    if (q && !`${p.what} ${p.folder} ${p.where} ${p.group}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  document.getElementById("projTable").innerHTML =
+    "<tr><th>Project</th><th>Group</th><th>Status</th><th>Docs &amp; Git</th><th>Repo / Live</th><th>Actions</th></tr>" +
+    rows.map(p => {
+      const g = GIT_MAP[p.folder];
+      let gitBadge = p.exists ? `<span class="badge ok">local</span>` : `<span class="badge neutral">remote</span>`;
+      if (g) {
+        if (g.shared_root_warning) gitBadge += ` <span class="badge warn" title="Subfolder inside workspace/.git">shared root</span>`;
+        else if (g.git) {
+          gitBadge += ` <span class="badge blue">${esc(g.branch)}</span>`;
+          if (g.dirty > 0) gitBadge += ` <span class="badge dirty">${g.dirty} dirty</span>`;
+          if (g.worktrees > 1) gitBadge += ` <span class="badge teal">${g.worktrees} wt</span>`;
+        }
+      }
+      if (p.has_claude_md || p.has_agents_md) gitBadge += ` <span class="badge neutral">manual</span>`;
+      const fArg = esc(JSON.stringify(p.folder));
+      const wArg = esc(JSON.stringify(p.what));
+      const aArg = esc(JSON.stringify(p.area || "product"));
+      return `<tr>
+        <td><b>${esc(p.what)}</b><div class="muted small">${esc(p.folder)}</div></td>
+        <td class="small muted">${esc(p.group.replace(/^\d+\.\s*/, ""))}</td>
+        <td><span class="badge ${p.status.toLowerCase().startsWith('active') ? 'active' : 'neutral'}">${esc(p.status)}</span></td>
+        <td>${gitBadge}</td>
+        <td class="small">${p.live_url ? `<a href="${esc(p.live_url)}" target="_blank">${esc(p.where)} ↗</a>` : esc(p.where)}</td>
+        <td style="white-space:nowrap">
+          ${p.exists ? `<button class="subtle sm" type="button" onclick='inspectProject(${fArg})'>Inspect</button>` : ""}
+          <button class="subtle sm" type="button" onclick='openFeatureModal(${fArg}, ${aArg}, ${wArg})'>+ Feature</button>
+        </td>
+      </tr>`;
+    }).join("");
+}
+
+document.getElementById("projSearch").oninput = renderProjects;
+document.getElementById("projGroupFilter").onchange = renderProjects;
+document.querySelectorAll("#projStatusSeg button").forEach(b => {
+  b.onclick = () => {
+    document.querySelectorAll("#projStatusSeg button").forEach(x => x.classList.remove("on"));
+    b.classList.add("on");
+    PROJ_ST_FILTER = b.dataset.st;
+    renderProjects();
+  };
+});
+document.getElementById("btnScanGit").onclick = async () => {
+  toast("Scanning local git branches & worktrees…");
+  GIT_MAP = await (await fetch("/api/projects/git")).json();
+  GIT_SCANNED = true;
+  renderProjects();
+  toast("Git & Collision Guard updated");
+};
+
+async function inspectProject(folder) {
+  const r = await fetch("/api/project?folder=" + encodeURIComponent(folder));
+  const d = await r.json();
+  if (!r.ok) return toast(d.error || "Could not inspect project");
+  const fArg = esc(JSON.stringify(folder));
+  openDrawer(`
+    <div class="drawer-head">
+      <div>
+        <h2>${esc(folder)}</h2>
+        <div class="muted small">${esc(d.abs_path)}</div>
+      </div>
+      <button class="subtle sm" type="button" onclick="closeDrawer()">Close ✕</button>
+    </div>
+    <div class="toolbar">
+      <button class="primary sm" type="button" onclick='closeDrawer();openFeatureModal(${fArg})'>+ New Feature</button>
+      <button class="subtle sm" type="button" onclick='openLocal(${fArg},"finder")'>Finder</button>
+      <button class="subtle sm" type="button" onclick='openLocal(${fArg},"terminal")'>Terminal</button>
+      <button class="subtle sm" type="button" onclick='openLocal(${fArg},"agy")'>Antigravity</button>
+      <button class="subtle sm" type="button" onclick='copyOsStart(${fArg})'>Copy os-start</button>
+    </div>
+    ${d.shared_root_warning ? `<div class="card" style="border-left:3px solid var(--danger);background:var(--danger-soft)"><b>Rule 5 Guard:</b> Inside <code>Desktop/workspace/.git</code> (the main site's repo). Run <code>git init</code> inside this folder first before creating worktrees.</div>` : ""}
+    ${d.git ? `
+      <div class="card" style="background:var(--paper)">
+        <h3>Git &amp; Isolated Worktrees · <code>${esc(d.branch)}</code></h3>
+        <div class="toolbar" style="margin-top:6px">
+          <input type="text" id="wtSlugInp" placeholder="feature-slug (e.g. sticky-cta)" style="flex:1">
+          <button class="teal sm" type="button" onclick='makeWorktree(${fArg})'>+ Create Worktree</button>
+        </div>
+        <div class="small muted">Worktrees: ${d.worktrees.map(w => `<code>${esc(w)}</code>`).join(" · ") || "main only"}</div>
+        ${d.status_lines.length ? `<pre style="margin-top:8px;max-height:120px">${esc(d.status_lines.join("\n"))}</pre>` : `<p class="small muted" style="margin-top:6px">Working tree clean.</p>`}
+        ${d.commits.length ? `<h3 style="margin-top:10px">Recent Commits</h3><ul class="small muted">${d.commits.map(c => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}
+      </div>` : ""}
+    ${d.loops.length ? `<div><h3>Related Open Loops</h3><ul>${d.loops.map(l => `<li class="small"><b>${esc(l.ID)}</b> (${esc(l.Status)}): ${strip(l.Item)}</li>`).join("")}</ul></div>` : ""}
+    ${d.manual_excerpt ? `<div><h3>${esc(d.manual_file)}</h3><div class="doc-view" style="max-height:240px">${renderMd(d.manual_excerpt)}</div></div>` : `<p class="muted small">No CLAUDE.md or AGENTS.md in this folder yet.</p>`}
+  `);
+}
+
+async function openLocal(folder, target) {
+  try {
+    await apiPost("/api/open-project", {folder, target});
+    toast(`Opened ${folder} in ${target}`);
+  } catch (e) { toast(e.message); }
+}
+
+function copyOsStart(folder) {
+  const txt = `Run os-start for project "${folder}". Read ${S.root}/AGENTS.md, its project manual, and open loops, then propose Step 1 with a clear Done when.`;
+  navigator.clipboard.writeText(txt);
+  toast("Copied os-start prompt");
+}
+
+async function makeWorktree(folder) {
+  const slug = document.getElementById("wtSlugInp").value.trim();
+  if (!slug) return toast("Enter a short feature slug first");
+  try {
+    const res = await apiPost("/api/worktree", {folder, slug});
+    toast(`Worktree ready: ${res.result.branch}`);
+    inspectProject(folder);
+  } catch (e) { toast(e.message); }
+}
+
+/* ===== 3. Features & Sprints Kanban ===== */
+const STAGE_LABELS = {
+  backlog: "Backlog",
+  scoped: "Scoped (Spec)",
+  in_progress: "In Progress",
+  review: "Review (Your Gate)",
+  done: "Done"
+};
+
+function renderKanban() {
+  const af = document.getElementById("kanAreaFilter").value;
+  const q = (document.getElementById("kanSearch").value || "").toLowerCase();
+  const cards = S.features.filter(f => {
+    if (af && f.area !== af) return false;
+    if (q && !`${f.title} ${f.project} ${f.done_when}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  document.getElementById("kanbanBoard").innerHTML = S.stages.map(st => {
+    const list = cards.filter(c => c.stage === st);
+    return `<div class="kcol" data-stage="${st}" ondragover="event.preventDefault();this.classList.add('drag-over')" ondragleave="this.classList.remove('drag-over')" ondrop="dropCard(event,'${st}');this.classList.remove('drag-over')">
+      <div class="kcol-head">
+        <span>${esc(STAGE_LABELS[st] || st)}</span>
+        <span class="badge neutral">${list.length}</span>
+      </div>
+      ${list.map(c => renderKanbanCard(c)).join("")}
+    </div>`;
+  }).join("");
+}
+
+function renderKanbanCard(c) {
+  const idArg = esc(JSON.stringify(c.id));
+  const idx = S.stages.indexOf(c.stage);
+  const prev = idx > 0 ? S.stages[idx - 1] : null;
+  const nxt = idx < S.stages.length - 1 ? S.stages[idx + 1] : null;
+  return `<div class="kcard" draggable="true" ondragstart="event.dataTransfer.setData('text/plain', ${idArg})">
+    <div class="kcard-foot">
+      <span class="badge ${c.priority === 'high' ? 'warn' : 'neutral'}">${esc(c.area)} · ${esc(c.priority)}</span>
+      <span class="badge blue">${esc(c.agent)}</span>
+    </div>
+    <h4>${esc(c.title)}</h4>
+    <div class="muted small">${esc(c.project)}${c.branch ? ` · <code>${esc(c.branch)}</code>` : ""}</div>
+    <div class="done-when"><b>Done when:</b> ${esc(c.done_when)}</div>
+    <div class="kcard-foot" style="margin-top:2px">
+      <div class="kcard-btns">
+        <button class="subtle sm" type="button" onclick='copyCardPrompt(${idArg})' title="Copy full scoped prompt">Prompt</button>
+        ${S.claude && c.stage !== "done" ? `<button class="subtle sm" type="button" onclick='runFeatureAgent(${idArg},"spec")' title="Read-only 1-page plan via claude -p">Spec</button>` : ""}
+        ${S.claude && c.stage !== "done" ? `<button class="subtle sm" type="button" onclick='runFeatureAgent(${idArg},"draft")' title="Local draft build (lands in Review)">Build</button>` : ""}
+        <button class="subtle sm" type="button" onclick='editFeature(${idArg})'>Edit</button>
+      </div>
+      <div class="kcard-btns">
+        ${prev ? `<button class="subtle sm" type="button" onclick='moveCard(${idArg},"${prev}")' title="Move back">←</button>` : ""}
+        ${nxt ? `<button class="${c.stage === 'review' ? 'teal' : 'primary'} sm" type="button" onclick='moveCard(${idArg},"${nxt}")'>${c.stage === 'review' ? 'Approve ✓' : '→'}</button>` : ""}
+      </div>
+    </div>
+  </div>`;
+}
+
+document.getElementById("kanAreaFilter").onchange = renderKanban;
+document.getElementById("kanSearch").oninput = renderKanban;
+
+async function dropCard(ev, stage) {
+  ev.preventDefault();
+  const id = ev.dataTransfer.getData("text/plain");
+  if (id) await moveCard(id, stage);
+}
+
+async function moveCard(id, stage) {
+  await apiPost("/api/feature", {op: "move", id, stage});
+  load();
+}
+
+function copyCardPrompt(id) {
+  const c = S.features.find(x => x.id === id);
+  if (!c) return;
+  const txt = [
+    `Project: ${c.project}${c.worktree ? " (worktree: " + c.worktree + ")" : ""}`,
+    `Task: ${c.title}`,
+    `Done when: ${c.done_when}`,
+    c.notes ? `Context: ${c.notes}` : "",
+    `Rules: Read ${S.root}/AGENTS.md and the project's CLAUDE.md/AGENTS.md first. Ask before commit, push, deploy, send or spend. Prove it works with real tests/smoke checks.`
+  ].filter(Boolean).join("\n");
+  navigator.clipboard.writeText(txt);
+  toast("Scoped feature prompt copied");
+}
+
+async function runFeatureAgent(id, mode) {
+  try {
+    const r = await apiPost("/api/feature/run", {id, mode});
+    switchView("agents");
+    toast(`Started ${mode} job: ${r.job}`);
+    pollJob(r.job);
+  } catch (e) { toast(e.message); }
+}
+
+function editFeature(id) {
+  const c = S.features.find(x => x.id === id);
+  if (c) openFeatureModal(c.project, c.area, "", c);
+}
+
+function openFeatureModal(prefProject = "agent-os", prefArea = "product", prefLabel = "", existing = null) {
+  const c = existing || {
+    id: "", title: prefLabel ? `Feature for ${prefLabel}: ` : "", project: prefProject, area: prefArea,
+    stage: "backlog", priority: "medium", agent: "claude", model: "sonnet", effort: "medium",
+    branch: "", worktree: "", done_when: "Typecheck, lint, tests and real local smoke check pass.", notes: ""
+  };
+  const projOpts = S.all_projects.map(p => `<option value="${esc(p.folder)}" ${p.folder === c.project ? "selected" : ""}>${esc(p.what.slice(0,55))} (${esc(p.folder)})</option>`).join("");
+  openDrawer(`
+    <div class="drawer-head">
+      <h2>${existing ? "Edit Feature Card" : "New Feature / Sprint Task"}</h2>
+      <button class="subtle sm" type="button" onclick="closeDrawer()">Close ✕</button>
+    </div>
+    <div class="form-grid">
+      <div class="field full"><label>Feature / Task Title</label><input type="text" id="fmTitle" value="${esc(c.title)}" placeholder="e.g. Add WhatsApp sticky booking bar on mobile"></div>
+      <div class="field full"><label>Project</label><select id="fmProj">${projOpts}</select></div>
+      <div class="field"><label>Area</label>
+        <select id="fmArea">${["clients","sales","product","content","career","ops"].map(a => `<option value="${a}" ${a===c.area?"selected":""}>${a}</option>`).join("")}</select>
+      </div>
+      <div class="field"><label>Stage</label>
+        <select id="fmStage">${S.stages.map(st => `<option value="${st}" ${st===c.stage?"selected":""}>${STAGE_LABELS[st]}</option>`).join("")}</select>
+      </div>
+      <div class="field"><label>Priority</label>
+        <select id="fmPrio">${["high","medium","low"].map(p => `<option value="${p}" ${p===c.priority?"selected":""}>${p}</option>`).join("")}</select>
+      </div>
+      <div class="field"><label>Preferred Agent</label>
+        <select id="fmAgent">${["claude","agy","codex","manual"].map(a => `<option value="${a}" ${a===c.agent?"selected":""}>${a}</option>`).join("")}</select>
+      </div>
+      <div class="field"><label>Model</label>
+        <select id="fmModel">${S.models.map(m => `<option value="${m}" ${m===c.model?"selected":""}>${m}</option>`).join("")}</select>
+      </div>
+      <div class="field"><label>Effort</label>
+        <select id="fmEffort">${S.efforts.map(e => `<option value="${e}" ${e===c.effort?"selected":""}>${e}</option>`).join("")}</select>
+      </div>
+      <div class="field"><label>Branch (optional)</label><input type="text" id="fmBranch" value="${esc(c.branch)}" placeholder="feat/short-slug"></div>
+      <div class="field"><label>Worktree Path (optional)</label><input type="text" id="fmWt" value="${esc(c.worktree)}" placeholder="~/projects/app/.worktrees/slug"></div>
+      <div class="field full"><label>Done When (Pass / Fail Verification Gate)</label><textarea id="fmDone">${esc(c.done_when)}</textarea></div>
+      <div class="field full"><label>Notes / Constraints</label><textarea id="fmNotes">${esc(c.notes)}</textarea></div>
+    </div>
+    <div class="toolbar" style="justify-content:space-between;margin-top:8px">
+      ${existing ? `<button class="subtle" type="button" onclick="archiveFeature('${esc(c.id)}')">Archive Card</button>` : "<span></span>"}
+      <button class="primary" type="button" onclick="saveFeatureForm('${esc(c.id)}')">Save Feature Card</button>
+    </div>
+  `);
+}
+
+async function saveFeatureForm(id) {
+  try {
+    await apiPost("/api/feature", {
+      op: "upsert",
+      id,
+      title: document.getElementById("fmTitle").value,
+      project: document.getElementById("fmProj").value,
+      area: document.getElementById("fmArea").value,
+      stage: document.getElementById("fmStage").value,
+      priority: document.getElementById("fmPrio").value,
+      agent: document.getElementById("fmAgent").value,
+      model: document.getElementById("fmModel").value,
+      effort: document.getElementById("fmEffort").value,
+      branch: document.getElementById("fmBranch").value,
+      worktree: document.getElementById("fmWt").value,
+      done_when: document.getElementById("fmDone").value,
+      notes: document.getElementById("fmNotes").value
+    });
+    closeDrawer();
+    toast("Saved to projects/features.json");
+    load();
+  } catch (e) { toast(e.message); }
+}
+
+async function archiveFeature(id) {
+  await apiPost("/api/feature", {op: "archive", id});
+  closeDrawer();
+  toast("Card archived");
+  load();
+}
+
+/* ===== 4. Open Loops ===== */
+function renderLoops() {
+  const doneCnt = (S.loops_all || []).filter(r => String(r.Status || "").toLowerCase().startsWith("done")).length;
+  const totCnt = (S.loops_all || []).length;
+  document.getElementById("loopsProgressTxt").innerHTML =
+    `Closed <b>${doneCnt}</b> of <b>${totCnt}</b> tracked loops · <b>${S.loops_h}</b> waiting on the owner (H) in <code>memory/open-loops.md</code>.`;
+
+  document.querySelectorAll("#loopFilterSeg button").forEach(x => x.classList.toggle("on", x.dataset.lf === LOOP_FILTER));
+
+  const q = (document.getElementById("loopSearch").value || "").toLowerCase();
+  const src = LOOP_FILTER === "all" ? S.loops_all : S.loops;
+  const rows = src.filter(r => {
+    if (LOOP_FILTER === "H" && !(r.Owner || "").startsWith("H")) return false;
+    if (LOOP_FILTER === "A" && !(r.Owner || "").includes("A")) return false;
+    if (q && !`${r.ID} ${r.Item} ${r.From} ${r.Status}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById("loopsTable").innerHTML =
+    "<tr><th>ID</th><th>Item</th><th>From</th><th>Owner</th><th>Status</th><th>Action</th></tr>" +
+    rows.map(r => {
+      const isDone = String(r.Status || "").toLowerCase().startsWith("done");
+      return `<tr>
+        <td><b>${esc(r.ID)}</b></td>
+        <td>${strip(r.Item)}</td>
+        <td class="muted small">${esc(r.From)}</td>
+        <td class="${(r.Owner || '').startsWith('H') ? 'own' : ''}">${esc(r.Owner)}</td>
+        <td><span class="badge ${isDone ? 'ok' : 'warn'}">${esc(r.Status)}</span></td>
+        <td><button class="subtle sm" type="button" onclick="toggleLoop('${esc(r.ID)}')">${isDone ? "Reopen" : "✓ Done"}</button></td>
+      </tr>`;
+    }).join("");
+}
+
+document.querySelectorAll("#loopFilterSeg button").forEach(b => {
+  b.onclick = () => { LOOP_FILTER = b.dataset.lf; renderLoops(); };
+});
+document.getElementById("loopSearch").oninput = renderLoops;
+
+async function toggleLoop(id) {
+  await apiPost("/api/loop", {op: "toggle", id});
+  toast(`Updated ${id}`);
+  load();
+}
+
+document.getElementById("btnAddLoop").onclick = async () => {
+  const item = document.getElementById("loopNewItem").value.trim();
+  if (!item) return toast("Write the open loop item first");
+  const res = await apiPost("/api/loop", {
+    op: "add",
+    item,
+    owner: document.getElementById("loopNewOwner").value,
+    from: document.getElementById("loopNewFrom").value.trim()
+  });
+  document.getElementById("loopNewItem").value = "";
+  toast(`Added ${res.loop.id}`);
+  load();
+};
+
+/* ===== 5. Agents & Runs (Split Free vs Paid/Plan Claude!) ===== */
+function renderAgents() {
+  document.getElementById("fleetBadges").innerHTML = Object.entries(S.fleet || {}).map(([name, ok]) =>
+    `<span class="badge ${ok ? 'ok' : 'neutral'}">${esc(name)}</span>`
+  ).join("");
+
+  const entries = Object.entries(S.actions).filter(([k]) => k !== "build-recos");
+  document.getElementById("localActions").innerHTML = entries.filter(([, v]) => v.kind === "local").map(([k, v]) =>
+    `<button type="button" data-a="${esc(k)}" class="${k === 'brief' ? 'primary' : ''}">${esc(v.label)}</button>`
+  ).join("");
+
+  document.getElementById("claudeActions").innerHTML = entries.filter(([, v]) => v.kind === "claude").map(([k, v]) =>
+    `<button type="button" data-a="${esc(k)}">${esc(v.label)}</button>`
+  ).join("");
+
+  document.querySelectorAll("#localActions button, #claudeActions button").forEach(b => {
+    b.onclick = () => runAction({
+      action: b.dataset.a,
+      model: document.getElementById("selModel").value,
+      effort: document.getElementById("selEffort").value
+    });
+  });
+
+  document.getElementById("cl").textContent = S.claude
+    ? "Claude jobs run headless with read/OS-scoped tools only (never git push, deploy or delete)."
+    : "claude CLI not on PATH — instant local checks above still run.";
+
+  document.getElementById("runsHistory").innerHTML = "<tr><th>Run</th><th>When</th><th>Status</th></tr>" +
+    (S.runs_recent || []).map(r => `
+      <tr class="row-click" onclick="openRunLog('${esc(r.name)}')">
+        <td><code>${esc(r.name.replace(/^\d{8}-\d{6}-/, "").slice(0, 26))}</code></td>
+        <td class="muted small">${esc(r.mtime.slice(5))}</td>
+        <td><span class="badge ${r.exit === 0 ? 'ok' : r.exit === null ? 'blue' : 'danger'}">${r.exit === 0 ? '✓ ' + esc(r.elapsed) : esc(r.elapsed)}</span></td>
+      </tr>`).join("");
+}
+
+function quickRun(action) {
+  switchView("agents");
+  runAction({action, model: document.getElementById("selModel").value, effort: document.getElementById("selEffort").value});
+}
+
+async function runAction(body) {
+  const logEl = document.getElementById("log");
+  document.getElementById("logTitle").textContent = `Running ${body.action}…`;
+  logEl.textContent = "Starting job…";
+  try {
+    const r = await apiPost("/api/run", body);
+    pollJob(r.job);
+  } catch (e) {
+    logEl.textContent = "Error: " + e.message;
+  }
+}
+
+function pollJob(jobId) {
+  const logEl = document.getElementById("log");
+  const step = async () => {
+    const j = await (await fetch("/api/job/" + encodeURIComponent(jobId))).json();
+    document.getElementById("logTitle").textContent = `${j.action} · ${j.status}`;
+    logEl.textContent = `[${j.status}] ${j.action} (${j.model || "local"}/${j.effort || "-"} · started ${j.started})\n\n` + (j.log || "");
+    logEl.scrollTop = logEl.scrollHeight;
+    if (j.status === "running" || j.status === "queued") setTimeout(step, 1200);
+    else load();
+  };
+  step();
+}
+
+async function openRunLog(name) {
+  const d = await (await fetch("/api/run-log?name=" + encodeURIComponent(name))).json();
+  document.getElementById("logTitle").textContent = d.name;
+  document.getElementById("log").textContent = d.log || "";
+}
+
+/* ===== 6. Tokens, Time & Habits ===== */
+function renderTokens() {
+  const T = S.tokens;
+  const A = S.activity;
+  const bars = (obj, max, cls = "") => Object.entries(obj || {}).map(([k, v]) => `
+    <tr>
+      <td style="width:140px">${esc(k)}</td>
+      <td><div class="bar-track"><div class="bar ${cls}" style="width:${Math.max(2, Math.round(v * 100 / (max || 1)))}%"></div></div></td>
+      <td style="width:80px;text-align:right" class="small muted">${typeof v === 'number' && v > 500 ? ftok(v) : hm(v)}</td>
+    </tr>`).join("");
+
+  if (!T && !A) return;
+  const tot = T?.totals || {};
+  document.getElementById("tCacheHit").textContent = (tot.cache_hit_pct ?? 0) + "%";
+  document.getElementById("tCacheSub").textContent = `${ftok(tot.cache_read)} read · ${tot.sessions || 0} sessions`;
+  document.getElementById("tWeekMin").textContent = A ? hm(A.week_min) : "–";
+  document.getElementById("tWeekSub").textContent = A ? `${A.week_sessions} sessions · ${A.week_commits} commits` : "";
+  document.getElementById("tColdTurns").textContent = tot.cold_turns ?? 0;
+  document.getElementById("tColdSub").textContent = `${ftok(tot.cold_tok)} cold-cache tokens`;
+  document.getElementById("tMacMin").textContent = A && A.mac_week_min ? hm(A.mac_week_min) : "0m";
+  document.getElementById("tMacSub").textContent = A ? `${A.mac_today_switches || 0} app switches today` : "";
+
+  document.getElementById("habitList").innerHTML = (T?.habits || []).map(h => `<li>${esc(h)}</li>`).join("") || "<li>No habit warnings in the last 14 days.</li>";
+
+  const maxArea = A ? Math.max(1, ...Object.values(A.by_area || {})) : 1;
+  const maxMod = T ? Math.max(1, ...Object.values(T.models || {})) : 1;
+  document.getElementById("areaAndModelBars").innerHTML = `
+    <h3>7-Day Active Time by Area</h3>
+    <table>${A ? bars(A.by_area, maxArea, "teal") : ""}</table>
+    <h3 style="margin-top:12px">Output Tokens by Model</h3>
+    <table>${T ? Object.entries(T.models || {}).map(([k, v]) => `<tr><td style="width:175px"><code>${esc(k)}</code></td><td><div class="bar-track"><div class="bar" style="width:${Math.max(2, Math.round(v*100/maxMod))}%"></div></div></td><td style="width:70px;text-align:right" class="small">${ftok(v)}</td></tr>`).join("") : ""}</table>`;
+
+  document.getElementById("topProjTokens").innerHTML =
+    "<tr><th>Project</th><th>Area</th><th>Sessions</th><th>Active</th><th>Out Tok</th></tr>" +
+    (T?.top_projects || []).map(p => `
+      <tr>
+        <td><b>${esc(p.project)}</b></td>
+        <td><span class="badge neutral">${esc(p.area)}</span></td>
+        <td>${p.sessions}</td>
+        <td>${hm(p.active_min)}</td>
+        <td>${ftok(p.out_tok)}</td>
+      </tr>`).join("");
+
+  const maxTool = T ? Math.max(1, ...Object.values(T.top_tools || {})) : 1;
+  const maxApp = A ? Math.max(1, ...Object.values(A.mac_by_app || {})) : 1;
+  document.getElementById("toolsAndAppsBars").innerHTML = `
+    <h3>Top Agent Tools (calls)</h3>
+    <table>${Object.entries(T?.top_tools || {}).slice(0, 6).map(([k, v]) => `<tr><td style="width:140px">${esc(k)}</td><td><div class="bar-track"><div class="bar" style="width:${Math.max(2, Math.round(v*100/maxTool))}%"></div></div></td><td style="width:65px;text-align:right" class="small">${v}</td></tr>`).join("")}</table>
+    <h3 style="margin-top:12px">Whole-Mac Front Apps (7d)</h3>
+    <table>${A && A.mac_week_min ? bars(A.mac_by_app, maxApp, "teal") : "<tr><td class='muted small'>Run background install to track Mac front apps.</td></tr>"}</table>`;
+
+  document.getElementById("recentSessionsTbl").innerHTML =
+    "<tr><th>When</th><th>Agent</th><th>Project</th><th>Area</th><th>Title</th><th>Active</th><th>Prompts</th><th>Out Tok</th></tr>" +
+    (T?.recent_sessions || []).map(s => `
+      <tr>
+        <td class="muted small">${esc((s.end || "").replace("T", " ").slice(5, 16))}</td>
+        <td><span class="badge blue">${esc(s.agent)}</span></td>
+        <td><b>${esc(s.project)}</b></td>
+        <td class="small">${esc(s.area)}</td>
+        <td class="small">${esc(s.title || "—")}</td>
+        <td>${hm(s.active_min)}</td>
+        <td>${s.prompts}${s.compactions ? ` <span class="badge warn">${s.compactions}c</span>` : ""}</td>
+        <td>${ftok(s.out_tok)}</td>
+      </tr>`).join("");
+}
+
+/* ===== 7. Retina HiDPI Skills & Brain Constellation ===== */
+let G_NODES = [], G_LINKS = [], DRAG_NODE = null, GW = 840, GH = 440;
+
+function resizeCanvas() {
+  const box = document.getElementById("canvasBox");
+  const canvas = document.getElementById("brainCanvas");
+  if (!box || !canvas) return;
+  const dpr = window.devicePixelRatio || 1;
+  GW = box.clientWidth || 840;
+  GH = box.clientHeight || 440;
+  canvas.width = Math.round(GW * dpr);
+  canvas.height = Math.round(GH * dpr);
+  const ctx = canvas.getContext("2d");
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+
+function initGraphData() {
+  resizeCanvas();
+  const g = S.graph || {nodes: [], links: []};
+  G_NODES = g.nodes.map((n, i) => {
+    const ang = (i / Math.max(1, g.nodes.length)) * Math.PI * 2;
+    const rad = n.kind === "hub" ? 0 : n.kind === "area" ? 100 : 180 + (i % 3) * 24;
+    return {...n, x: GW / 2 + Math.cos(ang) * rad, y: GH / 2 + Math.sin(ang) * rad, vx: 0, vy: 0};
+  });
+  const byId = Object.fromEntries(G_NODES.map(n => [n.id, n]));
+  G_LINKS = g.links.map(l => ({s: byId[l.source], t: byId[l.target]})).filter(l => l.s && l.t);
+  for (let step = 0; step < 95; step++) stepForces();
+}
+
+function stepForces() {
+  for (let i = 0; i < G_NODES.length; i++) {
+    const a = G_NODES[i];
+    if (a.kind === "hub") { a.x = GW / 2; a.y = GH / 2; continue; }
+    for (let j = i + 1; j < G_NODES.length; j++) {
+      const b = G_NODES[j];
+      let dx = a.x - b.x, dy = a.y - b.y;
+      let d2 = dx * dx + dy * dy + 0.1;
+      if (d2 < 8500) {
+        let f = 240 / d2;
+        a.vx += dx * f; a.vy += dy * f;
+        b.vx -= dx * f; b.vy -= dy * f;
+      }
+    }
+  }
+  for (const l of G_LINKS) {
+    const targetLen = l.s.kind === "hub" ? 105 : 86;
+    let dx = l.t.x - l.s.x, dy = l.t.y - l.s.y;
+    let d = Math.sqrt(dx * dx + dy * dy) || 1;
+    let f = (d - targetLen) * 0.036;
+    if (l.s.kind !== "hub") { l.s.vx += (dx / d) * f; l.s.vy += (dy / d) * f; }
+    if (l.t.kind !== "hub") { l.t.vx -= (dx / d) * f; l.t.vy -= (dy / d) * f; }
+  }
+  for (const n of G_NODES) {
+    if (n === DRAG_NODE || n.kind === "hub") continue;
+    n.x = Math.max(32, Math.min(GW - 70, n.x + n.vx));
+    n.y = Math.max(24, Math.min(GH - 24, n.y + n.vy));
+    n.vx *= 0.65; n.vy *= 0.65;
+  }
+}
+
+function nodeVisible(n) {
+  if (GRAPH_FILTER === "all" || n.kind === "hub" || n.kind === "area") return true;
+  return n.kind === GRAPH_FILTER;
+}
+
+function drawGraph() {
+  const canvas = document.getElementById("brainCanvas");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  ctx.clearRect(0, 0, GW, GH);
+
+  ctx.strokeStyle = "rgba(148, 163, 184, 0.22)";
+  ctx.lineWidth = 1.1;
+  for (const l of G_LINKS) {
+    if (!nodeVisible(l.s) || !nodeVisible(l.t)) continue;
+    ctx.beginPath();
+    ctx.moveTo(l.s.x, l.s.y);
+    ctx.lineTo(l.t.x, l.t.y);
+    ctx.stroke();
+  }
+
+  const colorOf = k => k === "hub" ? "#F97316" : k === "area" ? "#FFFFFF" : k === "skill" ? "#3B82F6" : k === "project" ? "#14B8A6" : "#94A3B8";
+  ctx.font = "600 11px General Sans, -apple-system, sans-serif";
+  for (const n of G_NODES) {
+    if (!nodeVisible(n)) continue;
+    const r = n.kind === "hub" ? 12 : n.kind === "area" ? 8 : 5.5;
+    ctx.fillStyle = colorOf(n.kind);
+    ctx.beginPath();
+    ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = n.kind === "area" || n.kind === "hub" ? "#FFFFFF" : "#CBD5E1";
+    ctx.fillText(n.label, n.x + r + 5, n.y + 3.5);
+  }
+}
+
+(() => {
+  const canvas = document.getElementById("brainCanvas");
+  const coords = ev => {
+    const rect = canvas.getBoundingClientRect();
+    return {x: ev.clientX - rect.left, y: ev.clientY - rect.top};
+  };
+  canvas.addEventListener("mousedown", ev => {
+    const p = coords(ev);
+    const hit = G_NODES.find(n => nodeVisible(n) && Math.hypot(n.x - p.x, n.y - p.y) < 14);
+    if (hit) {
+      DRAG_NODE = hit;
+      document.getElementById("nodeInspector").innerHTML = `
+        <span class="badge blue">${esc(hit.kind)} · ${esc(hit.group)}</span>
+        <h3 style="margin-top:8px;font-size:15px">${esc(hit.label)}</h3>
+        <p class="muted small" style="margin:8px 0">${esc(hit.detail || "")}</p>
+        ${hit.kind === "area" ? `<button class="subtle sm" type="button" onclick="openDoc('areas/${esc(hit.group)}.md')">Open areas/${esc(hit.group)}.md</button>` : ""}
+        ${hit.kind === "skill" ? `<button class="subtle sm" type="button" onclick="document.getElementById('noteSkillSel').value='${esc(hit.label)}';document.getElementById('noteSkillTxt').focus()">Park Note on ${esc(hit.label)}</button>` : ""}
+      `;
+    }
+  });
+  window.addEventListener("mousemove", ev => {
+    if (!DRAG_NODE) return;
+    const p = coords(ev);
+    DRAG_NODE.x = p.x; DRAG_NODE.y = p.y;
+    drawGraph();
+  });
+  window.addEventListener("mouseup", () => { DRAG_NODE = null; });
+  window.addEventListener("resize", () => { if (ACTIVE_VIEW === "skills") { resizeCanvas(); drawGraph(); } });
+})();
+
+document.querySelectorAll("#graphFilterSeg button").forEach(b => {
+  b.onclick = () => {
+    document.querySelectorAll("#graphFilterSeg button").forEach(x => x.classList.remove("on"));
+    b.classList.add("on");
+    GRAPH_FILTER = b.dataset.gf;
+    drawGraph();
+  };
+});
+
+function renderSkills() {
+  initGraphData();
+  if (ACTIVE_VIEW === "skills") drawGraph();
+  const cat = S.skills_catalog || {os_skills: [], library_skills: [], library_count: 0};
+  document.getElementById("libCountLbl").textContent = cat.library_count;
+  document.getElementById("noteSkillSel").innerHTML = cat.os_skills.map(s => `<option value="${esc(s.name)}">${esc(s.name)} (${esc(s.arms)})</option>`).join("");
+  filterSkillsTable();
+}
+
+function filterSkillsTable() {
+  const cat = S.skills_catalog || {os_skills: [], library_skills: []};
+  const q = (document.getElementById("skillSearch").value || "").toLowerCase();
+  const osRows = cat.os_skills.filter(s => !q || `${s.name} ${s.description} ${s.arms}`.toLowerCase().includes(q));
+  const libRows = cat.library_skills.filter(s => !q || `${s.name} ${s.description}`.toLowerCase().includes(q)).slice(0, 35);
+  document.getElementById("skillsTbl").innerHTML =
+    "<tr><th>Skill</th><th>Source / ARMS</th><th>Model</th><th>Summary</th></tr>" +
+    osRows.map(s => `<tr>
+      <td><b>${esc(s.name)}</b>${s.open_notes ? ` <span class="badge warn">${s.open_notes} note</span>` : ""}</td>
+      <td><span class="badge blue">${esc(s.arms)}</span></td>
+      <td class="small"><code>${esc(s.model)}</code></td>
+      <td class="small muted">${esc(s.one_line || s.description.slice(0, 120))}</td>
+    </tr>`).join("") +
+    libRows.map(s => `<tr>
+      <td><b>${esc(s.name)}</b></td>
+      <td><span class="badge neutral">library/</span></td>
+      <td class="small muted">default</td>
+      <td class="small muted">${esc(s.description.slice(0, 120))}</td>
+    </tr>`).join("");
+}
+document.getElementById("skillSearch").oninput = filterSkillsTable;
+
+document.getElementById("btnParkNote").onclick = async () => {
+  const skill = document.getElementById("noteSkillSel").value;
+  const note = document.getElementById("noteSkillTxt").value.trim();
+  if (!note) return toast("Write a short note first");
+  await apiPost("/api/skill-note", {skill, note});
+  document.getElementById("noteSkillTxt").value = "";
+  toast(`Parked note in skills/${skill}/NOTES.md`);
+  load();
+};
+
+/* ===== 8. Crons & Routine Scout ===== */
+function renderCrons() {
+  const H = S.ribbon?.hermes || {};
+  document.getElementById("hermesBanner").innerHTML = `
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+      <div>
+        <span class="badge ${H.level === 'PASS' ? 'ok' : 'warn'}">${esc(H.level)}</span>
+        <b style="margin-left:6px">${esc(H.msg)}</b>
+        <span class="muted small" style="margin-left:8px">Shared pool cap: $4/week (&lt;=$0.50/job)</span>
+      </div>
+      <button class="subtle sm" type="button" onclick="navigator.clipboard.writeText('hermes gateway status && hermes cron list');toast('Copied Hermes check command')">Copy Terminal Check</button>
+    </div>`;
+
+  const ticks = `<div class="cron-window" title="Active evening window (16:00–23:00 local)"></div>` +
+    [0, 6, 12, 16, 18, 20, 23].map(h => `<div class="cron-tick" style="left:${(h/24)*100}%">${String(h).padStart(2,"0")}:00</div>`).join("");
+  const pins = (S.routines || []).map(r => {
+    const m = String(r.when).match(/^(\d+)\s+(\d+)/);
+    if (!m) return "";
+    const mins = parseInt(m[2], 10) * 60 + parseInt(m[1], 10);
+    const pct = Math.min(98, Math.max(1, (mins / 1440) * 100));
+    return `<div class="cron-pin ${r.mode === 'passive' ? 'passive' : ''}" style="left:${pct}%" title="${esc(r.name)} · ${esc(r.when)} (${esc(r.mode)})"></div>`;
+  }).join("");
+  document.getElementById("cronStrip").innerHTML = ticks + pins;
+
+  document.getElementById("routines").innerHTML =
+    "<tr><th>Routine</th><th>Schedule</th><th>Model</th><th>Mode</th><th>Cap</th></tr>" +
+    (S.routines || []).map(r => `
+      <tr>
+        <td><b>${esc(r.name)}</b></td>
+        <td class="muted small"><code>${esc(r.when)}</code></td>
+        <td class="small">${esc(r.model)}</td>
+        <td><span class="badge ${r.mode === 'passive' ? 'passive' : 'active'}">${esc(r.mode)}</span></td>
+        <td><span class="badge capped">${esc(r.cap)}</span></td>
+      </tr>`).join("");
+
+  const recosEl = document.getElementById("recos");
+  recosEl.innerHTML = S.recos.length
+    ? S.recos.map(r => `<label class="reco"><input type="checkbox" value="${esc(r.id)}"><span><b>${esc(r.name)}</b> — ${esc(r.trigger)} · ${esc(r.runner)} · cap ${esc(r.cap)} · saves ${esc(r.hours_saved)} h/wk<br><span class="muted small">${esc(r.why)}</span></span></label>`).join("")
+    : "No Routine Scout cards waiting. Click 'Run Routine Scout' on Friday.";
+  const buildBtn = document.getElementById("buildRecos");
+  document.querySelectorAll("#recos input").forEach(i => {
+    i.onchange = () => { buildBtn.disabled = !document.querySelector("#recos input:checked"); };
+  });
+  buildBtn.onclick = () => {
+    const ids = [...document.querySelectorAll("#recos input:checked")].map(i => i.value);
+    switchView("agents");
+    runAction({action: "build-recos", ids, model: document.getElementById("selModel").value, effort: document.getElementById("selEffort").value});
+  };
+}
+
+/* ===== 9. Docs, Recall & Bank ===== */
+function renderDocsAndBank() {
+  const picker = document.getElementById("docPicker");
+  if (!picker.options.length) {
+    picker.innerHTML = `<option value="">Pick an OS document…</option>` +
+      (S.docs_list || []).map(d => `<option value="${esc(d.path)}">${esc(d.path)}</option>`).join("");
+  }
+  picker.onchange = () => { if (picker.value) openDoc(picker.value); };
+
+  const B = S.bank || {};
+  document.getElementById("bankOffersTbl").innerHTML =
+    "<tr><th>Offer</th><th>Price</th><th>Status</th></tr>" +
+    (B.offers || []).map(o => `<tr><td><b>${esc(o.Offer)}</b><div class="muted small">${esc(o.Business)}</div></td><td><b>${esc(o.Price)}</b></td><td><span class="badge neutral">${esc(o.Status)}</span></td></tr>`).join("");
+
+  document.getElementById("bankLinksTbl").innerHTML =
+    "<tr><th>What</th><th>URL</th><th>Copy</th></tr>" +
+    (B.links || []).map(l => {
+      const u = l.URL || "";
+      const isUrl = u.startsWith("http");
+      return `<tr>
+        <td><b>${esc(l.What)}</b></td>
+        <td class="small">${isUrl ? `<a href="${esc(u)}" target="_blank">${esc(u)}</a>` : esc(u)}</td>
+        <td>${isUrl ? `<button class="subtle sm" type="button" onclick="navigator.clipboard.writeText('${esc(u)}');toast('Copied URL')">Copy</button>` : ""}</td>
+      </tr>`;
+    }).join("");
+
+  document.getElementById("arts").innerHTML =
+    "<tr><th>Date</th><th>Piece</th><th>Status</th></tr>" +
+    (S.artifacts || []).map(a => `
+      <tr>
+        <td class="small muted">${esc(a.Date)}</td>
+        <td>${a.link ? `<a href="${esc(a.link)}" target="_blank"><b>${esc(a.Slug)}</b> ↗</a>` : esc(a.Slug)} <span class="muted small">${esc(a["Brand / client"])}</span></td>
+        <td><span class="badge neutral">${esc(a.Status)}</span></td>
+      </tr>`).join("");
+}
+
+function paintDoc() {
+  const box = document.getElementById("docContent");
+  if (!LAST_DOC) return;
+  if (DOC_RAW) {
+    box.style.whiteSpace = "pre-wrap";
+    box.textContent = `# ${LAST_DOC.path}\n\n${LAST_DOC.content}`;
+  } else {
+    box.style.whiteSpace = "normal";
+    box.innerHTML = renderMd(LAST_DOC.content);
+  }
+}
+
+document.getElementById("btnToggleRaw").onclick = () => {
+  DOC_RAW = !DOC_RAW;
+  document.getElementById("btnToggleRaw").textContent = DOC_RAW ? "Formatted" : "Raw";
+  paintDoc();
+};
+
+async function openDoc(relPath) {
+  switchView("docs");
+  document.getElementById("docPicker").value = relPath;
+  const r = await fetch("/api/doc?path=" + encodeURIComponent(relPath));
+  const d = await r.json();
+  if (!r.ok) {
+    document.getElementById("docContent").textContent = d.error || "Cannot read document";
+    return;
+  }
+  LAST_DOC = d;
+  paintDoc();
+}
+
+async function runRecall(q) {
+  if (!q) return;
+  const d = await (await fetch("/api/recall?q=" + encodeURIComponent(q))).json();
+  const osHtml = (d.os || []).map(h => `
+    <div style="padding:6px 0;border-top:1px solid var(--subtle)">
+      <a href="#" onclick="event.preventDefault();openDoc('${esc(h.path)}')"><b>${esc(h.path)}:${h.line}</b></a>
+      <div class="muted">${esc(h.text)}</div>
+    </div>`).join("");
+  const vHtml = (d.vault || []).map(h => `
+    <div style="padding:6px 0;border-top:1px solid var(--subtle)">
+      <span class="badge teal">vault</span> <b>${esc(h.path)}:${h.line}</b>
+      <div class="muted">${esc(h.text)}</div>
+    </div>`).join("");
+  document.getElementById("recallResults").innerHTML = (osHtml + vHtml) || "<p class='muted'>No matches in OS or Obsidian Vault.</p>";
+}
+
+document.getElementById("btnRecall").onclick = () => runRecall(document.getElementById("recallInput").value.trim());
+document.getElementById("recallInput").onkeydown = ev => { if (ev.key === "Enter") runRecall(ev.target.value.trim()); };
+
+document.getElementById("btnStoreMem").onclick = async () => {
+  const text = document.getElementById("storeTxt").value.trim();
+  if (!text) return toast("Write the memory line first");
+  await apiPost("/api/store", {file: document.getElementById("storeFileSel").value, text});
+  document.getElementById("storeTxt").value = "";
+  toast("Stored & indexed in memory/INDEX.md");
+  load();
+};
+
+document.getElementById("btnAddLink").onclick = async () => {
+  const what = document.getElementById("bankLinkWhat").value.trim();
+  const url = document.getElementById("bankLinkUrl").value.trim();
+  if (!what || !url) return toast("Provide both label and URL");
+  await apiPost("/api/bank", {kind: "link", what, url, notes: "added from Command Centre"});
+  document.getElementById("bankLinkWhat").value = "";
+  document.getElementById("bankLinkUrl").value = "";
+  toast("Saved to skills/bank/db/links.md");
+  load();
+};
+
+/* ===== Drawer & Cmd+K Palette ===== */
+function openDrawer(html) {
+  document.getElementById("drawerBody").innerHTML = html;
+  document.getElementById("drawerBackdrop").hidden = false;
+}
+function closeDrawer() {
+  document.getElementById("drawerBackdrop").hidden = true;
+}
+document.getElementById("drawerBackdrop").onclick = ev => { if (ev.target.id === "drawerBackdrop") closeDrawer(); };
+
+function openCmdk() {
+  const wrap = document.getElementById("cmdkWrap");
+  wrap.hidden = false;
+  const inp = document.getElementById("cmdkInput");
+  inp.value = "";
+  renderCmdkList("");
+  inp.focus();
+}
+function closeCmdk() { document.getElementById("cmdkWrap").hidden = true; }
+document.getElementById("openCmdk").onclick = openCmdk;
+document.getElementById("cmdkWrap").onclick = ev => { if (ev.target.id === "cmdkWrap") closeCmdk(); };
+
+function renderCmdkList(q) {
+  const low = q.toLowerCase();
+  const items = [
+    {label: "Mission Control", sub: "Overview", fn: () => switchView("overview")},
+    {label: "Projects & Worktrees", sub: "63 projects", fn: () => switchView("projects")},
+    {label: "Features & Sprints Kanban", sub: "Board", fn: () => switchView("kanban")},
+    {label: "+ Create New Feature Card", sub: "Kanban", fn: () => openFeatureModal()},
+    {label: "Open Loops", sub: "memory/open-loops.md", fn: () => switchView("loops")},
+    {label: "Tokens & Habits", sub: "SQLite analytics", fn: () => switchView("tokens")},
+    {label: "Skills & Brain Graph", sub: "Retina constellation", fn: () => switchView("skills")},
+    {label: "Crons & Routine Scout", sub: "Hermes", fn: () => switchView("crons")},
+    {label: "Docs, Recall & Bank", sub: "Reader & links", fn: () => switchView("docs")},
+    {label: "Run Today's Brief", sub: "os.py brief", fn: () => quickRun("brief")},
+    {label: "Run Setup Doctor", sub: "os.py doctor", fn: () => quickRun("doctor")},
+    ...(S?.all_projects || []).slice(0, 45).map(p => ({
+      label: `Project: ${p.what}`, sub: p.folder,
+      fn: () => { switchView("projects"); if (p.exists) inspectProject(p.folder); }
+    }))
+  ].filter(it => !low || `${it.label} ${it.sub}`.toLowerCase().includes(low)).slice(0, 12);
+
+  const list = document.getElementById("cmdkList");
+  list.innerHTML = (q ? `<button type="button" class="modal-item" id="cmdkRecallBtn"><span>Recall search OS + Vault for "<b>${esc(q)}</b>"</span><span class="kbd">↵</span></button>` : "") +
+    items.map((it, idx) => `<button type="button" class="modal-item" data-idx="${idx}"><span>${esc(it.label)}</span><span class="muted small">${esc(it.sub)}</span></button>`).join("");
+
+  if (q) {
+    document.getElementById("cmdkRecallBtn").onclick = () => {
+      closeCmdk();
+      switchView("docs");
+      document.getElementById("recallInput").value = q;
+      runRecall(q);
+    };
+  }
+  list.querySelectorAll("[data-idx]").forEach(btn => {
+    btn.onclick = () => { closeCmdk(); items[Number(btn.dataset.idx)].fn(); };
+  });
+}
+
+document.getElementById("cmdkInput").oninput = ev => renderCmdkList(ev.target.value.trim());
+document.getElementById("cmdkInput").onkeydown = ev => {
+  if (ev.key === "Escape") closeCmdk();
+  if (ev.key === "Enter" && ev.target.value.trim()) {
+    const q = ev.target.value.trim();
+    closeCmdk();
+    switchView("docs");
+    document.getElementById("recallInput").value = q;
+    runRecall(q);
+  }
+};
+
+window.addEventListener("keydown", ev => {
+  if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === "k") {
+    ev.preventDefault();
+    openCmdk();
+  } else if (ev.key === "Escape") {
+    closeCmdk();
+    closeDrawer();
+  }
+});
+
+document.getElementById("btnRefresh").onclick = load;
+load();
+</script>
+</body>
+</html>

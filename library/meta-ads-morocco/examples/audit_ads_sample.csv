@@ -1,0 +1,13 @@
+Reporting starts,Reporting ends,Campaign name,Ad set name,Ad name,Ad delivery,Objective,Result indicator,Amount spent (MAD),Results,Impressions,Reach,Frequency,Link clicks,CTR (link click-through rate),3-second video plays,ThruPlays
+2026-03-01,2026-11-20,Quad | WhatsApp | Tourists,Sunset | Broad | Auto,Q1 | Demo | EN | Video | H1,active,Engagement,actions:onsite_conversion.messaging_conversation_started_7d,2140.00,118,188000,71000,2.65,2310,1.23,61000,9800
+2026-03-01,2026-11-20,Quad | WhatsApp | Tourists,Sunset | Broad | Auto,Q2 | Price | EN | Static | H1,inactive,Engagement,actions:onsite_conversion.messaging_conversation_started_7d,640.00,29,61000,39000,1.56,702,1.15,,
+2026-03-01,2026-11-20,Quad | WhatsApp | Tourists,Sunset | Broad | Auto,Q3 | Review | FR | Static | H2,inactive,Engagement,actions:onsite_conversion.messaging_conversation_started_7d,410.00,6,44000,30100,1.46,331,0.75,,
+2026-03-01,2026-11-20,Quad | WhatsApp | Tourists,Family | Broad | Auto,Q4 | Family | FR | Video | H1,inactive,Engagement,actions:onsite_conversion.messaging_conversation_started_7d,96.00,0,9100,8200,1.11,41,0.45,2100,300
+2026-03-01,2026-11-20,Quad | WhatsApp | Tourists,Family | Broad | Auto,Q5 | Family | EN | Video | H2,inactive,Engagement,actions:onsite_conversion.messaging_conversation_started_7d,45.00,1,5200,4900,1.06,48,0.92,1500,210
+2026-03-01,2026-11-20,Post: "Summer is here",Post: "Summer is here",Post: "Summer is here",inactive,Engagement,actions:post_engagement,900.00,4100,152000,98000,1.55,120,0.08,,
+2026-03-01,2026-11-20,Publication : « Nouvelle sortie »,Publication : « Nouvelle sortie »,Publication : « Nouvelle sortie »,inactive,Engagement,actions:post_engagement,350.00,1650,61000,44000,1.39,40,0.07,,
+2026-03-01,2026-11-20,Trafic site,Trafic | 18-65,site clic 1,inactive,Traffic,actions:link_click,780.00,1930,203000,120000,1.69,1930,0.95,,
+2026-03-01,2026-11-20,Quad test avril,test 1,video quad 2,inactive,Engagement,actions:onsite_conversion.messaging_conversation_started_7d,38.00,0,3100,3000,1.03,19,0.61,800,90
+2026-03-01,2026-11-20,Quad test avril,test 1,video quad 3,inactive,Engagement,actions:onsite_conversion.messaging_conversation_started_7d,52.00,1,4400,4100,1.07,31,0.70,1200,150
+2026-03-01,2026-11-20,Quad test avril,test 2,photo prix,inactive,Engagement,actions:onsite_conversion.messaging_conversation_started_7d,61.00,2,5900,5300,1.11,58,0.98,,
+2026-03-01,2026-11-20,Quad test avril,test 2,photo groupe,inactive,Engagement,actions:onsite_conversion.messaging_conversation_started_7d,335.00,3,31000,22000,1.41,214,0.69,,

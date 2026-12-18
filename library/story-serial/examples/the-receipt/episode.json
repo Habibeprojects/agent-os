@@ -1,0 +1,406 @@
+{
+  "series": {
+    "title": "The Receipt",
+    "episode": 1,
+    "format": "5x93s",
+    "target_seconds": 93,
+    "shape": "known_format",
+    "cast_kind": "fruits",
+    "language": "English",
+    "accent": "natural everyday conversational English, neutral international accent",
+    "whisper_language": "en",
+    "whisper_model": "small",
+    "video_tool": "veo-lite",
+    "flow_plan": "ultra",
+    "initial_resolution": "720p",
+    "download_quality": "upscaled",
+    "voice_mode": "flow",
+    "video_mode": "reference",
+    "dissolve": 0.0,
+    "style": "3D animated family-film",
+    "render": "Friendly stylised 3D CGI with glossy fruit skins, big expressive eyes, warm lantern light, shallow depth of field.",
+    "aspect": "9:16",
+    "budget_credits": 100
+  },
+  "cast": {
+    "lima": {
+      "name": "Lima",
+      "video_id": "the lemon bride",
+      "signature": "her sour squeeze: when she is cornered, a spray of lemon juice bursts from her peel",
+      "role": "the bride; hero",
+      "look": "A small bright-yellow lemon character with a smooth dimpled peel, large green eyes, short leaf-green arms and legs, and one glossy leaf curled like a fringe on top of her head. She wears a short white lace wedding veil pinned behind the leaf and a thin gold ring on her left hand.",
+      "short": "the small bright-yellow lemon with large green eyes, a curled leaf fringe and a short white lace veil",
+      "video_short": "the small yellow lemon bride in a short white veil",
+      "voice": "a young woman's voice, clear, bright and high, quick and warm, proud",
+      "pitch_band": "high",
+      "tts_voice": "Zephyr"
+    },
+    "tom": {
+      "name": "Tom",
+      "video_id": "the tomato groom",
+      "role": "the groom; caught between his wife and his mother",
+      "look": "A round glossy red tomato character, a little taller than a lemon, with soft brown eyes, a green star-shaped stem like messy hair, and short arms and legs. He wears a black bow tie that sits crooked and a small white flower pinned to his chest.",
+      "short": "the round red tomato with soft brown eyes, a messy green stem and a crooked black bow tie",
+      "video_short": "the round red tomato groom in a crooked black bow tie",
+      "voice": "a young man's voice, soft and mid-pitched, hesitant and gentle",
+      "pitch_band": "mid",
+      "tts_voice": "Enceladus"
+    },
+    "rosa": {
+      "name": "Mama Rosa",
+      "video_id": "the pomegranate mother",
+      "role": "the mother-in-law; opponent. She sold her shop for this wedding",
+      "look": "A tall, heavy, deep-crimson pomegranate character with a small crown-shaped top, narrow dark eyes under heavy lids, and strong short arms. She wears a dark-green embroidered shawl over her shoulders, a necklace of pearl-white seeds, and round gold earrings.",
+      "short": "the tall deep-crimson pomegranate with a crown-shaped top, heavy-lidded dark eyes and a dark-green embroidered shawl",
+      "video_short": "the tall crimson pomegranate mother in a dark-green shawl",
+      "voice": "a woman in her sixties, low and slow, dry and controlled, never raised",
+      "pitch_band": "low",
+      "tts_voice": "Autonoe"
+    },
+    "date": {
+      "name": "Uncle Date",
+      "video_id": "the old date uncle",
+      "role": "the family elder; runs the council and enjoys it",
+      "look": "A small wrinkled dark-brown date character, the oldest in the family, with a long narrow body, bushy white eyebrows, half-closed amber eyes and thin arms. He wears round wire glasses low on his face and a grey wool waistcoat with one brass button.",
+      "short": "the small wrinkled dark-brown date with bushy white eyebrows, round wire glasses and a grey wool waistcoat",
+      "video_short": "the small wrinkled brown date elder in wire glasses and a grey waistcoat",
+      "voice": "an old man's voice, low and gravelly, slow and formal",
+      "pitch_band": "low",
+      "tts_voice": "Charon"
+    },
+    "onion": {
+      "name": "Mr Onion",
+      "video_id": "the onion caterer",
+      "role": "the caterer; not seen before the last clip of episode 2, in the cast from the start so his look and voice are fixed",
+      "look": "A small round white onion character with papery pale-gold skin peeling slightly at the top, a short green sprout like combed hair, heavy straight eyebrows, small grey eyes and a thin flat mouth. He wears a black bow tie and a white apron with one gravy stain, and carries a long folded paper.",
+      "short": "the small round white onion with heavy straight eyebrows, a black bow tie and a stained white apron",
+      "video_short": "the small white onion caterer in a bow tie and a stained apron",
+      "voice": "a middle-aged man's voice, flat and dry, unhurried, each word clipped",
+      "pitch_band": "mid",
+      "tts_voice": "Orus"
+    }
+  },
+  "places": {
+    "door": {
+      "look": "In the kitchen doorway at night, the door half open on a dark hall, the long wedding table and its paper lanterns out of focus behind, one cold strip of light from the hall across the floor.",
+      "short": "In the kitchen doorway, the wedding table out of focus behind.",
+      "ambience": "low refrigerator hum and a draught from the hall"
+    },
+    "table": {
+      "look": "At a long wooden kitchen table late at night after a wedding, half a white wedding cake on a stand, used plates and glasses, paper lanterns hanging low, warm amber light and deep soft shadows.",
+      "short": "At the long kitchen table after the wedding, under low paper lanterns.",
+      "ambience": "low refrigerator hum and far-off wedding music"
+    }
+  },
+  "clips": [
+    {
+      "n": 1,
+      "beat": "hook",
+      "learns": "Mama Rosa wants the bride to read a paper aloud, to everyone",
+      "shots": [
+        {"to": 2.0, "size": "extreme close-up", "on": "rosa", "camera": "fast push-in", "action": "her hand slaps the paper strip flat on the table", "sfx": "a hard slap of paper on wood, plates rattle"},
+        {"to": 5.0, "size": "low-angle medium close-up", "on": "rosa", "camera": "slow push-in"},
+        {"to": 8.0, "size": "close-up", "on": "lima", "camera": "quick tilt down to the paper", "sfx": "the cake knife clinks on the plate"}
+      ],
+      "place": "table",
+      "mood": "tension",
+      "seconds": 8,
+      "on_screen": ["rosa", "lima"],
+      "framing": "mid two-shot across the table, the cake between them",
+      "camera": "subtle slow push-in",
+      "still": "On the right, Mama Rosa stands with one hand flat on a long curling strip of plain cream paper on the table, eyes on Lima. On the left, Lima holds a cake knife over the wedding cake, surprised. The paper's printed side faces away from the camera. No text, no letters, no signs.",
+      "setup": "Both stay in frame until the end. Lima keeps her mouth completely shut for the whole clip. There is only ONE strip of paper in the scene.",
+      "timeline": [
+        {"to": 6.0, "who": "rosa", "action": "slaps the long paper strip on the table and pushes it toward Lima", "line": "Bride. Before you cut my cake again, read this. Out loud. To everyone."},
+        {"to": 7.5, "action": "Lima puts down the cake knife and picks up the long paper receipt."}
+      ]
+    },
+    {
+      "n": 2,
+      "beat": "gift",
+      "learns": "Rosa paid for the whole wedding",
+      "shots": [
+        {"to": 3.0, "size": "over-the-shoulder close-up", "on": "lima", "camera": "slow push-in"},
+        {"to": 5.6, "size": "insert close-up of the receipt in her hands, printed side away", "on": "lima", "camera": "tilt down the long paper", "sfx": "the long paper crackles as it unrolls"},
+        {"to": 8.0, "size": "close-up", "on": "rosa", "camera": "slow dolly in"}
+      ],
+      "link": "so",
+      "place": "table",
+      "mood": "hope",
+      "seconds": 8,
+      "on_screen": ["lima", "rosa"],
+      "framing": "over-the-shoulder close-up on Lima from behind Rosa's shawl",
+      "still": "Lima holds the long cream paper receipt up in both hands, its blank back toward the camera, reading with wide happy eyes. Rosa's dark-green shoulder fills the right edge of the frame. No text, no letters.",
+      "setup": "They speak one after the other. The receipt's printed side never turns to the camera.",
+      "timeline": [
+        {"to": 5.6, "who": "lima", "action": "reads down the paper, her eyes growing wide", "line": "Wedding of Lima and Tom. Forty thousand. Mama Rosa, you paid all this?"},
+        {"to": 6.8, "who": "rosa", "action": "answers without moving", "line": "I did."},
+        {"to": 7.5, "action": "Lima presses the receipt to her chest with a grateful smile."}
+      ]
+    },
+    {
+      "n": 3,
+      "beat": "warning",
+      "learns": "Tom already knows what the paper says",
+      "shots": [
+        {"to": 2.5, "size": "low-angle two-shot from the table top", "on": "lima", "camera": "handheld, following her arm", "sfx": "plates rattle as she shakes his arm"},
+        {"to": 5.5, "size": "close-up", "on": "lima", "camera": "slow push-in"},
+        {"to": 8.0, "size": "close-up", "on": "tom", "camera": "rack focus from the plate to his face"}
+      ],
+      "link": "but",
+      "place": "table",
+      "mood": "tender",
+      "seconds": 8,
+      "on_screen": ["lima", "tom"],
+      "framing": "low-angle two-shot from the table top, plates in the foreground",
+      "still": "On the left, Lima turns happily toward Tom, the receipt held against her chest. On the right, Tom sits low in his chair, eyes down on his plate, bow tie crooked. No text.",
+      "setup": "They speak one after the other. Tom does not look at Lima.",
+      "timeline": [
+        {"to": 5.5, "who": "lima", "action": "shakes Tom's arm, glowing", "line": "Tom, your mother gave us the whole wedding! Say thank you, my love."},
+        {"to": 7.0, "who": "tom", "action": "keeps his eyes on his plate", "line": "Lima... keep reading."},
+        {"to": 7.5, "action": "Tom pushes a crumb around his plate."}
+      ]
+    },
+    {
+      "n": 4,
+      "beat": "ritual",
+      "learns": "a family council will judge the debt",
+      "shots": [
+        {"to": 2.0, "size": "extreme close-up of the teaspoon on the glass", "on": "date", "camera": "static, then a sharp jolt on each strike", "sfx": "three sharp glass chimes"},
+        {"to": 5.0, "size": "low-angle close-up", "on": "date", "camera": "fast push-in"},
+        {"to": 7.0, "size": "medium close-up", "on": "rosa", "camera": "slow dolly left"}
+      ],
+      "link": "so",
+      "place": "table",
+      "mood": "tension",
+      "seconds": 7,
+      "on_screen": ["date", "rosa"],
+      "framing": "tight eye-level close-up on Uncle Date at the head of the table",
+      "camera": "static locked-off tight close-up",
+      "still": "Uncle Date sits at the head of the table holding a silver teaspoon raised beside an empty glass. Behind him, out of focus, Mama Rosa stands with folded arms. No text.",
+      "setup": "ONLY Uncle Date speaks. Rosa keeps her mouth completely shut for the whole clip.",
+      "timeline": [
+        {"to": 5.8, "who": "date", "action": "rings the glass three times with the teaspoon", "line": "Family council! Everybody sits. Nobody touches the cake until the bill is read."},
+        {"to": 6.5, "action": "Rosa folds her arms and nods once."}
+      ]
+    },
+    {
+      "n": 5,
+      "beat": "claim",
+      "learns": "Rosa sold her shop to pay for this wedding",
+      "shots": [
+        {"to": 3.0, "size": "low-angle close-up, the lantern behind her head", "on": "rosa", "camera": "slow push-in", "sfx": "one hard finger tap on the wooden table"},
+        {"to": 6.0, "size": "medium close-up", "on": "rosa", "camera": "slow arc to the left"},
+        {"to": 8.0, "size": "close-up", "on": "lima", "camera": "quick push-in on her fading smile"}
+      ],
+      "link": "so",
+      "place": "table",
+      "mood": "dark",
+      "seconds": 8,
+      "on_screen": ["rosa", "lima"],
+      "framing": "low-angle close-up on Rosa, the lantern behind her head",
+      "still": "Mama Rosa leans over the table on both hands, looking down. In the lower left corner, the top of Lima's veil and her worried eyes. No text.",
+      "setup": "ONLY Mama Rosa speaks. Lima keeps her mouth completely shut for the whole clip.",
+      "quote": true,
+      "timeline": [
+        {"to": 6.8, "who": "rosa", "action": "taps the table once with one finger", "line": "I sold my shop for your one night, girl. Somebody at this table pays me back."},
+        {"to": 7.5, "action": "Lima's smile fades."}
+      ]
+    },
+    {
+      "n": 6,
+      "beat": "deadline",
+      "learns": "the whole debt is due on Friday",
+      "shots": [
+        {"to": 3.0, "size": "wide shot along the table, Lima near, Rosa far", "on": "lima", "camera": "handheld"},
+        {"to": 6.0, "size": "medium close-up", "on": "lima", "camera": "slow push-in"},
+        {"to": 8.0, "size": "close-up", "on": "rosa", "camera": "snap zoom in", "sfx": "a single deep drum hit on the word Friday"}
+      ],
+      "link": "but",
+      "place": "table",
+      "mood": "tension",
+      "seconds": 8,
+      "on_screen": ["lima", "rosa"],
+      "framing": "wide shot along the length of the table, Lima near, Rosa far",
+      "still": "Lima stands on her chair in the foreground left, one hand raised in a promise, the receipt on the table in front of her. Mama Rosa sits at the far end, small in the frame, very still. No text.",
+      "setup": "They speak one after the other. Both stay in frame until the end.",
+      "timeline": [
+        {"to": 6.0, "who": "lima", "action": "lays her hand on her chest, sure of herself", "line": "Then Tom and I will pay you. A little every month, like every couple."},
+        {"to": 6.9, "who": "rosa", "action": "does not blink", "line": "Friday."},
+        {"to": 7.5, "action": "Lima's raised hand sinks slowly."}
+      ]
+    },
+    {
+      "n": 7,
+      "beat": "plea",
+      "learns": "Tom will not stand up to his mother",
+      "shots": [
+        {"to": 2.0, "size": "close-up of her hand gripping his arm", "on": "lima", "camera": "handheld", "sfx": "a sharp worried breath"},
+        {"to": 4.2, "size": "tight two-shot", "on": "lima", "camera": "slow push-in"},
+        {"to": 8.0, "size": "close-up, his eyes on the table", "on": "tom", "camera": "very slow push-in"}
+      ],
+      "link": "so",
+      "place": "table",
+      "mood": "tension",
+      "seconds": 8,
+      "on_screen": ["lima", "tom"],
+      "framing": "tight two-shot close-up, Lima's face near Tom's",
+      "still": "Lima leans close to Tom, both hands on his arm, eyes pleading. Tom looks straight ahead, not at her, one hand hidden under the table. No text.",
+      "setup": "They speak one after the other. Tom never turns his head to Lima.",
+      "timeline": [
+        {"to": 4.2, "who": "lima", "action": "grips Tom's arm", "line": "Friday? Tom, we have nothing until the harvest. Say something!"},
+        {"to": 7.4, "who": "tom", "action": "speaks to the table, very quietly", "line": "The paper says who pays, Lima. Not me."}
+      ]
+    },
+    {
+      "n": 8,
+      "beat": "reversal",
+      "learns": "the receipt names the bride alone as the one who owes",
+      "shots": [
+        {"to": 2.2, "size": "close-up of his eyes over the paper", "on": "date", "camera": "tilt up from the paper to his eyes"},
+        {"to": 4.6, "size": "medium close-up", "on": "date", "camera": "fast push-in", "sfx": "a paper rustle, then sudden silence"},
+        {"to": 7.0, "size": "close-up", "on": "lima", "camera": "whip pan from Lima to Tom"}
+      ],
+      "link": "so",
+      "place": "table",
+      "mood": "dark",
+      "seconds": 7,
+      "on_screen": ["date", "lima"],
+      "framing": "over-the-shoulder shot from behind Lima's veil toward Uncle Date",
+      "still": "Uncle Date holds the long cream receipt close to his wire glasses with both hands, its blank back toward the camera. In the foreground, the back of Lima's veil, out of focus. No text, no letters.",
+      "setup": "Lima keeps her mouth completely shut for the whole clip. The receipt's printed side never turns to the camera.",
+      "timeline": [
+        {"to": 2.2, "action": "Uncle Date reads the bottom of the receipt, then slowly raises his eyes to Lima."},
+        {"to": 4.6, "who": "date", "action": "lowers the paper", "line": "Owed by the bride. Alone."},
+        {"to": 6.5, "action": "Lima goes pale and turns to Tom, who does not look back."}
+      ]
+    },
+    {
+      "n": 9,
+      "beat": "protest",
+      "uses_signature": true,
+      "shots": [
+        {"to": 2.5, "size": "low-angle medium close-up", "on": "lima", "camera": "handheld", "action": "she stands up fast; a small spray of lemon juice bursts from her peel", "sfx": "a chair scrapes back and a small juicy spritz"},
+        {"to": 5.6, "size": "high-angle wide shot of the whole table watching", "on": "place", "camera": "slow crane down"},
+        {"to": 8.0, "size": "close-up", "on": "rosa", "camera": "slow push-in", "sfx": "a slow, loud sip of tea"}
+      ],
+      "link": "but",
+      "place": "table",
+      "mood": "tension",
+      "seconds": 8,
+      "on_screen": ["lima", "rosa"],
+      "framing": "eye-level mid shot of Lima standing, Rosa seated in the background",
+      "still": "Lima stands at the table with both arms spread wide, eyes shining with anger. Behind her on the right, Mama Rosa sits holding a small tea glass. No text.",
+      "setup": "ONLY Lima speaks. Rosa keeps her mouth completely shut for the whole clip.",
+      "timeline": [
+        {"to": 5.6, "who": "lima", "action": "spreads her arms at the whole table", "line": "Alone? I came into this house with one suitcase and a lemon tree!"},
+        {"to": 7.5, "action": "Rosa calmly lifts her tea glass and takes a slow sip."}
+      ]
+    },
+    {
+      "n": 10,
+      "beat": "ring",
+      "learns": "Rosa wants Lima's ring",
+      "shots": [
+        {"to": 3.0, "size": "extreme close-up of Lima's hand and ring on the table", "on": "lima", "camera": "rack focus from the ring to Rosa's face"},
+        {"to": 6.0, "size": "close-up", "on": "rosa", "camera": "slow push-in"},
+        {"to": 8.0, "size": "extreme close-up of her other hand covering the ring", "on": "lima", "camera": "quick push-in", "sfx": "the ring clicks against the table"}
+      ],
+      "link": "but",
+      "place": "table",
+      "mood": "dark",
+      "seconds": 8,
+      "on_screen": ["rosa", "lima"],
+      "framing": "close-up on Lima's left hand on the table, Rosa's face above it out of focus, then sharp",
+      "camera": "slow focus pull from the hand to Rosa's face",
+      "still": "In the foreground, Lima's small green left hand rests on the table with a thin gold ring on it. Behind it, Mama Rosa's face, eyes lowered to the ring. No text.",
+      "setup": "ONLY Mama Rosa speaks. Lima keeps her mouth completely shut for the whole clip. There is only ONE ring in the scene, on Lima's left hand.",
+      "quote": true,
+      "timeline": [
+        {"to": 6.4, "who": "rosa", "action": "looks at the ring, then at Lima", "line": "And a ring. A very expensive ring. Keep it on, dear. For now."},
+        {"to": 7.5, "action": "Lima covers the ring with her other hand."}
+      ]
+    },
+    {
+      "n": 11,
+      "beat": "defiance",
+      "uses_signature": true,
+      "learns": "the receipt carries a signature",
+      "shots": [
+        {"to": 2.0, "size": "high angle on the table", "on": "lima", "camera": "fast push-in", "action": "she pulls the paper tight and a big spray of lemon juice splashes across it", "sfx": "paper stretched tight with a creak, a loud juicy splash"},
+        {"to": 3.8, "size": "close-up", "on": "lima", "camera": "handheld"},
+        {"to": 7.0, "size": "close-up, one finger raised", "on": "date", "camera": "fast push-in"}
+      ],
+      "link": "so",
+      "place": "table",
+      "mood": "tension",
+      "seconds": 7,
+      "on_screen": ["lima", "date"],
+      "framing": "high angle looking down on the table, Lima left, Uncle Date right",
+      "still": "From above: Lima grips the long cream receipt with both hands, ready to tear it. Across the corner of the table, Uncle Date raises one thin finger. The paper's printed side faces the table. No text.",
+      "setup": "They speak one after the other. The receipt is never torn. There is only ONE strip of paper in the scene.",
+      "timeline": [
+        {"to": 3.8, "who": "lima", "action": "pulls the paper tight between her hands", "line": "I'll tear it up. I never agreed to this."},
+        {"to": 5.9, "who": "date", "action": "raises one finger", "line": "Then explain the signature."},
+        {"to": 6.5, "action": "Lima freezes, both hands still on the receipt."}
+      ]
+    },
+    {
+      "n": 12,
+      "beat": "cliffhanger",
+      "learns": "Tom's fingers are stained with ink: he may have signed it",
+      "shots": [
+        {"to": 1.8, "size": "extreme close-up of her finger on the paper's corner", "on": "lima", "camera": "slow push-in", "sfx": "a fingertip slides on paper"},
+        {"to": 5.0, "size": "close-up of her face over the paper", "on": "lima", "camera": "slow push-in"},
+        {"to": 8.0, "size": "low close-up under the table", "on": "tom", "camera": "rack focus to his ink-stained fingers", "sfx": "a chair leg creaks"}
+      ],
+      "cliffhanger_kind": "revelation",
+      "link": "so",
+      "place": "table",
+      "mood": "dark",
+      "seconds": 8,
+      "on_screen": ["lima", "tom"],
+      "framing": "tight close-up on Lima's face over the paper, Tom soft in the background",
+      "camera": "static locked-off tight close-up",
+      "still": "Lima bends over the receipt lying on the table, its blank back toward the camera, her eyes fixed on its bottom corner. Behind her, out of focus, Tom sits with both hands under the table. No text, no letters.",
+      "setup": "ONLY Lima speaks. Tom keeps his mouth completely shut for the whole clip. The receipt's printed side never turns to the camera.",
+      "timeline": [
+        {"to": 1.8, "action": "Lima smooths the receipt flat and reads its bottom corner."},
+        {"to": 6.4, "who": "lima", "action": "touches the corner of the paper with one finger", "line": "That's my name. That's my handwriting. But I never signed this."},
+        {"to": 7.5, "action": "Behind her, Tom slides his ink-stained fingers deeper under the table."}
+      ]
+    }
+  ],
+  "covers": {
+    "start": {
+      "place": "table",
+      "on_screen": ["lima", "rosa"],
+      "art": "Lima in the foreground, shocked, holding a long curling strip of blank cream paper that runs out of the frame; Mama Rosa towering behind her with folded arms and a thin smile; the half-eaten wedding cake between them",
+      "light": "warm lantern light on Lima's face, Rosa half in shadow",
+      "mood": "suspense",
+      "label": "Episode 1",
+      "layout": "top"
+    },
+    "end": {
+      "place": "table",
+      "on_screen": ["lima", "tom"],
+      "art": "Lima staring down at the bottom corner of the blank cream paper strip, horrified; behind her Tom looks away, one ink-stained hand half hidden under the table",
+      "light": "one lantern from above, deep shadows on Tom",
+      "mood": "suspense",
+      "label": "Episode 1 — to be continued",
+      "cta": "Who signed it? Vote: Tom, Mama Rosa or Uncle Date",
+      "layout": "top"
+    }
+  },
+  "card": {
+    "title": "The Receipt",
+    "part": "Episode 1 — to be continued",
+    "cta": "Who signed it? Vote: Tom, Mama Rosa or Uncle Date",
+    "question": "Who signed it? Tom, Mama Rosa or Uncle Date?",
+    "next": "Part 2 tomorrow",
+    "seconds": 0
+  },
+  "hook_text": "Mother-in-law paid for the wedding.\\NShe wants it back by Friday.",
+  "finish": {"speed": 1.1, "hold": 0.6, "max_action_tail": 1.6},
+  "music": {"scale": "comedy", "bpm": 104, "db": -19}
+}

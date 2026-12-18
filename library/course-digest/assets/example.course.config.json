@@ -1,0 +1,184 @@
+{
+  "slug": "example-agency-course",
+  "title": "Example Agency Course",
+  "topic": "starting, selling and running a marketing agency (a fictional course creator)",
+  "source": {
+    "platform": "skool",
+    "community": "example-agency-course",
+    "label": "Example Agency Course (Skool) - Creator Name",
+    "description": "Source: the Example Agency Course classroom on Skool, signed-in scrape on YYYY-MM-DD."
+  },
+  "stages": {
+    "mindset": "Mindset",
+    "niche": "Niche",
+    "offer": "Offer",
+    "positioning": "Positioning",
+    "brand-assets": "Brand assets",
+    "lead-gen": "Lead gen",
+    "cold-email": "Cold email",
+    "cold-calling": "Cold calling",
+    "social-outreach": "Social outreach",
+    "ads": "Paid ads",
+    "seo-content": "SEO & content",
+    "lead-magnet": "Lead magnets",
+    "sales-meeting": "Sales meetings",
+    "closing-pricing": "Closing & pricing",
+    "onboarding": "Onboarding",
+    "fulfilment": "Fulfilment",
+    "retention": "Retention",
+    "hiring-team": "Hiring & team",
+    "systems-sops": "Systems & SOPs",
+    "finance-profit": "Finance & profit",
+    "scaling": "Scaling",
+    "exit-sale": "Exit & sale",
+    "other": "Other"
+  },
+  "themes": [
+    {
+      "id": "T0",
+      "chapterName": "Creator's System End to End",
+      "stages": [],
+      "lessons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91
+      ],
+      "scope": "Only the creator's own teaching: the two live builds and the 10-day First Client Challenge."
+    },
+    {
+      "id": "T1",
+      "chapterName": "Niche, Offer and Positioning",
+      "stages": [
+        "niche",
+        "offer",
+        "positioning",
+        "brand-assets"
+      ],
+      "lessons": [],
+      "scope": "Choosing a niche and ICP, positioning and naming, brand assets, designing the offer, guarantees, packaging, validating demand.",
+      "keywords": "niche, ICP, offer, guarantee, positioning, brand, retainer, performance, risk, specialise"
+    },
+    {
+      "id": "T2",
+      "chapterName": "Outbound - Cold Email, Calling and DMs",
+      "stages": [
+        "lead-gen",
+        "cold-email",
+        "cold-calling",
+        "social-outreach"
+      ],
+      "lessons": [],
+      "scope": "Lead lists, cold email, cold calling, DM outreach, follow-up cadence, volumes and conversion.",
+      "keywords": "cold email, cold call, outreach, DM, lead list, subject line, follow up, opener, gatekeeper, dial"
+    },
+    {
+      "id": "T3",
+      "chapterName": "Inbound and Other Channels",
+      "stages": [
+        "ads",
+        "seo-content",
+        "lead-magnet"
+      ],
+      "lessons": [],
+      "scope": "Ads, content, lead magnets, referrals, partnerships, networking, marketplaces.",
+      "keywords": "ads, Facebook, YouTube, content, lead magnet, referral, partner, Upwork, network, event"
+    },
+    {
+      "id": "T4",
+      "chapterName": "Sales Meetings, Closing and Pricing",
+      "stages": [
+        "sales-meeting",
+        "closing-pricing"
+      ],
+      "lessons": [],
+      "scope": "Meeting structure, discovery, objections, closing, pricing, proposals, contracts, close rates.",
+      "keywords": "sales call, discovery, close, objection, pricing, proposal, contract, deposit, close rate"
+    },
+    {
+      "id": "T5",
+      "chapterName": "Onboarding, Delivery and Retention",
+      "stages": [
+        "onboarding",
+        "fulfilment",
+        "retention"
+      ],
+      "lessons": [],
+      "scope": "Onboarding, fulfilment, reporting, communication cadence, first results, retention, churn, upsell.",
+      "keywords": "onboarding, kickoff, fulfilment, report, retention, churn, case study, testimonial, upsell"
+    },
+    {
+      "id": "T6",
+      "chapterName": "Team, Systems and SOPs",
+      "stages": [
+        "hiring-team",
+        "systems-sops"
+      ],
+      "lessons": [],
+      "scope": "First hires, finding and managing people, pay, SOPs, tech stack, delegation.",
+      "keywords": "hire, team, freelancer, VA, SOP, process, CRM, delegate, culture"
+    },
+    {
+      "id": "T7",
+      "chapterName": "Money, Scaling and Mindset",
+      "stages": [
+        "finance-profit",
+        "scaling",
+        "exit-sale",
+        "mindset",
+        "other"
+      ],
+      "lessons": [],
+      "scope": "Revenue milestones, profit, scaling, exit, mindset and habits, AI's effect.",
+      "keywords": "profit, margin, scale, exit, sell, valuation, mindset, discipline, consistency, AI"
+    }
+  ],
+  "guide": {
+    "output": "Agency-Owners-Course-Digest.html",
+    "generated": "YYYY-MM-DD",
+    "eyebrow": "Example Agency Course classroom · Creator Name · digest built YYYY-MM-DD",
+    "heading": "Everything the Example Agency Course course teaches, without watching hours",
+    "caveat": "Income, client and result claims come from the speakers and are not verified. The creator runs an agency-training business (the creator's training business) and the course funnels into it. Guests are usually promoting their own businesses. Treat guaranteed-result and \"anyone can\" statements as marketing.",
+    "source": "Source: the Example Agency Course classroom on Skool, signed-in scrape on YYYY-MM-DD."
+  },
+  "vault": {
+    "root": "<absolute path of your vault>/Obsidian Vault",
+    "folder": "30 Resources/Example Agency Course",
+    "projects": "10 Projects",
+    "lessonPrefix": "EX",
+    "hubName": "Example Agency Course - Hub",
+    "watchName": "Example Agency Course - Watch List",
+    "chapterPrefix": "Example Agency Course - ",
+    "planNote": "Example Agency Course Personal Action Plan",
+    "tags": [
+      "example-course",
+      "course",
+      "agency"
+    ],
+    "related": [
+      "Digital Agency Website",
+      "Course Script Builder Skill"
+    ],
+    "backlinks": [],
+    "graphPrefix": "ex"
+  },
+  "_note": "Fictional worked example of the config shape. Not a real course."
+}

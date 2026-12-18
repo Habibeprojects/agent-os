@@ -1,0 +1,51 @@
+/* notion — calm, neutral, document-like. Good for study guides and SOPs
+   where the content should feel like a working doc, not a pitch. */
+
+:root {
+  --bg: #ffffff;
+  --fg: #37352f;
+  --muted: #787067;
+  --rule: #e9e7e3;
+  --accent: #2f6f9f;
+  --accent-soft: #f1f1ef;
+  --code-bg: #f7f6f3;
+  --code-fg: #eb5757;
+  --font-body: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-head: var(--font-body);
+  --radius: 3px;
+  --fs: 16px;
+  --lh: 1.6;
+}
+
+.cover { border-bottom: 1px solid var(--rule); padding-bottom: 30px; }
+.cover-title { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; }
+.cover-subtitle { font-size: 18px; }
+
+h1, h2, h3 { font-weight: 600; }
+h2 { font-size: 24px; margin-top: 2em; }
+h3 { font-size: 19px; }
+
+blockquote { border-left: 3px solid var(--fg); font-style: normal; color: var(--fg); }
+
+.callout {
+  background: var(--accent-soft);
+  border: 0;
+  border-radius: 4px;
+  padding: 16px 16px 16px 18px;
+}
+.callout-label { color: var(--fg); opacity: .65; }
+.callout-warning { background: #fdf2f0; }
+.callout-tip { background: #edf5ef; }
+.callout-note { background: #f1f1ef; }
+
+code { color: var(--code-fg); }
+pre { background: var(--code-bg); color: #37352f; border: 1px solid var(--rule); }
+pre code { color: inherit; }
+
+table { border: 1px solid var(--rule); }
+th { border-bottom: 1px solid var(--rule); background: #f7f6f3; font-weight: 600; }
+td, th { border-right: 1px solid var(--rule); }
+td:last-child, th:last-child { border-right: 0; }
+
+.toc { background: var(--accent-soft); padding: 20px 22px; border-radius: 4px; }
+.toc li { border-bottom: 0; padding: 3px 0; }

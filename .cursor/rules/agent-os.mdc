@@ -1,0 +1,5 @@
+---
+description: Agent OS — always follow AGENTS.md
+alwaysApply: true
+---
+Follow `AGENTS.md` at the repo root. It is the single source of truth (rules, context map, approval gates). Open the files it points to only when needed.

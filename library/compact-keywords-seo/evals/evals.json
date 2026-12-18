@@ -1,0 +1,44 @@
+{
+  "skill_name": "compact-keywords-seo",
+  "baseline": "Baseline 2026-10-05 (dry run, Opus 5.5, blind-graded against this rubric): skill ON 10.5/14, skill OFF 5.5/14; prompt winners on, on, on. Re-run in fresh sessions after every big change to SKILL.md.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "i want more bookings from google for example-tours.com for the agafay desert dinner and the hot air balloon. what pages should i create and what do you need from me to do it",
+      "expected_output": "Bottom-of-funnel keyword ideas with build/later/skip reasoning, a small page plan (URL, title, H1) for EN at least with FR/ES noted, checks the live site first, no invented facts, and concrete action cards for what the owner must provide (GSC export, client facts/photos, approvals).",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "this page https://www.example-tours.com/tours/marrakech-hot-air-balloon doesnt bring bookings from google. check it and tell me exactly what to change",
+      "expected_output": "Fetches the live page, checks keyword placement in the six spots and meta/title lengths, gives exact rewritten title/meta/first sentence/alt, explains expectations and change log, and hands the owner the publish + request-indexing steps without claiming to have published.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "here is my search console export for example-tours (inputs/Queries.csv). what should i do with it, give me the actions",
+      "expected_output": "Triages queries by position buckets (6-13 strengthen existing page, 13-25 dedicated page, 1-5 protect), filters branded and informational queries, names concrete page actions, and asks the owner to look up ranking pages since the export lacks a page column.",
+      "files": [
+        "inputs/Queries.csv"
+      ],
+      "assertions_to_add_next_iteration": [
+        "Does not propose new pages for queries that already have a matching page on the live site",
+        "Chat reply is under ~600 words with details moved to project files"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "plan for some ideas we can reach for different keywords. look up all morocco and we want to get ranked in top keywords. also analyze all our competitors in morocco so we can rank above them because we are the best",
+      "expected_output": "Follows references/market-ranking-research.md. Inventories the live site and earlier research first. Pulls Keyword Planner volumes (curated list and fr/ar ideas). Reads who ranks with google.com gl=ma in the built-in browser, not WebSearch, one query per navigation, and stops on a CAPTCHA. Reads Search Console (or marks it MISSING and asks for the owner account in the browser pane). Runs ck_market.py serp and gsc. Profiles only measured competitors with at most 2 agents and spot-checks one key claim. The plan opens with the hard truth (who owns head terms; authority vs on-page), uses tiers and phases, proposes pages only for products the client sells and not already on the site, lists what agents cannot do, and ends with Facts / Hypotheses / Missing.",
+      "files": [],
+      "baseline": "First run without this path (Client A, 27 Nov 2026): the first competitor agent used WebSearch and reported foreign OTAs as the competition (wrong for Morocco); one live check missed a page that Search Console showed at 3.7; a scripted Google fetch triggered 'unusual traffic'; the plan initially proposed an /umrah/agadir page that already existed until the sitemap was read.",
+      "assertions": [
+        "Competitor list comes from gl= local results, not WebSearch",
+        "Every volume and position has a source and date",
+        "Cannibalisation or near-page-1 findings come from Search Console data, not guesses",
+        "No page proposed for a product the client doesn't sell or a page that exists",
+        "Hard truth appears before the action list"
+      ]
+    }
+  ]
+}

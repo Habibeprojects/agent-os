@@ -1,0 +1,38 @@
+{
+  "_how_to_use": "Strict shape for runs/<run>/01_customer.json. Method: references/14_ideal_customer.md. Check: python3 scripts/insight_check.py customer --file 01_customer.json. Unknown = null. No names, phones or profile links.",
+  "status": "evidenced | hypothesis",
+  "sources_read": [
+    {"source": "client Google reviews", "read": 0, "note": null}
+  ],
+  "sources_empty": [],
+  "quotes": [
+    {"id": "q1", "text": null, "language": "darija-ar | darija-latin | arabic | french | english | spanish", "source": null, "month": null, "permission": "public | yes | no | null when nobody asked", "from": "buyer | not yet a buyer | rival's buyer | staff", "shows": ["trigger | want | fear | alternative | decider | praise | question"]}
+  ],
+  "counts": [
+    {"id": "c1", "finding": null, "source": null}
+  ],
+  "buyers_praise_ads_never_say": [],
+  "ads_say_buyers_never_mention": [],
+  "category_cliches": [],
+  "customers": [
+    {
+      "id": "C1",
+      "label": null,
+      "moment": {"text": null, "grade": "said | counted | seen | guess", "quote_refs": []},
+      "want": {"text": null, "feel": null, "seen_as": null, "grade": null, "quote_refs": []},
+      "fear": {"text": null, "grade": null, "quote_refs": []},
+      "instead": {"text": null, "grade": null, "quote_refs": []},
+      "decides": {"text": null, "grade": null, "quote_refs": []},
+      "belief": {"from": null, "to": null},
+      "awareness": "unaware | problem | solution | product | ready",
+      "not_for": null,
+      "scores": {"strength": null, "evidence": null, "value": null, "reachable": null, "proof_fit": null}
+    }
+  ],
+  "primary": "C1",
+  "doors": [
+    {"id": "D1", "label": null, "who_speaks": null, "what_stops_them": null, "what_unlocks_it": null, "grade": "said | counted | seen | guess", "quote_refs": []}
+  ],
+  "insight": {"sentence": "They want ..., but ..., so ...", "refs": []},
+  "to_ask": []
+}

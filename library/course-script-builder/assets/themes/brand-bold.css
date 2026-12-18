@@ -1,0 +1,72 @@
+/* brand-bold — loud, high-contrast, big type. Built for free lead magnets
+   that have to survive a 20-second skim. Pair with --accent for brand color. */
+
+:root {
+  --bg: #ffffff;
+  --fg: #101010;
+  --muted: #5a5a5a;
+  --rule: #101010;
+  --accent: #ff5a1f;
+  --accent-soft: #fff1ea;
+  --accent-contrast: #ffffff;
+  --code-bg: #f4f4f4;
+  --font-body: "Segoe UI", -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --font-head: "Segoe UI", -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --radius: 6px;
+  --fs: 17px;
+  --lh: 1.58;
+}
+
+.cover {
+  background: var(--accent);
+  color: var(--accent-contrast);
+  padding: 48px 40px;
+  border-radius: 14px;
+}
+.cover-eyebrow { color: var(--accent-contrast); opacity: .85; }
+.cover-title { font-size: 56px; font-weight: 900; letter-spacing: -0.035em; }
+.cover-subtitle { color: var(--accent-contrast); opacity: .93; font-size: 21px; }
+.cover-meta { color: var(--accent-contrast); opacity: .85; }
+
+h1, h2, h3 { font-weight: 800; letter-spacing: -0.025em; }
+h2 { font-size: 30px; color: var(--fg); }
+h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 5px;
+  background: var(--accent);
+  margin-top: 10px;
+  border-radius: 3px;
+}
+h3 { font-size: 21px; }
+
+a { color: var(--accent); font-weight: 600; }
+mark { background: var(--accent-soft); }
+
+blockquote {
+  border-left: 6px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 16px 20px;
+  color: var(--fg);
+  font-size: 1.06em;
+  font-weight: 500;
+  border-radius: 0 8px 8px 0;
+}
+
+.callout {
+  background: var(--accent-soft);
+  border: 0;
+  border-left: 6px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+}
+.callout-warning { background: #fff6e6; border-left-color: #f59e0b; }
+
+table { border: 1px solid #e4e4e4; }
+th { background: var(--fg); color: #fff; border-bottom: 0; }
+th:first-child { border-radius: 6px 0 0 0; }
+th:last-child { border-radius: 0 6px 0 0; }
+td { border-bottom: 1px solid #ededed; }
+
+.toc { background: var(--accent-soft); padding: 22px 24px; border-radius: 10px; }
+.toc li { border-bottom: 1px solid rgba(0,0,0,.07); }

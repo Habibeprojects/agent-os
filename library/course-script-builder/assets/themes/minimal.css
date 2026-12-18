@@ -1,0 +1,33 @@
+/* minimal — nearly unstyled, maximum readability, prints cheaply.
+   Use for internal study guides and anything the user will mark up by hand. */
+
+:root {
+  --bg: #ffffff;
+  --fg: #111111;
+  --muted: #666666;
+  --rule: #dddddd;
+  --accent: #111111;
+  --accent-soft: #f6f6f6;
+  --code-bg: #f6f6f6;
+  --font-body: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --radius: 4px;
+  --fs: 16px;
+  --page-width: 700px;
+}
+
+.cover { padding-bottom: 22px; border-bottom: 2px solid var(--fg); }
+.cover-title { font-size: 36px; font-weight: 700; }
+.cover-subtitle { font-size: 17px; }
+
+h2 { font-size: 23px; margin-top: 2em; }
+h3 { font-size: 18px; }
+
+.callout { background: none; border: 1px solid var(--fg); border-radius: 0; }
+.callout-label { color: var(--fg); }
+blockquote { border-left: 2px solid var(--fg); }
+pre { border: 1px solid var(--rule); }
+th { border-bottom: 1.5px solid var(--fg); }
+.toc li { border-bottom: 1px dotted var(--rule); }
+
+/* room for pen notes on printed workbooks */
+li.task { margin: .55em 0 .55em -1.25em; }

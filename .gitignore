@@ -1,0 +1,30 @@
+# Your private notes and inbox
+_inbox/*
+!_inbox/README.md
+# Generated copies (made by: python scripts/os.py install)
+.claude/skills/
+.agents/skills/
+# Runtime state
+/ledger/
+routines/.state/
+apps/command-centre/runs/
+library/prompt-vault/data/
+skills/bank/db/
+__pycache__/
+.venv/
+node_modules/
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+oauth_creds.json
+cookies.json
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak-*
+audits/

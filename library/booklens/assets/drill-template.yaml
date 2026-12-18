@@ -1,0 +1,20 @@
+# drill.yaml — recall items for quiz/spaced-repetition agents.
+#
+# Notes do not produce retention; testing does. Append after every chapter.
+# The finish gate fails if any chapter has no item referencing it.
+#
+# Quiz what the book says: the mechanism the author describes, the condition the author
+# attaches, the failure mode the author warns about. Never the label alone, and never a
+# question whose answer is a judgment of the book.
+
+book: "[Book Title]"
+lens: critical            # critical | science | technical
+items:
+  - id: 01-1
+    chapter: "01-<slug>.md"
+    q: >
+      [Point: a question forcing recall of why or when, as the author explains it.]
+    a: >
+      [Point: the answer in one or two sentences, attributed to the author.]
+    tag: mechanism        # mechanism | scope | failure-mode | decision | definition
+    difficulty: 2         # 1 easy, 2 normal, 3 hard

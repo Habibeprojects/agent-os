@@ -1,0 +1,33 @@
+{
+  "mode": "flow",
+  "video": "out/film.mp4",
+  "output": "out/film - voiced.mp4",
+  "outDir": "voiceover",
+  "captions": "soft",
+  "lufs": -16,
+  "syllablesPerSec": 4.0,
+  "voice": {
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "model_id": "eleven_v4",
+    "settings": { "stability": 0.5, "similarity_boost": 0.75, "style": 0, "use_speaker_boost": true },
+    "context": true
+  },
+  "pronounce": {},
+  "lines": [
+    { "id": "intro", "silentMs": 2200 },
+    { "id": "l1", "scene": "s1-open", "text": "One studio. Six steps, from idea to published post." },
+    { "id": "l2", "scene": "s2-approve", "text": "Every piece goes to Telegram, where a human approves it." },
+    { "id": "l3", "scene": "s2-approve", "text": "Content on schedule, with a human in the loop." },
+    { "id": "outro", "silentMs": 2600 }
+  ],
+  "_fit_mode_example": {
+    "mode": "fit",
+    "video": "My video.mp4",
+    "output": "My video - voiced.mp4",
+    "endLimit": 38.8,
+    "lines": [
+      { "id": "l1", "start": 0.3, "text": "Luxury hotel content in 2026." },
+      { "id": "l2", "start": 3.1, "text": "One studio. Six steps, from idea to published post.", "tempo": 1.0 }
+    ]
+  }
+}

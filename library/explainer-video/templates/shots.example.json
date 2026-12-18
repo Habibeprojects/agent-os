@@ -1,0 +1,24 @@
+{
+  "page": { "w": 1400, "h": 1520 },
+  "frame": { "w": 1080, "h": 1080 },
+  "perspective": 1400,
+  "speed": 1,
+  "ease": "cinematic",
+  "component": "../shared/FilmPage",
+  "surfaces": ["topbar", "pipeline", "agents", "thread", "pack", "calendar", "results"],
+  "timing": "voiceover/timing.json",
+  "shots": [
+    { "id": "s1-open", "title": "Surface travel along the pipeline",
+      "angle": [20, -30, 5], "from": [300, 100, 1.7], "to": [1020, 240, 1.7], "ease": "linear" },
+    { "id": "s2-approve", "title": "Floating foreground: the approval thread",
+      "angle": [16, -22, 3], "from": [650, 560, 1.5, 150], "to": [720, 700, 1.5, 150],
+      "fStop": 2.4, "maxBlur": 8, "nodes": { "thread": { "z": 150 } },
+      "animate": { "thread": { "z": [[0, 40], [0.4, 150]] } } },
+    { "id": "s3-plating", "title": "Plating: cards settle into place", "ms": 5000,
+      "angle": [12, 26, -3], "from": [1000, 660, 1.25], "to": [1130, 620, 1.6],
+      "animate": { "pack": { "z": [[0, 360], [0.64, 0]], "y": [[0, 150], [0.64, 0]], "opacity": [[0, 0], [0.14, 1]] } } },
+    { "id": "s4-reveal", "title": "Pull back to the whole page", "ms": 7000,
+      "angle": [14, 24, -3], "angleTo": [5, -7, 1.5], "from": [1160, 1180, 1.8], "to": [700, 800, 0.62],
+      "move": [0.18, 0.88], "fStop": 4.5, "fStopTo": 16 }
+  ]
+}

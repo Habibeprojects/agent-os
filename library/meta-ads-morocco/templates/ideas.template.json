@@ -1,0 +1,39 @@
+{
+  "_how_to_use": "Strict shape for runs/<run>/02_ideas.json. Method: references/15_idea_engine.md. Check: python3 scripts/insight_check.py ideas --file 02_ideas.json --customer 01_customer.json --brief 00_brief.json.",
+  "customer": "C1",
+  "insight": null,
+  "longlist": [
+    {"id": "L1", "door": "D1", "move": "analogy | extreme | consequence | contest | experiment | time-shift | object | person | overheard | flip | honest | ritual | answer | place-swap", "line": null, "killed_by": "null if it survived, else swap | cliche | insight | true | breath | glance | offer | taste"}
+  ],
+  "set": [
+    {
+      "id": "A1",
+      "from": "L1",
+      "name": null,
+      "level": "control | fresh | brave",
+      "move": null,
+      "door": "D1",
+      "moment": null,
+      "emotion": null,
+      "idea": null,
+      "quote_refs": [],
+      "quotes_shown": [],
+      "proof_refs": [],
+      "stop_by": "recognition | wrong | tension | laugh | stake",
+      "frames_tried": ["three different first frames for every idea except the control"],
+      "frame_test": {"judge": "fresh agent | self", "stop": null, "misread": false, "beat_rivals": null},
+      "first_frame": null,
+      "first_line": null,
+      "beats": [],
+      "turn": null,
+      "offer_arrives": null,
+      "format": null,
+      "made_with": null,
+      "look_sound_pace": null,
+      "stretches": [],
+      "could_go_wrong": null,
+      "test_teaches": null,
+      "scores": {"stop": null, "insight": null, "surprise": null, "clarity": null, "makeable": null, "stretch": null}
+    }
+  ]
+}

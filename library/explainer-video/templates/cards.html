@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- Card renderer used by scripts/cards.mjs. Default template: restyle freely, keep the data contract
+     (window.CARD = { kind, theme, ...fields }) and set body[data-ready] when fonts are loaded.
+     Theme keys become CSS variables: bg ink accent muted line capShade (caption gradient colour; light themes: a
+     light colour + dark ink) pillBg pillInk pillAccent (the "KEYWORD" colour in the pill) ctaBottom, plus displayFont
+     bodyFont fontsCss. -->
+<!-- Light theme example: {"bg":"#F7F6F2","ink":"#111","accent":"#FF6A13","muted":"#666","line":"#DDD",
+     "capShade":"#F7F6F2","pillBg":"#111","pillInk":"#fff"} -->
+<html><head><meta charset="utf-8"><style>
+:root{--bg:#0B0A08;--ink:#F6F0E4;--accent:#D9BD7E;--muted:#B7AC97;--line:#3A3529;--display:"Cormorant Garamond",Georgia,serif;--body:"DM Sans",system-ui,sans-serif;--s:1}
+html,body{margin:0;background:transparent;overflow:hidden}
+body{width:var(--w);height:var(--h);font-family:var(--body)}
+.full{position:absolute;inset:0}
+/* slate: intro / outro / chapter */
+.slate{background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:0 calc(96px*var(--s))}
+.eyebrow{font:700 calc(21px*var(--s)) var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:calc(22px*var(--s))}
+.slate h1{font:600 calc(100px*var(--s))/1.02 var(--display);color:var(--ink);margin:0 0 calc(30px*var(--s));letter-spacing:-.01em}
+.slate h1 em{font-style:normal;color:var(--accent)}
+.slate p{font:500 calc(27px*var(--s))/1.4 var(--body);color:var(--muted);margin:0;max-width:85%}
+.tags{display:flex;gap:calc(12px*var(--s));margin-top:calc(40px*var(--s));flex-wrap:wrap}
+.tags span{font:700 calc(18px*var(--s)) var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);border:1px solid var(--line);border-radius:99px;padding:calc(10px*var(--s)) calc(20px*var(--s))}
+.fine{position:absolute;left:calc(96px*var(--s));bottom:calc(64px*var(--s));font:500 calc(18px*var(--s)) var(--body);color:var(--muted);opacity:.7}
+.num{font:600 calc(220px*var(--s))/0.9 var(--display);color:var(--accent);margin-bottom:calc(10px*var(--s))}
+/* caption: lower third over a scene */
+.cap{display:flex;flex-direction:column;justify-content:flex-end;padding:0 calc(72px*var(--s)) calc(78px*var(--s));
+  background:linear-gradient(180deg,transparent 50%,color-mix(in srgb,var(--capShade,#000) 60%,transparent) 70%,color-mix(in srgb,var(--capShade,#000) 94%,transparent) 100%)}
+.cap .t{font:600 calc(64px*var(--s))/1.05 var(--display);color:var(--ink);max-width:90%}
+.cap.withcta{padding-bottom:calc(150px*var(--s))}           /* leave room for the CTA pill */
+em{font-style:normal;color:var(--accent)}
+/* cta: persistent pill */
+.cta{display:flex;align-items:flex-end;justify-content:center;padding-bottom:calc(var(--ctaBottom,36px)*var(--s))}
+.cta div{background:var(--pillBg,rgba(12,12,12,.86));color:var(--pillInk,#fff);font:600 calc(26px*var(--s)) var(--body);border-radius:99px;padding:calc(14px*var(--s)) calc(28px*var(--s));box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.cta b{color:var(--pillAccent,var(--accent))}
+/* endcard: brand x offer */
+.end{background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:calc(28px*var(--s))}
+.end h1{font:600 calc(84px*var(--s))/1.05 var(--display);color:var(--ink);margin:0;max-width:85%}
+.fine-inline{font:500 calc(18px*var(--s)) var(--body);color:var(--muted);opacity:.8;max-width:80%}   /* end card: above the CTA pill */
+.end .offer{font:700 calc(28px*var(--s)) var(--body);color:var(--bg);background:var(--accent);border-radius:99px;padding:calc(16px*var(--s)) calc(34px*var(--s))}
+</style></head><body><div id="r"></div>
+<script>
+const C = window.CARD || {}, T = C.theme || {}, R = document.getElementById("r"), root = document.documentElement.style;
+for (const [k, v] of Object.entries(T)) if (typeof v === "string" && !k.startsWith("font")) root.setProperty("--" + k, v);
+if (T.displayFont) root.setProperty("--display", T.displayFont); if (T.bodyFont) root.setProperty("--body", T.bodyFont);
+root.setProperty("--w", C.w + "px"); root.setProperty("--h", C.h + "px"); root.setProperty("--s", Math.min(C.w, C.h) / 1080);
+if (T.fontsCss) { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = T.fontsCss; document.head.appendChild(l); }
+const esc = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const hi = (s = "") => esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>");   // *word* = accent colour
+const html = {
+  slate: () => `<div class="full slate">${C.eyebrow ? `<div class="eyebrow">${esc(C.eyebrow)}</div>` : ""}<h1>${hi(C.title)}</h1>${C.sub ? `<p>${esc(C.sub)}</p>` : ""}${C.tags ? `<div class="tags">${C.tags.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : ""}${C.fine ? `<div class="fine">${esc(C.fine)}</div>` : ""}</div>`,
+  chapter: () => `<div class="full slate"><div class="num">${esc(C.n)}</div><h1>${hi(C.title)}</h1>${C.sub ? `<p>${esc(C.sub)}</p>` : ""}</div>`,
+  caption: () => `<div class="full cap${C.withCta ? " withcta" : ""}">${C.eyebrow ? `<div class="eyebrow">${esc(C.eyebrow)}</div>` : ""}<div class="t">${hi(C.title)}</div></div>`,
+  cta: () => `<div class="full cta"><div>${esc(C.text).replace(/&quot;([^&]+)&quot;/, "<b>&quot;$1&quot;</b>")}</div></div>`,
+  endcard: () => `<div class="full end">${C.eyebrow ? `<div class="eyebrow">${esc(C.eyebrow)}</div>` : ""}<h1>${hi(C.title)}</h1>${C.offer ? `<div class="offer">${esc(C.offer)}</div>` : ""}${C.fine ? `<div class="fine-inline">${esc(C.fine)}</div>` : ""}</div>`,
+};
+R.innerHTML = (html[C.kind] || (() => `<div class="full slate"><h1>Unknown card kind: ${esc(C.kind)}</h1></div>`))();
+document.fonts.ready.then(() => setTimeout(() => (document.body.dataset.ready = "1"), 150));
+</script></body></html>

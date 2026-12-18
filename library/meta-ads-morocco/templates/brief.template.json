@@ -1,0 +1,86 @@
+{
+  "_how_to_use": "Copy to runs/<run>/00_brief.json in the client workspace. Fill from the owner's words and brand.json. Leave unknowns as null and ask; never guess a price, a rate or a proof point.",
+  "brand": null,
+  "industry": null,
+  "offer": {
+    "product_or_service": null,
+    "what_is_included": null,
+    "price_mad": null,
+    "compare_at_price_mad": null,
+    "bundle_or_gift": null,
+    "guarantee": null,
+    "real_deadline_or_stock_limit": null
+  },
+  "destination": {
+    "type": "cod | whatsapp | leadgen | prepaid",
+    "url_or_number": null,
+    "conversion_event": null
+  },
+  "economics_inputs": {
+    "cogs_mad": null,
+    "shipping_mad": null,
+    "return_cost_mad": null,
+    "packaging_mad": null,
+    "confirm_rate": null,
+    "delivery_rate": null,
+    "chat_to_order_rate": null,
+    "qualify_rate": null,
+    "close_rate": null,
+    "deal_value_mad": null,
+    "margin_rate": null,
+    "source_of_rates": "measured from orders sheet | owner estimate | placeholder"
+  },
+  "budget": {
+    "daily_mad": null,
+    "max_test_spend_mad": null,
+    "flow_credits_budget": 0
+  },
+  "audience": {
+    "who": null,
+    "who_note": "the owner's own words about who buys; 01_customer.json tests them against real quotes",
+    "review_sources": [],
+    "who_answers_messages": null,
+    "segment": "residents | visitors in the city | planners abroad | moroccans abroad",
+    "locations": [
+      "Morocco"
+    ],
+    "delivery_zones": null,
+    "exclude": [
+      "buyers",
+      "recent leads"
+    ],
+    "languages_to_test": [
+      "darija-ar",
+      "french"
+    ]
+  },
+  "proof_list": [
+    {
+      "id": "proof-1",
+      "type": "review | number | photo | video | certificate | press | guarantee",
+      "content": null,
+      "source": "where the owner can show it"
+    }
+  ],
+  "assets_from_owner": {
+    "product_photos": [],
+    "videos": [],
+    "footage_seen": [],
+    "can_film_this_week": [],
+    "logo": null,
+    "brand_colours": null,
+    "fonts": null
+  },
+  "constraints": {
+    "banned_claims": [],
+    "must_say": [],
+    "regulated_category": false,
+    "notes": null
+  },
+  "account": {
+    "ad_account_name": null,
+    "ad_account_id": null,
+    "page": null,
+    "instagram": null
+  }
+}

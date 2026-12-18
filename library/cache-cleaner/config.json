@@ -1,0 +1,29 @@
+{
+  "_doc": "cache-cleaner settings. roots are walked recursively; only `targets` are ever removed. mode 'hold' moves them to dataDir/hold for holdDays (undo with --restore), 'delete' removes them at once. scheduledMinAgeDays: the automatic run only cleans caches untouched for that many days, so active projects keep theirs.",
+  "roots": ["~"],
+  "mode": "hold",
+  "holdDays": 3,
+  "scheduledMinAgeDays": 7,
+  "dataDir": "~/.claude/cache-cleaner",
+  "targets": {
+    "dirs": ["__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache", ".turbo", ".parcel-cache", ".sass-cache"],
+    "nested": { "node_modules": [".cache", ".vite"], ".next": ["cache"], ".angular": ["cache"] },
+    "files": ["Thumbs.db", "ehthumbs.db", ".DS_Store", ".eslintcache", ".stylelintcache"],
+    "filePatterns": ["^npm-debug\\.log", "^yarn-(debug|error)\\.log", "^\\.?pnpm-debug\\.log", "^lerna-debug\\.log", "\\.tsbuildinfo$"]
+  },
+  "skip": {
+    "names": ["AppData", "Application Data", "Local Settings", "OneDrive", "scoop", "go", "venv", ".venv", "env", "site-packages", "not important", "Obsidian Vault", "$RECYCLE.BIN", "System Volume Information"],
+    "paths": ["~/.claude", "~/.hermes", "~/.cache", "~/.cargo", "~/.conda", "~/.m2", "~/.gradle", "~/.docker", "~/.vscode", "~/.cursor", "~/.windsurf", "~/node_modules"],
+    "homeDotFolders": true,
+    "noDescend": [".git", ".venv", "venv", "bower_components", "vendor", "Pods"]
+  },
+  "reportOnly": ["node_modules", "dist", "build", "out", ".next", "coverage"],
+  "temp": {
+    "enabled": true,
+    "mode": "delete",
+    "minAgeDays": 7,
+    "always": ["^wa-", "^HeadlessChrome\\d+$"],
+    "keep": ["claude"],
+    "sessionRoots": ["claude"]
+  }
+}

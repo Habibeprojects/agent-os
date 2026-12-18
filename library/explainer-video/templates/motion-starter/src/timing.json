@@ -1,0 +1,162 @@
+{
+  "mode": "flow",
+  "total": 55.76,
+  "lines": [
+    {
+      "id": "v1",
+      "text": "How to hit any goal with Hermes Agent.",
+      "start": 0.6,
+      "end": 3.26,
+      "length": 2.66,
+      "tempo": 1
+    },
+    {
+      "id": "v2",
+      "text": "Tell it your goal in one message.",
+      "start": 5.66,
+      "end": 7.813,
+      "length": 2.153,
+      "tempo": 1
+    },
+    {
+      "id": "v3",
+      "text": "Hermes builds you a team of five helpers.",
+      "start": 8.513,
+      "end": 11.088,
+      "length": 2.575,
+      "tempo": 1
+    },
+    {
+      "id": "v4",
+      "text": "A planner, a researcher, a scheduler, a memory, and a skill builder.",
+      "start": 11.888,
+      "end": 16.839,
+      "length": 4.951,
+      "tempo": 1
+    },
+    {
+      "id": "v5",
+      "text": "The planner turns your goal into twelve weekly milestones.",
+      "start": 19.039,
+      "end": 22.584,
+      "length": 3.545,
+      "tempo": 1
+    },
+    {
+      "id": "v6",
+      "text": "The researcher reads the web, so you don't have to.",
+      "start": 24.584,
+      "end": 27.608,
+      "length": 3.024,
+      "tempo": 1
+    },
+    {
+      "id": "v7",
+      "text": "The scheduler checks in every morning on Telegram.",
+      "start": 29.608,
+      "end": 32.378,
+      "length": 2.77,
+      "tempo": 1
+    },
+    {
+      "id": "v8",
+      "text": "Memory keeps what you decided, and what worked.",
+      "start": 34.378,
+      "end": 37.492,
+      "length": 3.114,
+      "tempo": 1
+    },
+    {
+      "id": "v9",
+      "text": "And every good routine becomes a skill it reuses.",
+      "start": 39.491,
+      "end": 42.848,
+      "length": 3.357,
+      "tempo": 1
+    },
+    {
+      "id": "v10",
+      "text": "Your goals. On autopilot.",
+      "start": 46.448,
+      "end": 48.886,
+      "length": 2.438,
+      "tempo": 1
+    },
+    {
+      "id": "v11",
+      "text": "Comment HERMES, and I'll send you my setup.",
+      "start": 50.086,
+      "end": 52.56,
+      "length": 2.474,
+      "tempo": 1
+    }
+  ],
+  "scenes": [
+    {
+      "id": "v1",
+      "from": 0,
+      "to": 5.41,
+      "durationMs": 5410
+    },
+    {
+      "id": "v2",
+      "from": 5.41,
+      "to": 8.263,
+      "durationMs": 2853
+    },
+    {
+      "id": "v3",
+      "from": 8.263,
+      "to": 11.638,
+      "durationMs": 3375
+    },
+    {
+      "id": "v4",
+      "from": 11.638,
+      "to": 18.789,
+      "durationMs": 7151
+    },
+    {
+      "id": "v5",
+      "from": 18.789,
+      "to": 24.334,
+      "durationMs": 5545
+    },
+    {
+      "id": "v6",
+      "from": 24.334,
+      "to": 29.358,
+      "durationMs": 5024
+    },
+    {
+      "id": "v7",
+      "from": 29.358,
+      "to": 34.128,
+      "durationMs": 4770
+    },
+    {
+      "id": "v8",
+      "from": 34.128,
+      "to": 39.241,
+      "durationMs": 5113
+    },
+    {
+      "id": "v9",
+      "from": 39.241,
+      "to": 46.198,
+      "durationMs": 6957
+    },
+    {
+      "id": "v10",
+      "from": 46.198,
+      "to": 49.836,
+      "durationMs": 3638
+    },
+    {
+      "id": "v11",
+      "from": 49.836,
+      "to": 55.76,
+      "durationMs": 5924
+    }
+  ]
+}

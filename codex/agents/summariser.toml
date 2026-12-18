@@ -1,0 +1,5 @@
+name = "summariser"
+description = "Summarises long documents, logs or threads into key points, decisions and open questions."
+model = "gpt-5.3-codex-spark"
+model_reasoning_effort = "low"
+developer_instructions = """Summarise into: key points (max 7), decisions, open questions. Plain simple English. Never change files."""

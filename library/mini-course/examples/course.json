@@ -1,0 +1,228 @@
+{
+  "title": "Mini Course Kit",
+  "slug": "mini-course-kit",
+  "headline": "How a mini course gets made",
+  "highlight": "gets made",
+  "lead": "This example is a course about the kit that builds it. It uses all ten drawing recipes, so copy the parts you need and replace every word with your own facts.",
+  "stats": [
+    { "value": "10", "label": "named drawing recipes, plus a custom one", "source": "scripts/draw.py, 30 Nov 2026" },
+    { "value": "1", "label": "file to write for a whole course", "source": "SKILL.md, 30 Nov 2026" },
+    { "value": "3 to 8", "label": "lessons per course", "source": "scripts/build.py, 30 Nov 2026" }
+  ],
+  "start": {
+    "title": "Start here",
+    "moves": [
+      { "bold": "Collect the facts.", "text": "Give every number a source and a date." },
+      { "bold": "Pick one drawing per lesson.", "text": "The drawing carries the idea." },
+      { "bold": "Build, then check the page in a browser.", "text": "Fix what the check reports." }
+    ]
+  },
+  "lessons": [
+    {
+      "nav": "The path",
+      "title": "From notes to page",
+      "icon": "page",
+      "color": "blue",
+      "lead": "A course starts as facts and ends as one page you can open anywhere.",
+      "blocks": [
+        {
+          "type": "diagram",
+          "diagram": {
+            "recipe": "steps",
+            "title": "Five steps from facts to a course",
+            "desc": "Facts are gathered, planned, written, built and checked.",
+            "items": [
+              { "title": "1. Gather", "text": "facts with sources", "icon": "search" },
+              { "title": "2. Plan", "text": "lessons and drawings", "icon": "bulb" },
+              { "title": "3. Write", "text": "one JSON file", "icon": "page" },
+              { "title": "4. Build", "text": "one command", "icon": "gear" },
+              { "title": "5. Check", "text": "in a browser", "icon": "check" }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "caption": "One input gives two things.",
+          "diagram": {
+            "recipe": "doors",
+            "title": "One file, two outputs",
+            "desc": "The course file becomes a web page and editable drawings.",
+            "start": { "title": "course.json", "text": "your content", "icon": "page" },
+            "end": { "title": "Reader", "text": "learns and acts" },
+            "lanes": [
+              { "caption": "The page teaches", "first": { "title": "HTML page", "text": "lessons and quiz" }, "second": { "title": "Any browser", "text": "phone or desktop" } },
+              { "caption": "The drawings can be edited", "first": { "title": "Excalidraw files", "text": "one per drawing" }, "second": { "title": "Excalidraw", "text": "move and restyle" } }
+            ]
+          }
+        },
+        { "type": "heading", "text": "Build it", "icon": "terminal" },
+        { "type": "copy", "items": [ { "intro": "Run this from the skill folder.", "text": "python3 scripts/build.py examples/course.json --out /tmp/mini-course" } ] }
+      ]
+    },
+    {
+      "nav": "Pick a drawing",
+      "title": "Choose the drawing by the idea",
+      "icon": "target",
+      "color": "yellow",
+      "lead": "Ask what the reader must see: a choice, a path, a stack or a comparison.",
+      "blocks": [
+        {
+          "type": "diagram",
+          "diagram": {
+            "recipe": "decision",
+            "title": "Does this idea need a drawing",
+            "desc": "A drawing is used when the idea has parts that connect.",
+            "start": "One idea",
+            "aside": "Ask this before drawing",
+            "questions": [
+              { "ask": "Parts connect?", "exit": { "title": "Write a sentence" } },
+              { "ask": "Only a list?", "pass": "no", "exit": { "title": "Use a table" } }
+            ],
+            "final": { "title": "Draw it", "text": "one recipe" }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "recipe": "map",
+            "title": "Question to recipe",
+            "desc": "Each kind of question has a recipe that answers it.",
+            "headers": ["Your question", "The shape", "Recipe"],
+            "source": { "title": "Reader", "text": "wants to see" },
+            "rows": [
+              { "middle": { "title": "What happens next?", "text": "a path" }, "right": { "title": "steps or loop" } },
+              { "middle": { "title": "Who feeds what?", "text": "connections" }, "right": { "title": "map or merge" } },
+              { "middle": { "title": "Which one is bigger?", "text": "amounts" }, "right": { "title": "bars or columns" } },
+              { "middle": { "title": "What rests on what?", "text": "a stack" }, "right": { "title": "layers" }, "dashed": true }
+            ]
+          }
+        },
+        {
+          "type": "cards",
+          "items": [
+            { "title": "Do", "icon": "check", "color": "green", "bullets": ["Short labels", "One idea per drawing", "A title and a one line description"] },
+            { "title": "Skip", "icon": "cross", "color": "red", "bullets": ["Sentences inside boxes", "Numbers without a source"] }
+          ]
+        }
+      ]
+    },
+    {
+      "nav": "Make it true",
+      "title": "Facts before decoration",
+      "icon": "check",
+      "color": "green",
+      "lead": "A beautiful page with a wrong number teaches the wrong thing.",
+      "blocks": [
+        {
+          "type": "diagram",
+          "diagram": {
+            "recipe": "layers",
+            "title": "What a course rests on",
+            "desc": "Design sits on writing, which sits on facts.",
+            "callout": "Easy to overdo",
+            "layers": [
+              { "title": "3. Looks", "text": "colour, icons, drawings" },
+              { "title": "2. Words", "text": "plain and short" },
+              { "title": "1. Facts", "text": "sourced and dated", "status": "Everything rests here" }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "recipe": "merge",
+            "title": "Where facts come from",
+            "desc": "Project files, live tools and the user's own answers feed the fact list.",
+            "inputs": [
+              { "title": "Project files", "text": "reports and notes", "icon": "page" },
+              { "title": "Live tools", "text": "dashboards", "icon": "chart" },
+              { "title": "The user", "text": "direct answers", "icon": "person" }
+            ],
+            "hub": { "title": "Fact list", "text": "source and date" },
+            "result": { "title": "Course", "text": "only checked facts" },
+            "footnote": "No source means a marked gap"
+          }
+        },
+        { "type": "note", "title": "Mark what you do not know", "text": "Put the word GAP and what is missing in square brackets. The build lists every gap so you can report it.", "color": "red" }
+      ]
+    },
+    {
+      "nav": "Ship it",
+      "title": "Share it and keep it fresh",
+      "icon": "send",
+      "color": "violet",
+      "lead": "The page is finished when the browser check passes and the reader knows what to do next.",
+      "blocks": [
+        {
+          "type": "diagram",
+          "diagram": {
+            "recipe": "fan",
+            "title": "One course, three uses",
+            "desc": "The page can be studied, reused and revisited.",
+            "source": { "title": "One course", "text": "checked", "icon": "page" },
+            "items": [
+              { "title": "Study it", "icon": "search" },
+              { "title": "Act on the lists", "icon": "check" },
+              { "title": "Edit the drawings", "icon": "gear" }
+            ],
+            "result": { "title": "Work", "text": "gets done" }
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "recipe": "loop",
+            "title": "Keeping a course fresh",
+            "desc": "Read new numbers, update the file, rebuild, check and publish again.",
+            "center": { "title": "When facts", "text": "change" },
+            "steps": [
+              { "title": "1. Read", "text": "new numbers", "icon": "search" },
+              { "title": "2. Update", "text": "course.json", "icon": "page" },
+              { "title": "3. Rebuild", "text": "one command", "icon": "gear" },
+              { "title": "4. Check", "text": "then publish", "icon": "check" }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "recipe": "columns",
+            "title": "Drawings in this example",
+            "desc": "Lessons one to four hold two, two, two and four drawings.",
+            "groups": [
+              { "title": "Drawings per lesson", "color": "violet", "bars": [
+                { "label": "Lesson 1", "value": 2 }, { "label": "Lesson 2", "value": 2 },
+                { "label": "Lesson 3", "value": 2 }, { "label": "Lesson 4", "value": 4 }
+              ] }
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "diagram": {
+            "recipe": "bars",
+            "title": "Recipes shown so far",
+            "desc": "Each lesson adds recipes until all ten have appeared.",
+            "rows": [
+              { "label": "After lesson 1", "value": 2, "max": 10, "color": "yellow" },
+              { "label": "After lesson 2", "value": 4, "max": 10, "color": "yellow" },
+              { "label": "After lesson 3", "value": 6, "max": 10, "color": "blue" },
+              { "label": "After lesson 4", "value": 10, "max": 10, "color": "green" }
+            ],
+            "footnote": "Counted from this example file"
+          }
+        },
+        { "type": "checklist", "items": [ { "bold": "Build", "text": "with no faults listed." }, { "bold": "Check", "text": "the page at desktop and phone width." }, { "when": "Then", "text": "share it with the person who asked." } ] }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "What do you write to make a course?", "options": ["HTML by hand", "One JSON file", "A slide deck"], "answer": 1, "why": "The build script turns that file into the page and the drawings." },
+    { "q": "A number has no source. What do you do?", "options": ["Mark it as a gap", "Round it", "Keep it"], "answer": 0, "why": "An unsupported number teaches the reader something that may be false." },
+    { "q": "How many drawings does each lesson need?", "options": ["None", "At least one", "Exactly five"], "answer": 1, "why": "The build refuses a lesson with no drawing." }
+  ],
+  "sources": {
+    "intro": "Counts in this example come from the skill's own files.",
+    "items": ["`scripts/draw.py` for the recipes", "`scripts/build.py` for the limits", "`examples/course.json` for the drawing counts"]
+  }
+}
