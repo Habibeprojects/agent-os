@@ -614,7 +614,7 @@ class CommandCentreV2(TempRoot):
             with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/doc?path=AGENTS.md", timeout=3) as r2:
                 doc = json.loads(r2.read().decode("utf-8"))
                 self.assertIn("AGENT OS", doc["content"])
-            with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/recall?q=client-a", timeout=5) as r3:
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/recall?q=priorities", timeout=5) as r3:
                 rec = json.loads(r3.read().decode("utf-8"))
                 self.assertTrue(len(rec["os"]) > 0)
         finally:
